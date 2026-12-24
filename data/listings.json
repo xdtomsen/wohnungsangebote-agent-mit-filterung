@@ -467,6 +467,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eissendorf.12895035.html",
   "wg_size": 2
  },
+ "4edc8398f5ca5cdd": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Alsterdorf",
+  "features": [],
+  "found_at": "2026-12-24T14:24:23+00:00",
+  "id": "4edc8398f5ca5cdd",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 46.43,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "WG Zimmer... frei",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Alsterdorf.14448919.html",
+  "wg_size": 3
+ },
  "55eb0666f840b98c": {
   "available_from": "2027-01-01",
   "available_to": null,
@@ -574,6 +592,24 @@
   "title": "Steindamm, Hamburg",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg.14331135.html",
   "wg_size": 3
+ },
+ "727f886ca96ef17e": {
+  "available_from": "2026-12-24",
+  "available_to": null,
+  "district": "Eimsbüttel",
+  "features": [],
+  "found_at": "2026-12-24T14:24:23+00:00",
+  "id": "727f886ca96ef17e",
+  "kind": "wg",
+  "notified": true,
+  "price": 465.0,
+  "price_per_m2": 29.06,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "WG-Gesucht",
+  "title": "Möb. 2er WG Zimmer in Eimsbüttel",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eimsbuettel.10065254.html",
+  "wg_size": 2
  },
  "736244c637c8d059": {
   "available_from": "2026-12-24",
@@ -898,6 +934,24 @@
   "title": "WG Zimmer (befristet / Frauen WG)",
   "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-befristet-frauen-wg-/3606831667-199-9461",
   "wg_size": null
+ },
+ "bca600144fa9d482": {
+  "available_from": "2026-12-24",
+  "available_to": null,
+  "district": "Eimsbüttel",
+  "features": [],
+  "found_at": "2026-12-24T14:24:23+00:00",
+  "id": "bca600144fa9d482",
+  "kind": "wg",
+  "notified": true,
+  "price": 450.0,
+  "price_per_m2": 30.0,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "3-er-WG Zimmer Eimsbüttel FKK",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eimsbuettel.11087693.html",
+  "wg_size": 3
  },
  "bfbb2fe64442f675": {
   "available_from": "2027-01-01",
