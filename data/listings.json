@@ -557,6 +557,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Horn.7352928.html",
   "wg_size": 3
  },
+ "67168c176e25b18d": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Blankenese",
+  "features": [],
+  "found_at": "2026-12-24T15:20:47+00:00",
+  "id": "67168c176e25b18d",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 43.33,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "Kleinanzeigen",
+  "title": "Gemütliches WG-Zimmer in Hamburg-Iserbrook – 650 € ab Sofort",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/gemuetliches-wg-zimmer-in-hamburg-iserbrook-650-ab-sofort/3583264372-199-26500",
+  "wg_size": null
+ },
  "68ff38f61bbf9294": {
   "available_from": "2027-02-01",
   "available_to": null,
@@ -718,6 +736,24 @@
   "title": "Möbliertes Einzelzimmer mit Gemeinschaftsbad und Gemeinschaftsküche – Top-Lage nahe U-Bahn Dehnhaide",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Sued.14248845.html",
   "wg_size": 3
+ },
+ "84e750449f56b23d": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-24T15:20:47+00:00",
+  "id": "84e750449f56b23d",
+  "kind": "wg",
+  "notified": true,
+  "price": 629.0,
+  "price_per_m2": 39.31,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "Kleinanzeigen",
+  "title": "Unmöbliertes WG Zimmer - 16qm groß - in Hamburg Harburg- Rathaus - direkt an der S-Bahn Haltestelle - zum 01.02.",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16qm-gross-in-hamburg-harburg-rathaus-direkt-an-der-s-bahn-haltestelle-zum-01-02-/3606946838-199-9445",
+  "wg_size": null
  },
  "8ac2431a1ca95642": {
   "available_from": "2027-02-01",
@@ -1042,6 +1078,24 @@
   "title": "15 m2 zum Wohlfühlen | Frauen-WG mit Garten & Herz | Bramfeld",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Bramfeld.7785810.html",
   "wg_size": 4
+ },
+ "d3b73d603ca71584": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-24T15:20:47+00:00",
+  "id": "d3b73d603ca71584",
+  "kind": "wg",
+  "notified": true,
+  "price": 599.0,
+  "price_per_m2": 36.3,
+  "rooms": null,
+  "size_m2": 16.5,
+  "source": "Kleinanzeigen",
+  "title": "Unmöbliertes WG-Zimmer - 16,5 qm groß - ab sofort in Hamburg-Harburg",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16-5-qm-gross-ab-sofort-in-hamburg-harburg/3606933185-199-9445",
+  "wg_size": null
  },
  "d69cb11657ab8d37": {
   "available_from": "2027-01-01",
