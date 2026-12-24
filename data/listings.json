@@ -413,6 +413,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Altona-Altstadt.5992445.html",
   "wg_size": 2
  },
+ "47ba6fbe763f1fd2": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Barmbek-Nord",
+  "features": [],
+  "found_at": "2026-12-24T17:16:37+00:00",
+  "id": "47ba6fbe763f1fd2",
+  "kind": "wg",
+  "notified": true,
+  "price": 410.0,
+  "price_per_m2": 29.29,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "Schönes WG-Zimmer in Barmbek Nord",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.14512269.html",
+  "wg_size": 2
+ },
  "4830bd6d7ec3c81a": {
   "available_from": "2027-01-01",
   "available_to": null,
@@ -897,6 +915,24 @@
   "source": "WG-Gesucht",
   "title": "1 Zimmer in einer möblierten 2er-WG",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.14017141.html",
+  "wg_size": 2
+ },
+ "add906e494e7077f": {
+  "available_from": "2026-12-24",
+  "available_to": null,
+  "district": "Neustadt",
+  "features": [],
+  "found_at": "2026-12-24T17:16:37+00:00",
+  "id": "add906e494e7077f",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 46.43,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "Unmöbliertes Zimmer am Michel",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Neustadt.10955880.html",
   "wg_size": 2
  },
  "b5286fe562eef28b": {
