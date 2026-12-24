@@ -503,6 +503,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Gross-Borstel.8646041.html",
   "wg_size": 3
  },
+ "4c35ab547dfac600": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Jenfeld",
+  "features": [],
+  "found_at": "2026-12-24T22:09:41+00:00",
+  "id": "4c35ab547dfac600",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 20.0,
+  "rooms": null,
+  "size_m2": 25.0,
+  "source": "Kleinanzeigen",
+  "title": "WG Zimmer zu vermieten",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-zu-vermieten/3607034587-199-9465",
+  "wg_size": null
+ },
  "4d8757f6692a1173": {
   "available_from": "2028-04-01",
   "available_to": null,
