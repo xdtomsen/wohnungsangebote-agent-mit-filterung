@@ -1133,6 +1133,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16-5-qm-gross-ab-sofort-in-hamburg-harburg/3606933185-199-9445",
   "wg_size": null
  },
+ "d4ac330fcadef1b0": {
+  "available_from": "2027-03-01",
+  "available_to": null,
+  "district": "Marienthal / U Horner Ren...",
+  "features": [],
+  "found_at": "2026-12-24T18:10:26+00:00",
+  "id": "d4ac330fcadef1b0",
+  "kind": "wg",
+  "notified": true,
+  "price": 599.0,
+  "price_per_m2": 39.93,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "Schönes helles Zimmer - Zentrale Lage - *Mitbewohnerin gesucht*",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Marienthal-U-Horner-Rennbahn.4872615.html",
+  "wg_size": 3
+ },
  "d69cb11657ab8d37": {
   "available_from": "2027-01-01",
   "available_to": "2028-05-01",
@@ -1168,6 +1186,24 @@
   "title": "Großes 23m2-Zimmer in 4er-WG",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.4134806.html",
   "wg_size": 4
+ },
+ "d8aa930c15720ef1": {
+  "available_from": "2026-12-31",
+  "available_to": null,
+  "district": "Wandsbek",
+  "features": [],
+  "found_at": "2026-12-24T18:10:26+00:00",
+  "id": "d8aa930c15720ef1",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 54.17,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "Helles 12,5 m2 Zimmer in moderner 70 m2 Wohnung in Wandsbek",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Wandsbek.14134529.html",
+  "wg_size": 2
  },
  "db27ccadd66ac88d": {
   "available_from": null,
