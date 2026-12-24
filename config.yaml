@@ -1,0 +1,68 @@
+# ACHTUNG: Diese Datei ist im öffentlichen GitHub-Projekt für alle sichtbar.
+# Keine Passwörter oder E-Mail-Adressen hier eintragen!
+
+interval_minutes: 30               # nur für "python main.py --loop" auf dem eigenen PC
+database: data/listings.json
+
+# ---------- Ziel: hierhin willst du pendeln ----------
+office:
+  name: "Büro am Ballindamm"
+  address: "Ballindamm 25, 20095 Hamburg"
+  lat: 53.5527
+  lon: 9.9960
+
+# ---------- Harte Filter: alles andere fliegt raus ----------
+filters:
+  max_price: 650                   # Gesamtmiete in €
+  min_price: 250                   # Unsinnige Preise (z.B. "15 € pro Nacht") aussortieren
+  kinds: [wg]                      # nur WG-Zimmer
+  end_not_before: 2027-12-31       # befristete Zimmer, die vor diesem Datum enden, ignorieren
+  exclude_keywords: [Tausch, "suche ein", "suchen ein", Monteur, Ferienwohnung, "pro Nacht"]
+  allow_missing_values: true
+
+# ---------- Wünsche: geben Pluspunkte (✓) auf der Webseite ----------
+preferences:
+  min_price: 500
+  max_price: 650
+  move_in_from: 2027-06-01         # Einzug frühestens ...
+  move_in_to: 2027-07-31           # ... und spätestens
+  move_in_label: "Einzug Juni/Juli 2027"
+  max_flatmates: 5                 # Bad & Küche mit max. 5 anderen teilen (= bis 6er WG)
+  max_distance_km: 6               # Luftlinie Stadtteil -> Büro
+  prefer_unlimited: true
+
+# ---------- Webseite ----------
+page:
+  title: "WG-Zimmer in Hamburg"
+  subtitle: "Automatisch gesammelt, gefiltert und bewertet – mit Blick auf den Arbeitsweg zum Ballindamm."
+  chips: ["🏠 WG-Zimmer", "💶 500–650 €", "🗓️ Einzug Juli 2027", "👥 max. 5 Mitbewohner", "🚇 nah an U-/S-Bahn"]
+  match_tab: "Passend für Juli 2027"
+  interval_text: "alle 30 Minuten"
+  max_age_days: 45                 # ältere Inserate ausblenden (sind meist vergeben)
+  output_dir: site
+
+# ---------- Quellen ----------
+sites:
+  - name: WG-Gesucht
+    type: wggesucht
+    urls:
+      # Hamburg (Stadt-ID 55), WG-Zimmer, max. 650 €; die Zahl vor .html ist die Seite
+      - "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg.55.0.1.0.html?rMax=650"
+      - "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg.55.0.1.1.html?rMax=650"
+  - name: Kleinanzeigen
+    type: kleinanzeigen
+    urls:
+      - "https://www.kleinanzeigen.de/s-auf-zeit-wg/hamburg/anzeige:angebote/preis::650/c199l9409"
+
+# ---------- Optionale Benachrichtigungen ----------
+notify:
+  email:
+    enabled: auto            # auto = nur wenn SMTP_USER, SMTP_PASSWORD und EMAIL_TO als Secrets gesetzt sind
+    only_matching: true      # nur Zimmer melden, deren Einzug passt
+    smtp_host: smtp.gmail.com
+    smtp_port: 465
+    security: ssl
+    subject_prefix: "[WG-Suche]"
+  telegram:
+    enabled: false
+    chat_id: ""

@@ -1,0 +1,62 @@
+name: Wohnungs-Agent
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"      # etwa alle 30 Minuten (GitHub startet manchmal etwas später)
+  workflow_dispatch:            # Knopf "Run workflow" zum manuellen Starten
+  push:
+    branches: [main]
+
+permissions:
+  contents: write    # gefundene Treffer in data/ speichern
+  pages: write       # Webseite veröffentlichen
+  id-token: write
+
+concurrency:
+  group: wohnungs-agent
+  cancel-in-progress: false
+
+jobs:
+  suchen:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Pakete installieren
+        run: pip install -r requirements.txt
+
+      - name: Wohnungen suchen und Webseite bauen
+        run: python main.py
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+
+      - name: Neue Treffer speichern
+        run: |
+          git config user.name "wohnungs-agent"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Keine neuen Treffer."
+          else
+            git commit -m "Neue Wohnungs-Treffer"
+            git pull --rebase
+            git push
+          fi
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v5

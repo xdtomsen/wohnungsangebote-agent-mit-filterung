@@ -1,0 +1,5 @@
+.env
+site/
+__pycache__/
+*.db
+*.tmp
