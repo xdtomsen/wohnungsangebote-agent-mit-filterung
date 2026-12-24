@@ -89,6 +89,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-2er-wg-in-uhlenhorst/3606020256-199-9485",
   "wg_size": 2
  },
+ "1c96284458e4064d": {
+  "available_from": "2026-12-24",
+  "available_to": null,
+  "district": "Harvestehude",
+  "features": [],
+  "found_at": "2026-12-24T19:21:00+00:00",
+  "id": "1c96284458e4064d",
+  "kind": "wg",
+  "notified": true,
+  "price": 450.0,
+  "price_per_m2": 22.5,
+  "rooms": null,
+  "size_m2": 20.0,
+  "source": "WG-Gesucht",
+  "title": "WG Zimmer in Harvestehude mit schönem Garten",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harvestehude.10052910.html",
+  "wg_size": 7
+ },
  "1e199b90b73d23cb": {
   "available_from": "2027-02-01",
   "available_to": null,
@@ -862,6 +880,24 @@
   "title": "Fritz-Flinte-Ring, Hamburg",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.12895267.html",
   "wg_size": 3
+ },
+ "a3d65de3f08adba7": {
+  "available_from": "2026-12-24",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-24T19:21:00+00:00",
+  "id": "a3d65de3f08adba7",
+  "kind": "wg",
+  "notified": true,
+  "price": 590.0,
+  "price_per_m2": 49.17,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "***590 EUR alles Inklusive*** nähe Harburger Stadtpark, im Haus mit Garten",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.7925216.html",
+  "wg_size": 8
  },
  "a54472139c5b7ed7": {
   "available_from": "2027-01-15",
