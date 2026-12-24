@@ -17,6 +17,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.12205973.html",
   "wg_size": 7
  },
+ "0adaaf028b341002": {
+  "available_from": "2026-12-24",
+  "available_to": null,
+  "district": "Barmbek-Nord",
+  "features": [],
+  "found_at": "2026-12-24T13:34:52+00:00",
+  "id": "0adaaf028b341002",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 37.5,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "WG-Gesucht",
+  "title": "Möbliertes Zimmer in Barmbek",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.4618253.html",
+  "wg_size": 3
+ },
  "11e62c7aa255d33f": {
   "available_from": "2027-04-01",
   "available_to": null,
@@ -287,6 +305,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rahlstedt.12893265.html",
   "wg_size": 8
  },
+ "37872de0413a5a82": {
+  "available_from": "2027-01-01",
+  "available_to": "2030-01-01",
+  "district": "Stellingen",
+  "features": [],
+  "found_at": "2026-12-24T13:34:52+00:00",
+  "id": "37872de0413a5a82",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 25.0,
+  "rooms": null,
+  "size_m2": 20.0,
+  "source": "WG-Gesucht",
+  "title": "Neue 3 Zimmer Wg Gründung 3 Leute gesucht! Beschreibung lesen!",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Stellingen.14444434.html",
+  "wg_size": 3
+ },
  "3880cf9e99b00be8": {
   "available_from": "2027-03-01",
   "available_to": null,
@@ -322,6 +358,24 @@
   "title": "Möbliertes 9 qm großes WG-Zimmer mit eigenem Balkon zum 01.02. in Hamburg Heimfeld - Nahe der TUHH",
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-mit-eigenem-balkon-zum-01-02-in-hamburg-heimfeld-nahe-der-tuhh/3606585980-199-16405",
   "wg_size": null
+ },
+ "3a195904462c91ab": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Horn",
+  "features": [],
+  "found_at": "2026-12-24T13:34:52+00:00",
+  "id": "3a195904462c91ab",
+  "kind": "wg",
+  "notified": true,
+  "price": 560.0,
+  "price_per_m2": 50.91,
+  "rooms": null,
+  "size_m2": 11.0,
+  "source": "WG-Gesucht",
+  "title": "möblierte Zimmer + Hamburg Horn +4er WG",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Horn.7966000.html",
+  "wg_size": 4
  },
  "3cc7a2176c52d4da": {
   "available_from": null,
@@ -377,6 +431,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/helles-wg-zimmer-in-langenhorn-ab-1-1-2027-frei-ohne-anmeldung/3606771833-199-9487",
   "wg_size": null
  },
+ "485da735b91ac5da": {
+  "available_from": "2027-01-17",
+  "available_to": null,
+  "district": "Barmbek-Süd",
+  "features": [],
+  "found_at": "2026-12-24T13:34:52+00:00",
+  "id": "485da735b91ac5da",
+  "kind": "wg",
+  "notified": true,
+  "price": 448.0,
+  "price_per_m2": 37.33,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "Ab 01.03.2027 unbefristet! Ersti? HAW Student? HfMT Student? Stadtpark vor der Tür! Deine Chance! Emily zieht nach über 4 Jahren aus",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Sued.9394969.html",
+  "wg_size": 3
+ },
  "4d8757f6692a1173": {
   "available_from": "2028-04-01",
   "available_to": null,
@@ -412,6 +484,24 @@
   "title": "1 kleines teilm.  Zimmer in 4-er WG, zentral",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hamm-Nord.14297605.html",
   "wg_size": 4
+ },
+ "5600e31347b43d48": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Hamburg Horn",
+  "features": [],
+  "found_at": "2026-12-24T13:35:00+00:00",
+  "id": "5600e31347b43d48",
+  "kind": "wg",
+  "notified": true,
+  "price": 639.0,
+  "price_per_m2": 71.0,
+  "rooms": null,
+  "size_m2": 9.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 9 qm großes WG-Zimmer zum 01.02 in Hamburg Horn",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-zum-01-02-in-hamburg-horn/3606881681-199-27970",
+  "wg_size": 3
  },
  "575f142b8665d301": {
   "available_from": "2027-01-15",
@@ -592,6 +682,24 @@
   "title": "Möbliertes Einzelzimmer mit Gemeinschaftsbad und Gemeinschaftsküche – Top-Lage nahe U-Bahn Dehnhaide",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Sued.14248845.html",
   "wg_size": 3
+ },
+ "8ac2431a1ca95642": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Horn",
+  "features": [],
+  "found_at": "2026-12-24T13:34:52+00:00",
+  "id": "8ac2431a1ca95642",
+  "kind": "wg",
+  "notified": true,
+  "price": 550.0,
+  "price_per_m2": 50.0,
+  "rooms": null,
+  "size_m2": 11.0,
+  "source": "WG-Gesucht",
+  "title": "4er WG im Horn möblierten Raum (nur für Männer)",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Horn.9353491.html",
+  "wg_size": 4
  },
  "8b7d1b56bbae5500": {
   "available_from": "2027-10-01",
@@ -898,6 +1006,24 @@
   "title": "15 m2 Altbauzimmer möbliert in Ottensen – befristet ab 01/27 für Pendlerin / Teilzeit (Promotion, Projekt), 510 € inkl., 5 Min. S-Bahrenfeld, ruhige 2er-WG, Frau gesucht",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Ottensen.14525218.html",
   "wg_size": 2
+ },
+ "d7f7a54076dce5a3": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-24T13:34:52+00:00",
+  "id": "d7f7a54076dce5a3",
+  "kind": "wg",
+  "notified": true,
+  "price": 515.0,
+  "price_per_m2": 22.39,
+  "rooms": null,
+  "size_m2": 23.0,
+  "source": "WG-Gesucht",
+  "title": "Großes 23m2-Zimmer in 4er-WG",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.4134806.html",
+  "wg_size": 4
  },
  "db27ccadd66ac88d": {
   "available_from": null,
