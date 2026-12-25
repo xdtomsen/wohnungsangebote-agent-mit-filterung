@@ -359,6 +359,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Stellingen.14444434.html",
   "wg_size": 3
  },
+ "379093d4e4279a83": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Langenhorn",
+  "features": [],
+  "found_at": "2026-12-25T04:53:23+00:00",
+  "id": "379093d4e4279a83",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 31.58,
+  "rooms": null,
+  "size_m2": 19.0,
+  "source": "WG-Gesucht",
+  "title": "✅️ HELLES WG-ZIMMER, AB  1.01.27  FREI, OHNE ANMELDUNG",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Langenhorn.14219884.html",
+  "wg_size": 3
+ },
  "3880cf9e99b00be8": {
   "available_from": "2027-03-01",
   "available_to": null,
