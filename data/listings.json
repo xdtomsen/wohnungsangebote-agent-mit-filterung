@@ -935,6 +935,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-in-neugraben/3607375341-199-15765",
   "wg_size": null
  },
+ "64fc55852ea9e1a2": {
+  "available_from": "2027-01-01",
+  "available_to": "2027-12-31",
+  "district": "Neustadt",
+  "features": [],
+  "found_at": "2026-12-25T23:37:29+00:00",
+  "id": "64fc55852ea9e1a2",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 65.0,
+  "rooms": null,
+  "size_m2": 10.0,
+  "source": "WG-Gesucht",
+  "title": "Zimmer an den Landungsbrücken",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Neustadt.14529041.html",
+  "wg_size": 2
+ },
  "67168c176e25b18d": {
   "available_from": null,
   "available_to": null,
