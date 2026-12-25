@@ -863,6 +863,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-mit-eigenem-balkon-zum-01-02-in-hamburg-heimfeld-nahe-der-tuhh/3607016368-199-16405",
   "wg_size": null
  },
+ "5d72f75d4b6393bc": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Marienthal",
+  "features": [],
+  "found_at": "2026-12-25T19:19:51+00:00",
+  "id": "5d72f75d4b6393bc",
+  "kind": "wg",
+  "notified": true,
+  "price": 300.0,
+  "price_per_m2": 13.64,
+  "rooms": null,
+  "size_m2": 22.0,
+  "source": "WG-Gesucht",
+  "title": "Zimmer für Studenten in Verbindungshaus - ideal für Hochschule Berliner Tor / Uni HH / NBS / Uni BW",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Marienthal.3050770.html",
+  "wg_size": 6
+ },
  "5e74c59c88523f61": {
   "available_from": "2027-02-01",
   "available_to": null,
