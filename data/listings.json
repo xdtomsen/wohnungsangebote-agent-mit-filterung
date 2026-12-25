@@ -17,6 +17,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.12205973.html",
   "wg_size": 7
  },
+ "0246464f1758afac": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Hamburg Heimfeld",
+  "features": [],
+  "found_at": "2026-12-25T14:44:40+00:00",
+  "id": "0246464f1758afac",
+  "kind": "wg",
+  "notified": true,
+  "price": 599.0,
+  "price_per_m2": 66.56,
+  "rooms": null,
+  "size_m2": 9.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 9 qm großes WG-Zimmer mit eigenem Balkon zum 01.02. in Hamburg Heimfeld - Nahe der TUHH",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-mit-eigenem-balkon-zum-01-02-in-hamburg-heimfeld-nahe-der-tuhh/3607340906-199-16405",
+  "wg_size": null
+ },
  "0adaaf028b341002": {
   "available_from": "2026-12-24",
   "available_to": null,
