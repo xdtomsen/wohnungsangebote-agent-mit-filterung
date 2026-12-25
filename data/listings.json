@@ -107,6 +107,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harvestehude.10052910.html",
   "wg_size": 7
  },
+ "1da7d93ffbbf3326": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Eimsbüttel",
+  "features": [],
+  "found_at": "2026-12-25T12:48:14+00:00",
+  "id": "1da7d93ffbbf3326",
+  "kind": "wg",
+  "notified": true,
+  "price": 565.0,
+  "price_per_m2": 37.67,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "AltBau Blick ins Grüne",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eimsbuettel.8883172.html",
+  "wg_size": 2
+ },
  "1e199b90b73d23cb": {
   "available_from": "2027-02-01",
   "available_to": null,
@@ -448,6 +466,24 @@
   "title": "möblierte Zimmer + Hamburg Horn +4er WG",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Horn.7966000.html",
   "wg_size": 4
+ },
+ "3af49d8fb3e83f47": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Hamburg Groß Borstel",
+  "features": [],
+  "found_at": "2026-12-25T12:48:24+00:00",
+  "id": "3af49d8fb3e83f47",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 42.86,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "Kleinanzeigen",
+  "title": "WG-Zimmer Dachgeschoss",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-dachgeschoss/3607259669-199-16478",
+  "wg_size": null
  },
  "3cc7a2176c52d4da": {
   "available_from": null,
@@ -1509,6 +1545,24 @@
   "source": "WG-Gesucht",
   "title": "15 m2 Altbauzimmer möbliert in Ottensen – befristet ab 01/27 für Pendlerin / Teilzeit (Promotion, Projekt), 510 € inkl., 5 Min. S-Bahrenfeld, ruhige 2er-WG, Frau gesucht",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Ottensen.14525218.html",
+  "wg_size": 2
+ },
+ "d7a07628424ddd76": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Eidelstedt",
+  "features": [],
+  "found_at": "2026-12-25T12:48:24+00:00",
+  "id": "d7a07628424ddd76",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 28.26,
+  "rooms": null,
+  "size_m2": 23.0,
+  "source": "Kleinanzeigen",
+  "title": "1.01.27 tolles großes 23 qm möbl. WG Zimmer Hamburg Eimsbüttel",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/1-01-27-tolles-grosses-23-qm-moebl-wg-zimmer-hamburg-eimsbuettel/3607232652-199-9437",
   "wg_size": 2
  },
  "d7f7a54076dce5a3": {
