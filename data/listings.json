@@ -1889,6 +1889,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eidelstedt.14518995.html",
   "wg_size": 4
  },
+ "dd674e9b70d1e351": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Horn",
+  "features": [],
+  "found_at": "2026-12-25T21:09:25+00:00",
+  "id": "dd674e9b70d1e351",
+  "kind": "wg",
+  "notified": true,
+  "price": 550.0,
+  "price_per_m2": 32.35,
+  "rooms": null,
+  "size_m2": 17.0,
+  "source": "Kleinanzeigen",
+  "title": "WG- Zimmer in Horn",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-in-horn/3592153877-199-27970",
+  "wg_size": 2
+ },
  "e137fda07c59292f": {
   "available_from": null,
   "available_to": null,
