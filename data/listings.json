@@ -1079,6 +1079,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Sued.14248845.html",
   "wg_size": 3
  },
+ "8470250bd2eac7c6": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Barmbek-Süd",
+  "features": [],
+  "found_at": "2026-12-25T17:37:14+00:00",
+  "id": "8470250bd2eac7c6",
+  "kind": "wg",
+  "notified": true,
+  "price": 510.0,
+  "price_per_m2": 30.0,
+  "rooms": null,
+  "size_m2": 17.0,
+  "source": "WG-Gesucht",
+  "title": "Schönes Zimmer in Frauen Ü35 WG mit 2 Hunden",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Sued.14505582.html",
+  "wg_size": 2
+ },
  "84e750449f56b23d": {
   "available_from": "2027-02-01",
   "available_to": null,
@@ -1672,6 +1690,24 @@
   "title": "15 m2 Altbauzimmer möbliert in Ottensen – befristet ab 01/27 für Pendlerin / Teilzeit (Promotion, Projekt), 510 € inkl., 5 Min. S-Bahrenfeld, ruhige 2er-WG, Frau gesucht",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Ottensen.14525218.html",
   "wg_size": 2
+ },
+ "d6b7f2b7186cdf24": {
+  "available_from": "2027-03-01",
+  "available_to": null,
+  "district": "Marienthal",
+  "features": [],
+  "found_at": "2026-12-25T17:37:14+00:00",
+  "id": "d6b7f2b7186cdf24",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 38.24,
+  "rooms": null,
+  "size_m2": 17.0,
+  "source": "WG-Gesucht",
+  "title": "Hamburg Marienthal - WG Zimmer 17qm 650€ unbefristet",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Marienthal.14528633.html",
+  "wg_size": 3
  },
  "d7a07628424ddd76": {
   "available_from": null,
