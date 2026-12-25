@@ -71,6 +71,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg.14320017.html",
   "wg_size": 3
  },
+ "1200f1e437a2c959": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Ottensen",
+  "features": [],
+  "found_at": "2026-12-25T23:06:23+00:00",
+  "id": "1200f1e437a2c959",
+  "kind": "wg",
+  "notified": true,
+  "price": 460.0,
+  "price_per_m2": 35.38,
+  "rooms": null,
+  "size_m2": 13.0,
+  "source": "WG-Gesucht",
+  "title": "Erst alles Lesen -  Entspannte u. lockere Mitbewohnerin gesucht",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Ottensen.7037177.html",
+  "wg_size": 3
+ },
  "18cd205c4d2f0302": {
   "available_from": "2027-01-01",
   "available_to": "2028-01-01",
