@@ -449,6 +449,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/schoenes-renoviertes-modern-moebliertes-wg-zimmer-zu-vermieten/3606063846-199-23468",
   "wg_size": null
  },
+ "43754d08aeedd76b": {
+  "available_from": "2027-01-15",
+  "available_to": null,
+  "district": "Uhlenhorst",
+  "features": [],
+  "found_at": "2026-12-25T09:46:21+00:00",
+  "id": "43754d08aeedd76b",
+  "kind": "wg",
+  "notified": true,
+  "price": 450.0,
+  "price_per_m2": 17.31,
+  "rooms": null,
+  "size_m2": 26.0,
+  "source": "WG-Gesucht",
+  "title": "Schlafcouch für Pendler oder Wochenendgäste 🛋️ KEIN EIGENES ZIMMER",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Uhlenhorst.13741416.html",
+  "wg_size": 2
+ },
  "45e06089a2fddf1d": {
   "available_from": "2027-01-01",
   "available_to": null,
