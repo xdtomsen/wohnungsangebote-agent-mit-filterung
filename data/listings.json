@@ -197,6 +197,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/1-zimmer-zu-vermieten-in-meiner-wohnung/3606602307-199-9424",
   "wg_size": null
  },
+ "218cda8794b30f85": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Hamm",
+  "features": [],
+  "found_at": "2026-12-25T18:10:27+00:00",
+  "id": "218cda8794b30f85",
+  "kind": "wg",
+  "notified": true,
+  "price": 570.0,
+  "price_per_m2": 47.5,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "Möbliertes Zimmer in 2er WG",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hamm.11460539.html",
+  "wg_size": 2
+ },
  "21d9be053f95f74a": {
   "available_from": "2027-01-01",
   "available_to": "2027-12-31",
@@ -953,6 +971,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg.14331135.html",
   "wg_size": 3
  },
+ "71d6df4fd27b4e8a": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Blankeneses/Odorf",
+  "features": [],
+  "found_at": "2026-12-25T18:10:27+00:00",
+  "id": "71d6df4fd27b4e8a",
+  "kind": "wg",
+  "notified": true,
+  "price": 595.0,
+  "price_per_m2": 37.19,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "WG-Gesucht",
+  "title": "helles und ruhiges WG-Zimmer in einer 3er jungen Frauen-WG",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Blankeneses-Odorf.9147946.html",
+  "wg_size": 3
+ },
  "727f886ca96ef17e": {
   "available_from": "2026-12-24",
   "available_to": null,
@@ -1042,6 +1078,24 @@
   "title": "Corps Rhenania: WG-Zimmer für Studenten im Hamburger Bezirk Rothenbaum",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rotherbaum.7448881.html",
   "wg_size": 8
+ },
+ "813ea642b675b16a": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Blankenese",
+  "features": [],
+  "found_at": "2026-12-25T18:10:35+00:00",
+  "id": "813ea642b675b16a",
+  "kind": "wg",
+  "notified": true,
+  "price": 595.0,
+  "price_per_m2": 37.19,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "Kleinanzeigen",
+  "title": "Helles und ruhiges WG-Zimmer in einer 3er jungen Frauen-WG",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/helles-und-ruhiges-wg-zimmer-in-einer-3er-jungen-frauen-wg/3574276871-199-26500",
+  "wg_size": null
  },
  "81c3a5688d16904f": {
   "available_from": null,
