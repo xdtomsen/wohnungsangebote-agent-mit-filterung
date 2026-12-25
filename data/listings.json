@@ -467,6 +467,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-mit-eigenem-balkon-zum-01-02-in-hamburg-heimfeld-nahe-der-tuhh/3606585980-199-16405",
   "wg_size": null
  },
+ "39bbeb1d00572e68": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-25T15:40:19+00:00",
+  "id": "39bbeb1d00572e68",
+  "kind": "wg",
+  "notified": true,
+  "price": 450.0,
+  "price_per_m2": 9.78,
+  "rooms": null,
+  "size_m2": 46.0,
+  "source": "Kleinanzeigen",
+  "title": "1 WG Zimmer zu vermieten",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/1-wg-zimmer-zu-vermieten/3607364367-199-9445",
+  "wg_size": null
+ },
  "3a195904462c91ab": {
   "available_from": "2027-01-01",
   "available_to": null,
@@ -591,6 +609,24 @@
   "source": "WG-Gesucht",
   "title": "Schönes WG-Zimmer in Barmbek Nord",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.14512269.html",
+  "wg_size": 2
+ },
+ "48294bed7abefb4d": {
+  "available_from": "2026-12-25",
+  "available_to": null,
+  "district": "Hamburg",
+  "features": [],
+  "found_at": "2026-12-25T15:40:12+00:00",
+  "id": "48294bed7abefb4d",
+  "kind": "wg",
+  "notified": true,
+  "price": 550.0,
+  "price_per_m2": 36.67,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "Schönes, möbliertes Zimmer in ruhiger 2er-WG",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hamburg.14528520.html",
   "wg_size": 2
  },
  "4830bd6d7ec3c81a": {
@@ -826,6 +862,24 @@
   "title": "4er WG mit Kaminofen und Garten in Villa",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Bahrenfeld.14457926.html",
   "wg_size": 4
+ },
+ "5ec4f16f7d99b420": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Neugraben",
+  "features": [],
+  "found_at": "2026-12-25T15:40:19+00:00",
+  "id": "5ec4f16f7d99b420",
+  "kind": "wg",
+  "notified": true,
+  "price": 575.0,
+  "price_per_m2": 9.58,
+  "rooms": null,
+  "size_m2": 60.0,
+  "source": "Kleinanzeigen",
+  "title": "WG Zimmer In Neugraben",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-in-neugraben/3607375341-199-15765",
+  "wg_size": null
  },
  "67168c176e25b18d": {
   "available_from": null,
@@ -1582,6 +1636,24 @@
   "title": "Schönes helles Zimmer - Zentrale Lage - *Mitbewohnerin gesucht*",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Marienthal-U-Horner-Rennbahn.4872615.html",
   "wg_size": 3
+ },
+ "d539b447e06af006": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Billstedt",
+  "features": [],
+  "found_at": "2026-12-25T15:40:12+00:00",
+  "id": "d539b447e06af006",
+  "kind": "wg",
+  "notified": true,
+  "price": 460.0,
+  "price_per_m2": 27.06,
+  "rooms": null,
+  "size_m2": 17.0,
+  "source": "WG-Gesucht",
+  "title": "17 qm teilmöbliertes Zimmer im DG in herzlicher Atmosphäre für Berufstätige ab 01.02.27  BITTE DIE ANZEIGE VORHER GENAU DURCHLESEN ! ! ! !",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Billstedt.5623135.html",
+  "wg_size": 2
  },
  "d69cb11657ab8d37": {
   "available_from": "2027-01-01",
