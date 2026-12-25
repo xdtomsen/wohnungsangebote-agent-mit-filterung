@@ -323,6 +323,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rahlstedt.12893265.html",
   "wg_size": 8
  },
+ "36684b16e6fc20a9": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Rahlstedt",
+  "features": [],
+  "found_at": "2026-12-25T00:58:58+00:00",
+  "id": "36684b16e6fc20a9",
+  "kind": "wg",
+  "notified": true,
+  "price": 580.0,
+  "price_per_m2": 58.0,
+  "rooms": null,
+  "size_m2": 10.0,
+  "source": "WG-Gesucht",
+  "title": "3-Zimmer WG im Kanadaweg 7",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rahlstedt.6019101.html",
+  "wg_size": 3
+ },
  "37872de0413a5a82": {
   "available_from": "2027-01-01",
   "available_to": "2030-01-01",
