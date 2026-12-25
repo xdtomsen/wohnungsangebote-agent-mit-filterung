@@ -179,6 +179,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Horn.14504315.html",
   "wg_size": 2
  },
+ "240741c5c692e8a1": {
+  "available_from": "2027-04-01",
+  "available_to": null,
+  "district": "Rahlstedt",
+  "features": [],
+  "found_at": "2026-12-25T11:38:40+00:00",
+  "id": "240741c5c692e8a1",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 36.11,
+  "rooms": null,
+  "size_m2": 18.0,
+  "source": "WG-Gesucht",
+  "title": "helles 18m2 WG-Zimmer im Einfamilienhaus mit Garten und sehr guter Anbindung an den öffentlichen Nahverkehr",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rahlstedt.12108292.html",
+  "wg_size": 3
+ },
  "255c2e9b4ff9e827": {
   "available_from": null,
   "available_to": null,
@@ -971,6 +989,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Horn.9353491.html",
   "wg_size": 4
  },
+ "8b2d983d713759f4": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Thesdorf",
+  "features": [],
+  "found_at": "2026-12-25T11:38:40+00:00",
+  "id": "8b2d983d713759f4",
+  "kind": "wg",
+  "notified": true,
+  "price": 550.0,
+  "price_per_m2": 50.0,
+  "rooms": null,
+  "size_m2": 11.0,
+  "source": "WG-Gesucht",
+  "title": "Möbliertes Panorama-WG-Zimmer am S-Bahnhof Thesdorf (Pinneberg)",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Thesdorf.5986054.html",
+  "wg_size": 2
+ },
  "8b7d1b56bbae5500": {
   "available_from": "2027-10-01",
   "available_to": null,
@@ -1025,6 +1061,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-zum-01-02-in-hamburg-horn/3607101858-199-27970",
   "wg_size": 3
  },
+ "8dfa0bca62b0f8f1": {
+  "available_from": "2027-04-01",
+  "available_to": null,
+  "district": "Hamburg Heimfeld",
+  "features": [],
+  "found_at": "2026-12-25T11:38:46+00:00",
+  "id": "8dfa0bca62b0f8f1",
+  "kind": "wg",
+  "notified": true,
+  "price": 649.0,
+  "price_per_m2": 81.12,
+  "rooms": null,
+  "size_m2": 8.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 8 qm WG-Zimmer zum 01.04. in netter 6er WG -Hamburg Heimfeld - Nähe der TUHH",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-8-qm-wg-zimmer-zum-01-04-in-netter-6er-wg-hamburg-heimfeld-naehe-der-tuhh/3607187855-199-16405",
+  "wg_size": 6
+ },
  "9a5565e91d5bfc21": {
   "available_from": "2027-10-01",
   "available_to": null,
@@ -1042,6 +1096,24 @@
   "title": "Robert-Nhil-Straße, Hamburg",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg.55.0.1.0.html",
   "wg_size": 2
+ },
+ "9b639c37b82f2e04": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-25T11:38:46+00:00",
+  "id": "9b639c37b82f2e04",
+  "kind": "wg",
+  "notified": true,
+  "price": 599.0,
+  "price_per_m2": 36.3,
+  "rooms": null,
+  "size_m2": 16.5,
+  "source": "Kleinanzeigen",
+  "title": "Unmöbliertes WG-Zimmer - 16,5 qm groß - ab sofort in Hamburg-Harburg",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16-5-qm-gross-ab-sofort-in-hamburg-harburg/3607191076-199-9445",
+  "wg_size": null
  },
  "9c2b3f966b778033": {
   "available_from": "2027-01-15",
@@ -1528,6 +1600,24 @@
   "title": "Zimmer in 3er WG | All inclusive | möbliert | plug&play",
   "url": "https://www.kleinanzeigen.de/s-anzeige/zimmer-in-3er-wg-all-inclusive-moebliert-plug-play/3607028340-199-9441",
   "wg_size": 3
+ },
+ "e273c21cc1359249": {
+  "available_from": "2027-03-01",
+  "available_to": null,
+  "district": "Lohbrügge",
+  "features": [],
+  "found_at": "2026-12-25T11:38:40+00:00",
+  "id": "e273c21cc1359249",
+  "kind": "wg",
+  "notified": true,
+  "price": 560.0,
+  "price_per_m2": 46.67,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "Helles Zimmer in schöner 75 m2 Wohnung ab dem 01.03.2027 frei",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Lohbruegge.14528297.html",
+  "wg_size": 2
  },
  "e47f040fffa6aa5c": {
   "available_from": "2027-02-01",
