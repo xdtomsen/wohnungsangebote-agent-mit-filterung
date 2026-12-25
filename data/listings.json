@@ -1349,6 +1349,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.12895267.html",
   "wg_size": 3
  },
+ "a01963e973acca9f": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Niendorf",
+  "features": [],
+  "found_at": "2026-12-25T20:07:49+00:00",
+  "id": "a01963e973acca9f",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 40.0,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "Kleinanzeigen",
+  "title": "WG Zimmer Zwischenmiete",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-zwischenmiete/3607511517-199-9491",
+  "wg_size": null
+ },
  "a1dd171ead7b42d2": {
   "available_from": "2027-01-01",
   "available_to": "2027-12-31",
