@@ -629,6 +629,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Alsterdorf.14448919.html",
   "wg_size": 3
  },
+ "5085eaf0efdf6e54": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Alsterdorf",
+  "features": [],
+  "found_at": "2026-12-25T10:43:44+00:00",
+  "id": "5085eaf0efdf6e54",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 17.14,
+  "rooms": null,
+  "size_m2": 35.0,
+  "source": "Kleinanzeigen",
+  "title": "2 Zimmer in WG Souterrain im renovierten Altbau zu vermieten.",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-in-wg-souterrain-im-renovierten-altbau-zu-vermieten-/3607140784-199-16438",
+  "wg_size": null
+ },
  "55eb0666f840b98c": {
   "available_from": "2027-01-01",
   "available_to": null,
@@ -718,6 +736,24 @@
   "title": "Möbliertes 9 qm großes WG-Zimmer mit eigenem Balkon zum 01.02. in Hamburg Heimfeld - Nahe der TUHH",
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-mit-eigenem-balkon-zum-01-02-in-hamburg-heimfeld-nahe-der-tuhh/3607016368-199-16405",
   "wg_size": null
+ },
+ "5e74c59c88523f61": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Bahrenfeld",
+  "features": [],
+  "found_at": "2026-12-25T10:43:36+00:00",
+  "id": "5e74c59c88523f61",
+  "kind": "wg",
+  "notified": true,
+  "price": 475.0,
+  "price_per_m2": 39.58,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "4er WG mit Kaminofen und Garten in Villa",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Bahrenfeld.14457926.html",
+  "wg_size": 4
  },
  "67168c176e25b18d": {
   "available_from": null,
@@ -1024,6 +1060,24 @@
   "title": "Fritz-Flinte-Ring, Hamburg",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.12895267.html",
   "wg_size": 3
+ },
+ "a1dd171ead7b42d2": {
+  "available_from": "2027-01-01",
+  "available_to": "2027-12-31",
+  "district": "Rahlstedt",
+  "features": [],
+  "found_at": "2026-12-25T10:43:36+00:00",
+  "id": "a1dd171ead7b42d2",
+  "kind": "wg",
+  "notified": true,
+  "price": 550.0,
+  "price_per_m2": 36.67,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "**Zimmer frei in HH-Rahlstedt! Auch Tages-/Wochenmiete!**",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rahlstedt.4157898.html",
+  "wg_size": 2
  },
  "a3d65de3f08adba7": {
   "available_from": "2026-12-24",
