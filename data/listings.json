@@ -665,6 +665,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Uhlenhorst.13741416.html",
   "wg_size": 2
  },
+ "43c0ae7ae8e8a44e": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Ottensen",
+  "features": [],
+  "found_at": "2026-12-26T16:02:03+00:00",
+  "id": "43c0ae7ae8e8a44e",
+  "kind": "wg",
+  "notified": true,
+  "price": 508.0,
+  "price_per_m2": 39.08,
+  "rooms": null,
+  "size_m2": 13.0,
+  "source": "WG-Gesucht",
+  "title": "WG-Erneuerung  (ab ca. 30-55 Jahre alt) zwei Zimmer (13 und 16qm)",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Ottensen.7507797.html",
+  "wg_size": 3
+ },
  "45e06089a2fddf1d": {
   "available_from": "2027-01-01",
   "available_to": null,
