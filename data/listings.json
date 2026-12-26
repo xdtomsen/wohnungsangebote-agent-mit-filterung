@@ -2249,6 +2249,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/zimmer-in-3er-wg-all-inclusive-moebliert-plug-play/3607028340-199-9441",
   "wg_size": 3
  },
+ "e23740c3fe4efa27": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Hammerbrook",
+  "features": [],
+  "found_at": "2026-12-26T17:36:16+00:00",
+  "id": "e23740c3fe4efa27",
+  "kind": "wg",
+  "notified": true,
+  "price": 300.0,
+  "price_per_m2": 300.0,
+  "rooms": null,
+  "size_m2": 1.0,
+  "source": "Kleinanzeigen",
+  "title": "WG Zimmer 8 min zu Fuß von Hbf",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-8-min-zu-fuss-von-hbf/3608065574-199-9416",
+  "wg_size": null
+ },
  "e273c21cc1359249": {
   "available_from": "2027-03-01",
   "available_to": null,
