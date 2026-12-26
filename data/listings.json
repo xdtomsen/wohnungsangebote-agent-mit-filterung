@@ -1547,6 +1547,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16qm-gross-in-hamburg-harburg-rathaus-direkt-an-der-s-bahn-haltestelle-zum-01-02-/3606946838-199-9445",
   "wg_size": null
  },
+ "8683faaddb19e648": {
+  "available_from": "2026-12-26",
+  "available_to": null,
+  "district": "Altona-Nord",
+  "features": [],
+  "found_at": "2026-12-26T22:34:32+00:00",
+  "id": "8683faaddb19e648",
+  "kind": "wg",
+  "notified": true,
+  "price": 450.0,
+  "price_per_m2": 45.0,
+  "rooms": null,
+  "size_m2": 10.0,
+  "source": "WG-Gesucht",
+  "title": "10qm Zimmer frei in Hamburg Altona-Nord bei Ronald (51) und Wilma (9) für FRAU (25-60)",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Altona-Nord.10336400.html",
+  "wg_size": 3
+ },
  "8ac2431a1ca95642": {
   "available_from": "2027-02-01",
   "available_to": null,
