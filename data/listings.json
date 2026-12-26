@@ -737,6 +737,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Ottensen.7507797.html",
   "wg_size": 3
  },
+ "44c0777df7e179a1": {
+  "available_from": "2027-03-01",
+  "available_to": null,
+  "district": "Horn",
+  "features": [],
+  "found_at": "2026-12-26T20:33:16+00:00",
+  "id": "44c0777df7e179a1",
+  "kind": "wg",
+  "notified": true,
+  "price": 620.0,
+  "price_per_m2": 62.0,
+  "rooms": null,
+  "size_m2": 10.0,
+  "source": "WG-Gesucht",
+  "title": "4-er WG zum 01.03",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Horn.10955126.html",
+  "wg_size": 4
+ },
  "45e06089a2fddf1d": {
   "available_from": "2027-01-01",
   "available_to": null,
@@ -1078,6 +1096,24 @@
   "title": "Helle ruhige 16 qm in 2er WG , 300m zur Alster,  in Eppendorf",
   "url": "https://www.kleinanzeigen.de/s-anzeige/helle-ruhige-16-qm-in-2er-wg-300m-zur-alster-in-eppendorf/3607668644-199-9476",
   "wg_size": 2
+ },
+ "5bf3f8c7edcec7c8": {
+  "available_from": "2027-01-17",
+  "available_to": null,
+  "district": "Barmbek-Nord",
+  "features": [],
+  "found_at": "2026-12-26T20:33:16+00:00",
+  "id": "5bf3f8c7edcec7c8",
+  "kind": "wg",
+  "notified": true,
+  "price": 429.0,
+  "price_per_m2": 35.75,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "WG-Zimmer ab 16.1 oder 1.2,  auch befristet mietbar :)",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.9528752.html",
+  "wg_size": 3
  },
  "5d72f75d4b6393bc": {
   "available_from": "2027-02-01",
