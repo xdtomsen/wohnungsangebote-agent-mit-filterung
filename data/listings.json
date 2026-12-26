@@ -395,6 +395,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/wohnen-mal-anders-bitte-vernuenftig-lesen-danke/3605979098-199-30469",
   "wg_size": null
  },
+ "349b775b73d839cc": {
+  "available_from": "2027-01-01",
+  "available_to": "2027-12-31",
+  "district": "Winterhude",
+  "features": [],
+  "found_at": "2026-12-26T11:30:15+00:00",
+  "id": "349b775b73d839cc",
+  "kind": "wg",
+  "notified": true,
+  "price": 560.0,
+  "price_per_m2": 37.33,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "Schönes WG-Zimmer zwischen Alster und Stadtpark (Mühlenkamp-Nähe)",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Winterhude.14294319.html",
+  "wg_size": 2
+ },
  "355e756a965c6fd4": {
   "available_from": "2026-12-31",
   "available_to": null,
@@ -1384,6 +1402,24 @@
   "title": "Möbliertes 9 qm großes WG-Zimmer zum 01.02 in Hamburg Horn",
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-zum-01-02-in-hamburg-horn/3607101858-199-27970",
   "wg_size": 3
+ },
+ "8dc7fed23b664db2": {
+  "available_from": "2027-03-01",
+  "available_to": null,
+  "district": "Hamburg Heimfeld",
+  "features": [],
+  "found_at": "2026-12-26T11:30:24+00:00",
+  "id": "8dc7fed23b664db2",
+  "kind": "wg",
+  "notified": true,
+  "price": 649.0,
+  "price_per_m2": 64.9,
+  "rooms": null,
+  "size_m2": 10.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 10 qm großes WG-Zimmer zum 01.03. - Nähe TUHH",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-10-qm-grosses-wg-zimmer-zum-01-03-naehe-tuhh/3607749082-199-16405",
+  "wg_size": null
  },
  "8dfa0bca62b0f8f1": {
   "available_from": "2027-04-01",
