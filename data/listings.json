@@ -1565,6 +1565,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-8-qm-wg-zimmer-zum-01-04-in-netter-6er-wg-hamburg-heimfeld-naehe-der-tuhh/3607187855-199-16405",
   "wg_size": 6
  },
+ "91c3e828da75111e": {
+  "available_from": "2027-01-15",
+  "available_to": null,
+  "district": "Barmbek-Nord",
+  "features": [],
+  "found_at": "2026-12-26T18:38:24+00:00",
+  "id": "91c3e828da75111e",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 60.0,
+  "rooms": null,
+  "size_m2": 10.0,
+  "source": "WG-Gesucht",
+  "title": "Helles Zimmer in gemütlicher 2er-Frauen-WG | Nur 25 Min. ins Hamburger Zentrum | 600 € warm",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.13703464.html",
+  "wg_size": 2
+ },
  "9a5565e91d5bfc21": {
   "available_from": "2027-10-01",
   "available_to": null,
