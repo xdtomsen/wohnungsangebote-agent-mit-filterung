@@ -791,6 +791,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Alsterdorf.14448919.html",
   "wg_size": 3
  },
+ "4ee800a47048bcbe": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Hohenfelde",
+  "features": [],
+  "found_at": "2026-12-26T09:35:28+00:00",
+  "id": "4ee800a47048bcbe",
+  "kind": "wg",
+  "notified": true,
+  "price": 555.0,
+  "price_per_m2": 69.38,
+  "rooms": null,
+  "size_m2": 8.0,
+  "source": "WG-Gesucht",
+  "title": "Ruhiges Zimmer in 2er WG in Hohenfelde",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hohenfelde.14476343.html",
+  "wg_size": 2
+ },
  "5085eaf0efdf6e54": {
   "available_from": null,
   "available_to": null,
@@ -899,6 +917,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-mit-eigenem-balkon-zum-01-02-in-hamburg-heimfeld-nahe-der-tuhh/3607016368-199-16405",
   "wg_size": null
  },
+ "5b0dc311f96e43d9": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Eppendorf",
+  "features": [],
+  "found_at": "2026-12-26T09:35:35+00:00",
+  "id": "5b0dc311f96e43d9",
+  "kind": "wg",
+  "notified": true,
+  "price": 450.0,
+  "price_per_m2": 6.92,
+  "rooms": null,
+  "size_m2": 65.0,
+  "source": "Kleinanzeigen",
+  "title": "Helle ruhige 16 qm in 2er WG , 300m zur Alster,  in Eppendorf",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/helle-ruhige-16-qm-in-2er-wg-300m-zur-alster-in-eppendorf/3607668644-199-9476",
+  "wg_size": 2
+ },
  "5d72f75d4b6393bc": {
   "available_from": "2027-02-01",
   "available_to": null,
@@ -933,6 +969,24 @@
   "source": "WG-Gesucht",
   "title": "4er WG mit Kaminofen und Garten in Villa",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Bahrenfeld.14457926.html",
+  "wg_size": 4
+ },
+ "5e9442cfd1141fa9": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Jenfeld",
+  "features": [],
+  "found_at": "2026-12-26T09:35:28+00:00",
+  "id": "5e9442cfd1141fa9",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 65.0,
+  "rooms": null,
+  "size_m2": 10.0,
+  "source": "WG-Gesucht",
+  "title": "Frauen-WG in Hamburg-Jenfeld – ab Februar verfügbar!",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Jenfeld.14531016.html",
   "wg_size": 4
  },
  "5ec4f16f7d99b420": {
