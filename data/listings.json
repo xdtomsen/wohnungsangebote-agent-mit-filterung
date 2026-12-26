@@ -485,6 +485,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Langenhorn.14219884.html",
   "wg_size": 3
  },
+ "381306844a71706e": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-26T13:42:23+00:00",
+  "id": "381306844a71706e",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 27.08,
+  "rooms": null,
+  "size_m2": 24.0,
+  "source": "WG-Gesucht",
+  "title": "Großes Zimmer im Einfamilienhaus mit Garten",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.11108247.html",
+  "wg_size": 3
+ },
  "3880cf9e99b00be8": {
   "available_from": "2027-03-01",
   "available_to": null,
@@ -609,6 +627,24 @@
   "source": "WG-Gesucht",
   "title": "3er WG in Hohenfelde, nahe U3 Lübecker Str",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hohenfelde.8588153.html",
+  "wg_size": 3
+ },
+ "3e31fc4edb95e367": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Hamburg",
+  "features": [],
+  "found_at": "2026-12-26T13:42:23+00:00",
+  "id": "3e31fc4edb95e367",
+  "kind": "wg",
+  "notified": true,
+  "price": 580.0,
+  "price_per_m2": 48.33,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "WG Zimmer  22159 Hamburg",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-22159.14487370.html",
   "wg_size": 3
  },
  "43754d08aeedd76b": {
@@ -1240,6 +1276,24 @@
   "title": "Gemütliche Haus-WG sucht neue Mitbewohnerin (Frau) für 22m2 Zimmer",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rissen.8254022.html",
   "wg_size": 4
+ },
+ "801dfb337ff4a87e": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-26T13:42:32+00:00",
+  "id": "801dfb337ff4a87e",
+  "kind": "wg",
+  "notified": true,
+  "price": 629.0,
+  "price_per_m2": 39.31,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "Kleinanzeigen",
+  "title": "Unmöbliertes WG Zimmer - 16qm groß - in Hamburg Harburg- Rathaus - direkt an der S-Bahn Haltestelle - zum 01.02.",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16qm-gross-in-hamburg-harburg-rathaus-direkt-an-der-s-bahn-haltestelle-zum-01-02-/3607881188-199-9445",
+  "wg_size": null
  },
  "80aff99b1c622e67": {
   "available_from": "2027-02-01",
@@ -2248,6 +2302,24 @@
   "title": "Schönes WG Zimmer in 2er WG – ALL INCLUSIVE",
   "url": "https://www.kleinanzeigen.de/s-anzeige/schoenes-wg-zimmer-in-2er-wg-all-inclusive/3597643520-199-27971",
   "wg_size": 2
+ },
+ "f93ccd90b8f36ced": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Hamburg Horn",
+  "features": [],
+  "found_at": "2026-12-26T13:42:32+00:00",
+  "id": "f93ccd90b8f36ced",
+  "kind": "wg",
+  "notified": true,
+  "price": 639.0,
+  "price_per_m2": 71.0,
+  "rooms": null,
+  "size_m2": 9.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 9 qm großes WG-Zimmer zum 01.02 in Hamburg Horn",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-zum-01-02-in-hamburg-horn/3607859238-199-27970",
+  "wg_size": 3
  },
  "faeb85a0a3f4ea12": {
   "available_from": "2026-12-24",
