@@ -1673,6 +1673,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-8-qm-wg-zimmer-zum-01-04-in-netter-6er-wg-hamburg-heimfeld-naehe-der-tuhh/3607187855-199-16405",
   "wg_size": 6
  },
+ "912eb26c4ba50f6f": {
+  "available_from": "2026-11-28",
+  "available_to": "2028-12-01",
+  "district": "Schenefeld",
+  "features": [],
+  "found_at": "2026-12-26T21:04:29+00:00",
+  "id": "912eb26c4ba50f6f",
+  "kind": "wg",
+  "notified": true,
+  "price": 590.0,
+  "price_per_m2": 32.78,
+  "rooms": null,
+  "size_m2": 18.0,
+  "source": "WG-Gesucht",
+  "title": "Möbliertes Zimmer in einem großen Haus mit Garten/ Furnished Room in a Large House with Garden /",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Schenefeld.5582615.html",
+  "wg_size": 8
+ },
  "91c3e828da75111e": {
   "available_from": "2027-01-15",
   "available_to": null,
