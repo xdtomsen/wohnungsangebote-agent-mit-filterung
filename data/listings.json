@@ -1187,6 +1187,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg.14331135.html",
   "wg_size": 3
  },
+ "710e1b38126c9532": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Lohbrügge",
+  "features": [],
+  "found_at": "2026-12-26T15:02:29+00:00",
+  "id": "710e1b38126c9532",
+  "kind": "wg",
+  "notified": true,
+  "price": 420.0,
+  "price_per_m2": 26.25,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "WG-Gesucht",
+  "title": "Zimmer frei in 5er WG im Grünen :) Gerne FLINTA und politisch stabile Menschen ;)",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Lohbruegge.13778993.html",
+  "wg_size": 5
+ },
  "71d6df4fd27b4e8a": {
   "available_from": "2027-01-01",
   "available_to": null,
@@ -1636,6 +1654,24 @@
   "title": "**Zimmer frei in HH-Rahlstedt! Auch Tages-/Wochenmiete!**",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rahlstedt.4157898.html",
   "wg_size": 2
+ },
+ "a2e8d3d8ac0cbb85": {
+  "available_from": "2027-01-15",
+  "available_to": null,
+  "district": "Ottensen",
+  "features": [],
+  "found_at": "2026-12-26T15:02:29+00:00",
+  "id": "a2e8d3d8ac0cbb85",
+  "kind": "wg",
+  "notified": true,
+  "price": 496.0,
+  "price_per_m2": 38.15,
+  "rooms": null,
+  "size_m2": 13.0,
+  "source": "WG-Gesucht",
+  "title": "Mitbewohnerin für 3er-WG an der Kreuzkirche gesucht",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Ottensen.14531643.html",
+  "wg_size": 3
  },
  "a3d65de3f08adba7": {
   "available_from": "2026-12-24",
