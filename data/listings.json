@@ -2141,6 +2141,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Heimfeld.12571029.html",
   "wg_size": 4
  },
+ "f5b26871853a6337": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Hamm",
+  "features": [],
+  "found_at": "2026-12-26T11:02:38+00:00",
+  "id": "f5b26871853a6337",
+  "kind": "wg",
+  "notified": true,
+  "price": 560.0,
+  "price_per_m2": 10.18,
+  "rooms": null,
+  "size_m2": 55.0,
+  "source": "Kleinanzeigen",
+  "title": "Schönes WG Zimmer in 2er WG – ALL INCLUSIVE",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/schoenes-wg-zimmer-in-2er-wg-all-inclusive/3597643520-199-27971",
+  "wg_size": 2
+ },
  "faeb85a0a3f4ea12": {
   "available_from": "2026-12-24",
   "available_to": null,
