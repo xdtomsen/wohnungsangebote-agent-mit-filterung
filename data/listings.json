@@ -611,6 +611,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Horn.7966000.html",
   "wg_size": 4
  },
+ "3a9439d2fcbb8cc6": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Hamburg Heimfeld",
+  "features": [],
+  "found_at": "2026-12-26T20:03:45+00:00",
+  "id": "3a9439d2fcbb8cc6",
+  "kind": "wg",
+  "notified": true,
+  "price": 599.0,
+  "price_per_m2": 66.56,
+  "rooms": null,
+  "size_m2": 9.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 9 qm großes WG-Zimmer mit eigenem Balkon zum 01.02. in Hamburg Heimfeld - Nahe der TUHH",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-mit-eigenem-balkon-zum-01-02-in-hamburg-heimfeld-nahe-der-tuhh/3608157998-199-16405",
+  "wg_size": null
+ },
  "3af49d8fb3e83f47": {
   "available_from": "2027-02-01",
   "available_to": null,
@@ -2428,6 +2446,24 @@
   "title": "WG-Zimmer in Hamburg-Heimfeld",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Heimfeld.12571029.html",
   "wg_size": 4
+ },
+ "f046638f09a0415b": {
+  "available_from": "2026-12-26",
+  "available_to": null,
+  "district": "Eimsbüttel",
+  "features": [],
+  "found_at": "2026-12-26T20:03:34+00:00",
+  "id": "f046638f09a0415b",
+  "kind": "wg",
+  "notified": true,
+  "price": 400.0,
+  "price_per_m2": 28.57,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "Studenten WG sucht nette/n Mitbewohner/in",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eimsbuettel.14283984.html",
+  "wg_size": 10
  },
  "f5b26871853a6337": {
   "available_from": null,
