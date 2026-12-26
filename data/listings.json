@@ -593,6 +593,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/schoenes-renoviertes-modern-moebliertes-wg-zimmer-zu-vermieten/3606063846-199-23468",
   "wg_size": null
  },
+ "3ddd137f25bdb860": {
+  "available_from": "2026-12-26",
+  "available_to": null,
+  "district": "Hohenfelde",
+  "features": [],
+  "found_at": "2026-12-26T12:43:55+00:00",
+  "id": "3ddd137f25bdb860",
+  "kind": "wg",
+  "notified": true,
+  "price": 540.0,
+  "price_per_m2": 49.09,
+  "rooms": null,
+  "size_m2": 11.0,
+  "source": "WG-Gesucht",
+  "title": "3er WG in Hohenfelde, nahe U3 Lübecker Str",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hohenfelde.8588153.html",
+  "wg_size": 3
+ },
  "43754d08aeedd76b": {
   "available_from": "2027-01-15",
   "available_to": null,
