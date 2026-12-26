@@ -1097,6 +1097,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16qm-gross-in-hamburg-harburg-rathaus-direkt-an-der-s-bahn-haltestelle-zum-01-02-/3607288586-199-9445",
   "wg_size": null
  },
+ "6c739573e6fd1ffb": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Bergedorf",
+  "features": [],
+  "found_at": "2026-12-26T12:00:53+00:00",
+  "id": "6c739573e6fd1ffb",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 30.0,
+  "rooms": null,
+  "size_m2": 20.0,
+  "source": "Kleinanzeigen",
+  "title": "Mitbewohnerin (GL/SH) gesucht, im RH",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/mitbewohnerin-gl-sh-gesucht-im-rh/3607800864-199-26492",
+  "wg_size": null
+ },
  "703d563701f8c562": {
   "available_from": "2026-11-16",
   "available_to": null,
@@ -1709,6 +1727,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-10-qm-grosses-wg-zimmer-zum-01-03-naehe-tuhh/3607268153-199-16405",
   "wg_size": null
  },
+ "b745c77452bed038": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-26T12:00:45+00:00",
+  "id": "b745c77452bed038",
+  "kind": "wg",
+  "notified": true,
+  "price": 469.0,
+  "price_per_m2": 39.08,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "Zimmer in 4er-Frauen-WG in Harburg – Deutschsprachige Mitbewohnerin gesucht |  2 Min. zur TUHH |  Langfristig ab Februar 2027",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.14531376.html",
+  "wg_size": 4
+ },
  "b928389d7c222db9": {
   "available_from": null,
   "available_to": null,
@@ -2212,6 +2248,24 @@
   "title": "Möbliertes WG-Zimmer 500m vom Regional- und S-Bahnhof Pinneberg",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Pinneberg.6828636.html",
   "wg_size": 3
+ },
+ "fb8d2dd6d329eed2": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Eimsbüttel (Stadtteil)",
+  "features": [],
+  "found_at": "2026-12-26T12:00:53+00:00",
+  "id": "fb8d2dd6d329eed2",
+  "kind": "wg",
+  "notified": true,
+  "price": 570.0,
+  "price_per_m2": 11.4,
+  "rooms": null,
+  "size_m2": 50.0,
+  "source": "Kleinanzeigen",
+  "title": "Kleines Zimmer nahe Osterstraße , mit Garten, später ganze Whg.",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/kleines-zimmer-nahe-osterstrasse-mit-garten-spaeter-ganze-whg-/3607790971-199-9428",
+  "wg_size": null
  },
  "fd78a661dc6817fa": {
   "available_from": "2026-12-31",
