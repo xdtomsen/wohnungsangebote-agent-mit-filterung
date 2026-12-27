@@ -2699,6 +2699,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/schoenes-wg-zimmer-in-2er-wg-all-inclusive/3597643520-199-27971",
   "wg_size": 2
  },
+ "f7e2683429bba58a": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Heimfeld",
+  "features": [],
+  "found_at": "2026-12-27T10:13:28+00:00",
+  "id": "f7e2683429bba58a",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 18.52,
+  "rooms": null,
+  "size_m2": 27.0,
+  "source": "WG-Gesucht",
+  "title": "FREIES WG-ZIMMER IN ALTBAUVILLA // 1KM ZUR TUHH",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Heimfeld.13804460.html",
+  "wg_size": 7
+ },
  "f93ccd90b8f36ced": {
   "available_from": "2027-02-01",
   "available_to": null,
