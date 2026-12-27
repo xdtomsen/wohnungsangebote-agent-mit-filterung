@@ -2249,6 +2249,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hamburg.14446920.html",
   "wg_size": 4
  },
+ "c35da50fe4572a7e": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Barmbek-Süd",
+  "features": [],
+  "found_at": "2026-12-27T11:39:22+00:00",
+  "id": "c35da50fe4572a7e",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 6.19,
+  "rooms": null,
+  "size_m2": 105.0,
+  "source": "Kleinanzeigen",
+  "title": "WG Zimmer sehr zentral",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-sehr-zentral/3608453748-199-16396",
+  "wg_size": null
+ },
  "c38c18696ad73938": {
   "available_from": "2027-04-01",
   "available_to": null,
