@@ -35,6 +35,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-mit-eigenem-balkon-zum-01-02-in-hamburg-heimfeld-nahe-der-tuhh/3607340906-199-16405",
   "wg_size": null
  },
+ "0569564ebb8db0fc": {
+  "available_from": "2027-01-15",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-27T09:37:16+00:00",
+  "id": "0569564ebb8db0fc",
+  "kind": "wg",
+  "notified": true,
+  "price": 430.0,
+  "price_per_m2": 35.83,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "Nettes Zimmer in Hamburg-Harburg",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.13176710.html",
+  "wg_size": 4
+ },
  "05a1076f93e6accd": {
   "available_from": null,
   "available_to": null,
@@ -2267,6 +2285,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-8-qm-wg-zimmer-zum-01-04-in-netter-6er-wg-hamburg-heimfeld-naehe-der-tuhh/3606732411-199-16405",
   "wg_size": 6
  },
+ "ccaa6b7d2f5435e0": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Bergedorf",
+  "features": [],
+  "found_at": "2026-12-27T09:37:23+00:00",
+  "id": "ccaa6b7d2f5435e0",
+  "kind": "",
+  "notified": true,
+  "price": 550.0,
+  "price_per_m2": 32.35,
+  "rooms": null,
+  "size_m2": 17.0,
+  "source": "Kleinanzeigen",
+  "title": "",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wgzimmer-17qm-in-bergedorf/3608325292-199-16432",
+  "wg_size": null
+ },
  "d100a554a40dcd3f": {
   "available_from": "2027-01-01",
   "available_to": null,
@@ -2482,6 +2518,24 @@
   "title": "WG- Zimmer in Horn",
   "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-in-horn/3592153877-199-27970",
   "wg_size": 2
+ },
+ "e0fd687be1baebcb": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Lurup",
+  "features": [],
+  "found_at": "2026-12-27T09:37:23+00:00",
+  "id": "e0fd687be1baebcb",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 37.5,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "Kleinanzeigen",
+  "title": "WG-Zimmer in einem Toplage",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-in-einem-toplage/3608317000-199-9439",
+  "wg_size": null
  },
  "e137fda07c59292f": {
   "available_from": null,
