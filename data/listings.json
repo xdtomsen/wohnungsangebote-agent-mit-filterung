@@ -1223,6 +1223,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Jenfeld.14531016.html",
   "wg_size": 4
  },
+ "5e975982f0dc42b4": {
+  "available_from": "2026-12-27",
+  "available_to": null,
+  "district": "Barmbek-Nord",
+  "features": [],
+  "found_at": "2026-12-27T14:31:45+00:00",
+  "id": "5e975982f0dc42b4",
+  "kind": "wg",
+  "notified": true,
+  "price": 530.0,
+  "price_per_m2": 29.44,
+  "rooms": null,
+  "size_m2": 18.0,
+  "source": "WG-Gesucht",
+  "title": "Helles. Großes Zimmer mit Balkon zu vermieten",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.11963704.html",
+  "wg_size": 2
+ },
  "5ec4f16f7d99b420": {
   "available_from": null,
   "available_to": null,
@@ -1636,6 +1654,24 @@
   "title": "10qm Zimmer frei in Hamburg Altona-Nord bei Ronald (51) und Wilma (9) für FRAU (25-60)",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Altona-Nord.10336400.html",
   "wg_size": 3
+ },
+ "87f0b17571d48e5f": {
+  "available_from": "2027-02-16",
+  "available_to": null,
+  "district": "HafenCity",
+  "features": [],
+  "found_at": "2026-12-27T14:31:45+00:00",
+  "id": "87f0b17571d48e5f",
+  "kind": "wg",
+  "notified": true,
+  "price": 640.0,
+  "price_per_m2": 23.7,
+  "rooms": null,
+  "size_m2": 27.0,
+  "source": "WG-Gesucht",
+  "title": "WG mit Teenager",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-HafenCity.11007533.html",
+  "wg_size": 4
  },
  "8ac2431a1ca95642": {
   "available_from": "2027-02-01",
