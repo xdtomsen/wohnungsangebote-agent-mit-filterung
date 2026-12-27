@@ -1403,6 +1403,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.14508799.html",
   "wg_size": 3
  },
+ "75a44a987a7bdbf7": {
+  "available_from": "2027-04-01",
+  "available_to": null,
+  "district": "Hamburg Heimfeld",
+  "features": [],
+  "found_at": "2026-12-27T08:41:51+00:00",
+  "id": "75a44a987a7bdbf7",
+  "kind": "wg",
+  "notified": true,
+  "price": 649.0,
+  "price_per_m2": 81.12,
+  "rooms": null,
+  "size_m2": 8.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 8 qm WG-Zimmer zum 01.04. in netter 6er WG -Hamburg Heimfeld - Nähe der TUHH",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-8-qm-wg-zimmer-zum-01-04-in-netter-6er-wg-hamburg-heimfeld-naehe-der-tuhh/3608297492-199-16405",
+  "wg_size": 6
+ },
  "75e98558f33ea5b0": {
   "available_from": null,
   "available_to": null,
@@ -1798,6 +1816,24 @@
   "title": "Unmöbliertes WG-Zimmer - 16,5 qm groß - ab sofort in Hamburg-Harburg",
   "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16-5-qm-gross-ab-sofort-in-hamburg-harburg/3607191076-199-9445",
   "wg_size": null
+ },
+ "9be5932004135545": {
+  "available_from": "2027-01-10",
+  "available_to": null,
+  "district": "Altona-Altstadt",
+  "features": [],
+  "found_at": "2026-12-27T08:41:42+00:00",
+  "id": "9be5932004135545",
+  "kind": "wg",
+  "notified": true,
+  "price": 550.0,
+  "price_per_m2": 39.29,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "Gemütliche und bequeme Zwei-Zimmer-Flatshare in der Nähe von Transport",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Altona-Altstadt.14501222.html",
+  "wg_size": 2
  },
  "9c2b3f966b778033": {
   "available_from": "2027-01-15",
