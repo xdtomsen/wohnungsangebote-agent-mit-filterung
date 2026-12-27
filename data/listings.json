@@ -881,6 +881,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Sued.9394969.html",
   "wg_size": 3
  },
+ "49a7a7d5b0c30f0c": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-27T07:51:27+00:00",
+  "id": "49a7a7d5b0c30f0c",
+  "kind": "wg",
+  "notified": true,
+  "price": 450.0,
+  "price_per_m2": 9.78,
+  "rooms": null,
+  "size_m2": 46.0,
+  "source": "Kleinanzeigen",
+  "title": "1 WG Zimmer in Harburg zu vermieten",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/1-wg-zimmer-in-harburg-zu-vermieten/3608280186-199-9445",
+  "wg_size": null
+ },
  "49e20edc5d1dcba2": {
   "available_from": "2027-01-04",
   "available_to": null,
