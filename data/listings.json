@@ -1961,6 +1961,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.7925216.html",
   "wg_size": 8
  },
+ "a4af062ef1bf106c": {
+  "available_from": "2027-03-01",
+  "available_to": null,
+  "district": "Hamburg Heimfeld",
+  "features": [],
+  "found_at": "2026-12-27T11:03:35+00:00",
+  "id": "a4af062ef1bf106c",
+  "kind": "wg",
+  "notified": true,
+  "price": 649.0,
+  "price_per_m2": 64.9,
+  "rooms": null,
+  "size_m2": 10.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 10 qm großes WG-Zimmer zum 01.03. - Nähe TUHH",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-10-qm-grosses-wg-zimmer-zum-01-03-naehe-tuhh/3608446935-199-16405",
+  "wg_size": null
+ },
  "a54472139c5b7ed7": {
   "available_from": "2027-01-15",
   "available_to": null,
