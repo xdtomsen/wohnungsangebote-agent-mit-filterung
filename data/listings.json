@@ -197,6 +197,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harvestehude.10052910.html",
   "wg_size": 7
  },
+ "1cc0b20056602aed": {
+  "available_from": "2027-08-01",
+  "available_to": null,
+  "district": "Kirchdorf",
+  "features": [],
+  "found_at": "2026-12-27T19:36:32+00:00",
+  "id": "1cc0b20056602aed",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 37.5,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "WG-Gesucht",
+  "title": "Ein WG Zimmer für Studenten in heller 2er WG zentral in Hamburg-Wilhelmsburg-Kirchdorf",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Kirchdorf.11325376.html",
+  "wg_size": 2
+ },
  "1da7d93ffbbf3326": {
   "available_from": "2027-01-01",
   "available_to": null,
@@ -1385,6 +1403,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/mitbewohnerin-gl-sh-gesucht-im-rh/3607800864-199-26492",
   "wg_size": null
  },
+ "6cf0bdb42d199f40": {
+  "available_from": "2027-03-01",
+  "available_to": null,
+  "district": "Eppendorf",
+  "features": [],
+  "found_at": "2026-12-27T19:36:32+00:00",
+  "id": "6cf0bdb42d199f40",
+  "kind": "wg",
+  "notified": true,
+  "price": 640.0,
+  "price_per_m2": 35.56,
+  "rooms": null,
+  "size_m2": 18.0,
+  "source": "WG-Gesucht",
+  "title": "Eppendorf-WG-Zimmer, Hauptmiete",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eppendorf.14535294.html",
+  "wg_size": 4
+ },
  "703d563701f8c562": {
   "available_from": "2026-11-16",
   "available_to": null,
@@ -1655,6 +1691,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Sued.14248845.html",
   "wg_size": 3
  },
+ "841801cc71ae9b83": {
+  "available_from": "2027-01-01",
+  "available_to": "2027-12-31",
+  "district": "Rotherbaum Eimsbüttel",
+  "features": [],
+  "found_at": "2026-12-27T19:36:32+00:00",
+  "id": "841801cc71ae9b83",
+  "kind": "wg",
+  "notified": true,
+  "price": 645.0,
+  "price_per_m2": 40.31,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "WG-Gesucht",
+  "title": "Hübsches Zimmer im Grindelviertel",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rotherbaum-Eimsbuettel.7716105.html",
+  "wg_size": 2
+ },
  "8470250bd2eac7c6": {
   "available_from": "2027-02-01",
   "available_to": null,
@@ -1888,6 +1942,24 @@
   "title": "Helles Zimmer in gemütlicher 2er-Frauen-WG | Nur 25 Min. ins Hamburger Zentrum | 600 € warm",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.13703464.html",
   "wg_size": 2
+ },
+ "9950fb45840e8efe": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Kirchwerder",
+  "features": [],
+  "found_at": "2026-12-27T19:36:42+00:00",
+  "id": "9950fb45840e8efe",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 33.33,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "Kleinanzeigen",
+  "title": "Zummer Untermiete",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/zummer-untermiete/3609019601-199-18570",
+  "wg_size": null
  },
  "9a5565e91d5bfc21": {
   "available_from": "2027-10-01",
