@@ -1511,6 +1511,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eimsbuettel.10065254.html",
   "wg_size": 2
  },
+ "7304c03aa8d10515": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "St. Pauli",
+  "features": [],
+  "found_at": "2026-12-27T20:05:31+00:00",
+  "id": "7304c03aa8d10515",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 22.73,
+  "rooms": null,
+  "size_m2": 22.0,
+  "source": "WG-Gesucht",
+  "title": "Großes Zimmer auf St. Pauli in wunderschöner Altbauwohnung",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-St-Pauli.3209101.html",
+  "wg_size": 3
+ },
  "736244c637c8d059": {
   "available_from": "2026-12-24",
   "available_to": null,
@@ -1582,6 +1600,24 @@
   "title": "🏡 Helles 15 m2 WG-Zimmer in freundlicher 4er-WG",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.14531922.html",
   "wg_size": 4
+ },
+ "77cc671dc269a5fe": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Wandsbek",
+  "features": [],
+  "found_at": "2026-12-27T20:05:31+00:00",
+  "id": "77cc671dc269a5fe",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 54.17,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "Vollmöbliertes Zimmer in 2er-WG (70 m2) in Hamburg-Wandsbek // Furnished room in relaxed 2-person WG",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Wandsbek.14498179.html",
+  "wg_size": 2
  },
  "79087f2ff7140c45": {
   "available_from": "2026-12-23",
@@ -1907,6 +1943,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-8-qm-wg-zimmer-zum-01-04-in-netter-6er-wg-hamburg-heimfeld-naehe-der-tuhh/3607187855-199-16405",
   "wg_size": 6
  },
+ "8f38ea3bb206364f": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-27T20:05:41+00:00",
+  "id": "8f38ea3bb206364f",
+  "kind": "wg",
+  "notified": true,
+  "price": 599.0,
+  "price_per_m2": 36.3,
+  "rooms": null,
+  "size_m2": 16.5,
+  "source": "Kleinanzeigen",
+  "title": "Unmöbliertes WG-Zimmer - 16,5 qm groß - ab sofort in Hamburg-Harburg",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16-5-qm-gross-ab-sofort-in-hamburg-harburg/3609076135-199-9445",
+  "wg_size": null
+ },
  "912eb26c4ba50f6f": {
   "available_from": "2026-11-28",
   "available_to": "2028-12-01",
@@ -2159,6 +2213,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-St-Pauli.14469351.html",
   "wg_size": 3
  },
+ "a6c4567405ac9046": {
+  "available_from": "2027-12-01",
+  "available_to": null,
+  "district": "Winterhude",
+  "features": [],
+  "found_at": "2026-12-27T20:05:31+00:00",
+  "id": "a6c4567405ac9046",
+  "kind": "wg",
+  "notified": true,
+  "price": 590.0,
+  "price_per_m2": 53.64,
+  "rooms": null,
+  "size_m2": 11.0,
+  "source": "WG-Gesucht",
+  "title": "Top-Lage, möbliertes Wg-Zimmer mit Blick ins Grüne",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Winterhude.6842885.html",
+  "wg_size": 3
+ },
  "a749e60d906fd6da": {
   "available_from": null,
   "available_to": null,
@@ -2193,6 +2265,24 @@
   "source": "WG-Gesucht",
   "title": "1 Zimmer in einer möblierten 2er-WG",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.14017141.html",
+  "wg_size": 2
+ },
+ "ab40d5f6005d5f1e": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Barmbek Süd",
+  "features": [],
+  "found_at": "2026-12-27T20:05:31+00:00",
+  "id": "ab40d5f6005d5f1e",
+  "kind": "wg",
+  "notified": true,
+  "price": 582.0,
+  "price_per_m2": 36.38,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "WG-Gesucht",
+  "title": "Schönes helles Zimmer zu vermieten",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Sued.9371756.html",
   "wg_size": 2
  },
  "ab89496087fadda4": {
