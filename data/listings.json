@@ -1943,6 +1943,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Neustadt.10955880.html",
   "wg_size": 2
  },
+ "b002b2fa8d02a383": {
+  "available_from": "2027-04-01",
+  "available_to": null,
+  "district": "Halstenbek",
+  "features": [],
+  "found_at": "2026-12-27T00:53:02+00:00",
+  "id": "b002b2fa8d02a383",
+  "kind": "wg",
+  "notified": true,
+  "price": 540.0,
+  "price_per_m2": 54.0,
+  "rooms": null,
+  "size_m2": 10.0,
+  "source": "WG-Gesucht",
+  "title": "🏡 Möbliertes WG-Zimmer in Halstenbek – 6min zur S-Bahn",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Halstenbek.12115079.html",
+  "wg_size": 3
+ },
  "b5286fe562eef28b": {
   "available_from": "2027-02-22",
   "available_to": null,
