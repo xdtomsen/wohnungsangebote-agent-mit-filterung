@@ -1061,6 +1061,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-in-wg-souterrain-im-renovierten-altbau-zu-vermieten-/3607140784-199-16438",
   "wg_size": null
  },
+ "53183804622eda52": {
+  "available_from": "2027-04-01",
+  "available_to": null,
+  "district": "Eimsbüttel",
+  "features": [],
+  "found_at": "2026-12-27T18:39:26+00:00",
+  "id": "53183804622eda52",
+  "kind": "wg",
+  "notified": true,
+  "price": 550.0,
+  "price_per_m2": 36.67,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "Möbliertes Zimmer im Eimsbüttler Schanzenviertel frei ab spätestens 01.04.2027 (frühere Anmietung möglich)",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eimsbuettel.2466145.html",
+  "wg_size": 3
+ },
  "55eb0666f840b98c": {
   "available_from": "2027-01-01",
   "available_to": null,
@@ -1384,6 +1402,24 @@
   "title": "Steindamm, Hamburg",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg.14331135.html",
   "wg_size": 3
+ },
+ "705baee652f680ec": {
+  "available_from": "2027-01-01",
+  "available_to": "2027-12-31",
+  "district": "Neustadt",
+  "features": [],
+  "found_at": "2026-12-27T18:39:26+00:00",
+  "id": "705baee652f680ec",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 65.0,
+  "rooms": null,
+  "size_m2": 10.0,
+  "source": "WG-Gesucht",
+  "title": "Zimmer an den Landungsbrücken",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Neustadt.14535169.html",
+  "wg_size": 2
  },
  "710e1b38126c9532": {
   "available_from": "2027-01-01",
