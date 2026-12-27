@@ -3059,6 +3059,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eimsbuettel.14283984.html",
   "wg_size": 10
  },
+ "f3bbff92d2f85002": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-27T22:03:36+00:00",
+  "id": "f3bbff92d2f85002",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 45.45,
+  "rooms": null,
+  "size_m2": 11.0,
+  "source": "WG-Gesucht",
+  "title": "WG-Zimmer in Hamburg-Harburg",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.13051639.html",
+  "wg_size": 4
+ },
  "f5b26871853a6337": {
   "available_from": null,
   "available_to": null,
