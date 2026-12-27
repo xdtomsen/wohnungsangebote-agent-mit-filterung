@@ -305,6 +305,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rahlstedt.12108292.html",
   "wg_size": 3
  },
+ "243f11259ac99538": {
+  "available_from": "2026-12-28",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-27T02:46:22+00:00",
+  "id": "243f11259ac99538",
+  "kind": "wg",
+  "notified": true,
+  "price": 570.0,
+  "price_per_m2": 43.85,
+  "rooms": null,
+  "size_m2": 13.0,
+  "source": "WG-Gesucht",
+  "title": "Frauen WG Zimmer 13 qm Möbiliert *Women Only* ab sofort",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.14532170.html",
+  "wg_size": 2
+ },
  "255c2e9b4ff9e827": {
   "available_from": null,
   "available_to": null,
