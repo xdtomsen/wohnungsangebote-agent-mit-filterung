@@ -845,6 +845,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Horn.10955126.html",
   "wg_size": 4
  },
+ "4534eea0e4352cc9": {
+  "available_from": "2026-12-28",
+  "available_to": null,
+  "district": "Alsterdorf",
+  "features": [],
+  "found_at": "2026-12-28T12:54:47+00:00",
+  "id": "4534eea0e4352cc9",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 40.62,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "WG-Gesucht",
+  "title": "Möbliertes Zimmer 16qm in 3er WG, Alsterdorf, Flughafen, U1/S1 Ohlsdorf",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Alsterdorf.7369359.html",
+  "wg_size": 3
+ },
  "45e06089a2fddf1d": {
   "available_from": "2027-01-01",
   "available_to": null,
@@ -3292,6 +3310,24 @@
   "title": "FREIES WG-ZIMMER IN ALTBAUVILLA // 1KM ZUR TUHH",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Heimfeld.13804460.html",
   "wg_size": 7
+ },
+ "f88b9d7aa61091a5": {
+  "available_from": "2027-01-15",
+  "available_to": "2028-06-30",
+  "district": "Hamburg Hamm",
+  "features": [],
+  "found_at": "2026-12-28T12:54:47+00:00",
+  "id": "f88b9d7aa61091a5",
+  "kind": "wg",
+  "notified": true,
+  "price": 410.0,
+  "price_per_m2": 29.29,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "Möbliertes Zimmer in zentraler Frauen WG",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hamburg-Hamm.14535424.html",
+  "wg_size": 3
  },
  "f93ccd90b8f36ced": {
   "available_from": "2027-02-01",
