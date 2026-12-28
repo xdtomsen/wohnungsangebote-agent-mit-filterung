@@ -773,6 +773,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-22159.14487370.html",
   "wg_size": 3
  },
+ "3fc782301f4e3ead": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Hamburg Horn",
+  "features": [],
+  "found_at": "2026-12-28T11:46:38+00:00",
+  "id": "3fc782301f4e3ead",
+  "kind": "wg",
+  "notified": true,
+  "price": 639.0,
+  "price_per_m2": 71.0,
+  "rooms": null,
+  "size_m2": 9.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 9 qm großes WG-Zimmer zum 01.02 in Hamburg Horn",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-zum-01-02-in-hamburg-horn/3609384766-199-27970",
+  "wg_size": 3
+ },
  "43754d08aeedd76b": {
   "available_from": "2027-01-15",
   "available_to": null,
@@ -2607,6 +2625,24 @@
   "source": "Kleinanzeigen",
   "title": "Privat Zimmer 17qm",
   "url": "https://www.kleinanzeigen.de/s-anzeige/privat-zimmer-17qm/3607103154-199-9506",
+  "wg_size": null
+ },
+ "bdad2192429f1a06": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Altona-Nord",
+  "features": [],
+  "found_at": "2026-12-28T11:46:38+00:00",
+  "id": "bdad2192429f1a06",
+  "kind": "",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 0.75,
+  "rooms": null,
+  "size_m2": 800.0,
+  "source": "Kleinanzeigen",
+  "title": "WOHNEN & ARBEITEN AM MEER – Buche ab Oktober deine WORKATION auf Rügen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wohnen-arbeiten-am-meer-buche-ab-oktober-deine-workation-auf-ruegen/3609406076-199-26478",
   "wg_size": null
  },
  "bf252b62169a02f8": {
