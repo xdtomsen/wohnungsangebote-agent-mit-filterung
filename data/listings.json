@@ -2537,6 +2537,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/privat-zimmer-17qm/3607103154-199-9506",
   "wg_size": null
  },
+ "bf252b62169a02f8": {
+  "available_from": "2027-01-15",
+  "available_to": null,
+  "district": "Lokstedt",
+  "features": [],
+  "found_at": "2026-12-28T00:59:32+00:00",
+  "id": "bf252b62169a02f8",
+  "kind": "wg",
+  "notified": true,
+  "price": 570.0,
+  "price_per_m2": 47.5,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "kl. Wg-Zimmer (später ganze Whg.) mit Gartennutzung nähe Osterstr.in Eimsbüttel",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Lokstedt.12586413.html",
+  "wg_size": 2
+ },
  "bf94aa4b504fe5c0": {
   "available_from": "2026-12-26",
   "available_to": null,
