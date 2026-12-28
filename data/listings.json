@@ -269,6 +269,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/helles-zimmer-fuer-sie-ein-zimmer-zahlen-ganzes-haus-geniessen/3583757374-199-9437",
   "wg_size": null
  },
+ "1f1b5692607393fe": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-28T00:00:37+00:00",
+  "id": "1f1b5692607393fe",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 43.33,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "WG-Zimmer nur 5 Gehminuten von der TUHH und S-Bahn in Harburg!!!",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.7804551.html",
+  "wg_size": 4
+ },
  "1f92456c76e2ff9a": {
   "available_from": null,
   "available_to": null,
@@ -2644,6 +2662,24 @@
   "title": "",
   "url": "https://www.kleinanzeigen.de/s-anzeige/wgzimmer-17qm-in-bergedorf/3608325292-199-16432",
   "wg_size": null
+ },
+ "cce60dd69c48de26": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Farmsen-Berne",
+  "features": [],
+  "found_at": "2026-12-28T00:00:37+00:00",
+  "id": "cce60dd69c48de26",
+  "kind": "wg",
+  "notified": true,
+  "price": 490.0,
+  "price_per_m2": 35.0,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "WG Zimmer möbliert  in 3er-WG ab 1.2. NUR FÜR EINE FRAU",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Farmsen-Berne.13698706.html",
+  "wg_size": 3
  },
  "cefacc05360cad62": {
   "available_from": "2027-02-01",
