@@ -1457,6 +1457,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-in-neugraben/3607375341-199-15765",
   "wg_size": null
  },
+ "60224781f0684550": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Billstedt",
+  "features": [],
+  "found_at": "2026-12-28T14:57:58+00:00",
+  "id": "60224781f0684550",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 32.5,
+  "rooms": null,
+  "size_m2": 20.0,
+  "source": "Kleinanzeigen",
+  "title": "WG-zimmer billstedt",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-billstedt/3609645055-199-9460",
+  "wg_size": null
+ },
  "64fc55852ea9e1a2": {
   "available_from": "2027-01-01",
   "available_to": "2027-12-31",
