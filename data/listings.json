@@ -899,6 +899,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-zum-01-02-in-hamburg-horn/3609384766-199-27970",
   "wg_size": 3
  },
+ "407469d9acf7809f": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Bergedorf",
+  "features": [],
+  "found_at": "2026-12-28T20:38:40+00:00",
+  "id": "407469d9acf7809f",
+  "kind": "wg",
+  "notified": true,
+  "price": 550.0,
+  "price_per_m2": 45.83,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "WG-Neugründung, 12qm großes Zimmer in gemütlicher 3 Zimmer Wohnung",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Bergedorf.14267224.html",
+  "wg_size": 2
+ },
  "43754d08aeedd76b": {
   "available_from": "2027-01-15",
   "available_to": null,
@@ -1960,6 +1978,24 @@
   "title": "Wohnen direkt an der Elbe – schönes WG-Zimmer in den Vier- und Ma",
   "url": "https://www.kleinanzeigen.de/s-anzeige/wohnen-direkt-an-der-elbe-schoenes-wg-zimmer-in-den-vier-und-ma/3601776266-199-27271",
   "wg_size": null
+ },
+ "82845cb5995d3a14": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Billwerder",
+  "features": [],
+  "found_at": "2026-12-28T20:38:40+00:00",
+  "id": "82845cb5995d3a14",
+  "kind": "wg",
+  "notified": true,
+  "price": 585.0,
+  "price_per_m2": 36.56,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "WG-Gesucht",
+  "title": "WG Zimmer im Grünen im renovierten Altbau",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Billwerder.14538976.html",
+  "wg_size": 6
  },
  "837f001f354a97af": {
   "available_from": "2026-12-24",
