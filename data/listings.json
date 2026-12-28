@@ -2285,6 +2285,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-St-Pauli.14469351.html",
   "wg_size": 3
  },
+ "a6186870fa5335af": {
+  "available_from": "2027-02-15",
+  "available_to": null,
+  "district": "Hamm-Nord Horn Hamm-mitte",
+  "features": [],
+  "found_at": "2026-12-28T10:51:30+00:00",
+  "id": "a6186870fa5335af",
+  "kind": "wg",
+  "notified": true,
+  "price": 572.0,
+  "price_per_m2": 38.13,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "Cat loving WG in Hamm looking for Hauptmieter*in",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hamm-Nord-Horn-Hamm-mitte.11945698.html",
+  "wg_size": 2
+ },
  "a6c4567405ac9046": {
   "available_from": "2027-12-01",
   "available_to": null,
@@ -2770,6 +2788,24 @@
   "title": "Möbliertes 9 qm großes WG-Zimmer zum 01.02 in Hamburg Horn",
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-zum-01-02-in-hamburg-horn/3608616757-199-27970",
   "wg_size": 3
+ },
+ "cf7116e673b45e18": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Billwerder",
+  "features": [],
+  "found_at": "2026-12-28T10:51:30+00:00",
+  "id": "cf7116e673b45e18",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 41.67,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "Möbliertes WG-Zimmer in Billwerder ab sofort frei",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Billwerder.13029306.html",
+  "wg_size": 4
  },
  "cf82fe728c54c29c": {
   "available_from": "2027-02-01",
