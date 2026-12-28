@@ -1853,6 +1853,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-HafenCity.11007533.html",
   "wg_size": 4
  },
+ "89df8dab29e0324c": {
+  "available_from": "2027-01-01",
+  "available_to": "2028-02-01",
+  "district": "Neugraben-Fischbek",
+  "features": [],
+  "found_at": "2026-12-28T07:20:07+00:00",
+  "id": "89df8dab29e0324c",
+  "kind": "wg",
+  "notified": true,
+  "price": 550.0,
+  "price_per_m2": 45.83,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "Zimmer in einem schönen, großen Haus an der Heide 🐝",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Neugraben-Fischbek.14535704.html",
+  "wg_size": 6
+ },
  "8ac2431a1ca95642": {
   "available_from": "2027-02-01",
   "available_to": null,
