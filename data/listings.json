@@ -2519,6 +2519,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-St-Pauli.14469351.html",
   "wg_size": 3
  },
+ "a601ea5e3c11478c": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Rotherbaum",
+  "features": [],
+  "found_at": "2026-12-28T18:46:37+00:00",
+  "id": "a601ea5e3c11478c",
+  "kind": "wg",
+  "notified": true,
+  "price": 503.0,
+  "price_per_m2": 33.53,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "WG Zimmer in Top Lage & familiären 6er WG - ab 01.02",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rotherbaum.10043524.html",
+  "wg_size": 6
+ },
  "a6186870fa5335af": {
   "available_from": "2027-02-15",
   "available_to": null,
@@ -3580,6 +3598,24 @@
   "title": "Möbliertes 9 qm großes WG-Zimmer zum 01.02 in Hamburg Horn",
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-zum-01-02-in-hamburg-horn/3607859238-199-27970",
   "wg_size": 3
+ },
+ "fa708b70a3a1df77": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Barmbek-Süd",
+  "features": [],
+  "found_at": "2026-12-28T18:46:37+00:00",
+  "id": "fa708b70a3a1df77",
+  "kind": "wg",
+  "notified": true,
+  "price": 580.0,
+  "price_per_m2": 38.67,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "Zimmer in FLINTA* zum 1.1  Denhaide-Barmbek",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Sued.10888373.html",
+  "wg_size": 2
  },
  "faeb85a0a3f4ea12": {
   "available_from": "2026-12-24",
