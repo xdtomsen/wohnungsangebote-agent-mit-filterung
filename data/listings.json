@@ -197,6 +197,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16qm-gross-in-hamburg-harburg-rathaus-direkt-an-der-s-bahn-haltestelle-zum-01-02-/3609566287-199-9445",
   "wg_size": null
  },
+ "181e3250379caa50": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Uhlenhorst",
+  "features": [],
+  "found_at": "2026-12-28T16:50:32+00:00",
+  "id": "181e3250379caa50",
+  "kind": "",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 12.5,
+  "rooms": null,
+  "size_m2": 52.0,
+  "source": "Kleinanzeigen",
+  "title": "ZWISCHENMIETE Januar",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/zwischenmiete-januar/3609813107-199-9486",
+  "wg_size": null
+ },
  "18cd205c4d2f0302": {
   "available_from": "2027-01-01",
   "available_to": "2028-01-01",
@@ -826,6 +844,24 @@
   "title": "WG Zimmer  22159 Hamburg",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-22159.14487370.html",
   "wg_size": 3
+ },
+ "3efc27f7e8ca67d4": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Wandsbek",
+  "features": [],
+  "found_at": "2026-12-28T16:50:31+00:00",
+  "id": "3efc27f7e8ca67d4",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 54.17,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "Vollmöbliertes Zimmer in 2er WG (70m2) in Hamburg-Wandsbek // Furnished room in relaxed 2-person flat share",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Wandsbek.14538458.html",
+  "wg_size": 2
  },
  "3fc782301f4e3ead": {
   "available_from": "2027-02-01",
@@ -1474,6 +1510,24 @@
   "title": "WG-zimmer billstedt",
   "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-billstedt/3609645055-199-9460",
   "wg_size": null
+ },
+ "6199b3b7630ae73c": {
+  "available_from": "2027-03-01",
+  "available_to": null,
+  "district": "Finkenwerder",
+  "features": [],
+  "found_at": "2026-12-28T16:50:23+00:00",
+  "id": "6199b3b7630ae73c",
+  "kind": "wg",
+  "notified": true,
+  "price": 455.0,
+  "price_per_m2": 32.5,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "Gemütliches WG-Zimmer for ONE Person  auf Finkenwerder (10 mins from Airbus)",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Finkenwerder.8359666.html",
+  "wg_size": 2
  },
  "64fc55852ea9e1a2": {
   "available_from": "2027-01-01",
@@ -2591,6 +2645,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Halstenbek.12115079.html",
   "wg_size": 3
  },
+ "b4a8ad2545f324fa": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Hamburg Eilbek",
+  "features": [],
+  "found_at": "2026-12-28T16:50:32+00:00",
+  "id": "b4a8ad2545f324fa",
+  "kind": "wg",
+  "notified": true,
+  "price": 555.0,
+  "price_per_m2": 10.09,
+  "rooms": null,
+  "size_m2": 55.0,
+  "source": "Kleinanzeigen",
+  "title": "Ab 1.1.2027 - Mitbewohnerin gesucht für 2er WG in Hohenfelde",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/ab-1-1-2027-mitbewohnerin-gesucht-fuer-2er-wg-in-hohenfelde/3609771747-199-16412",
+  "wg_size": 2
+ },
  "b5286fe562eef28b": {
   "available_from": "2027-02-22",
   "available_to": null,
@@ -3201,6 +3273,24 @@
   "source": "Kleinanzeigen",
   "title": "WG- Zimmer in Horn",
   "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-in-horn/3592153877-199-27970",
+  "wg_size": 2
+ },
+ "dde5a722f4c08460": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "HafenCity",
+  "features": [],
+  "found_at": "2026-12-28T16:50:23+00:00",
+  "id": "dde5a722f4c08460",
+  "kind": "wg",
+  "notified": true,
+  "price": 580.0,
+  "price_per_m2": 14.5,
+  "rooms": null,
+  "size_m2": 40.0,
+  "source": "WG-Gesucht",
+  "title": "Wohnung in Hamburg!",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-HafenCity.14538536.html",
   "wg_size": 2
  },
  "e0fd687be1baebcb": {
