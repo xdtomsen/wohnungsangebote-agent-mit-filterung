@@ -3113,6 +3113,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-zum-01-02-in-hamburg-horn/3608616757-199-27970",
   "wg_size": 3
  },
+ "cf333e5d37dd866d": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Veddel",
+  "features": [],
+  "found_at": "2026-12-28T21:37:46+00:00",
+  "id": "cf333e5d37dd866d",
+  "kind": "wg",
+  "notified": true,
+  "price": 320.0,
+  "price_per_m2": 35.56,
+  "rooms": null,
+  "size_m2": 9.0,
+  "source": "WG-Gesucht",
+  "title": "Möbliertes Zimmer auf der Veddel",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Veddel.9659084.html",
+  "wg_size": 2
+ },
  "cf7116e673b45e18": {
   "available_from": "2027-01-01",
   "available_to": null,
