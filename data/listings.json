@@ -485,6 +485,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Alsterdorf.3781418.html",
   "wg_size": 3
  },
+ "2c75562b6bbae833": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Winterhude",
+  "features": [],
+  "found_at": "2026-12-28T17:45:22+00:00",
+  "id": "2c75562b6bbae833",
+  "kind": "wg",
+  "notified": true,
+  "price": 617.0,
+  "price_per_m2": 8.81,
+  "rooms": null,
+  "size_m2": 70.0,
+  "source": "Kleinanzeigen",
+  "title": "Schöner 3er WG in Winterhude❤️",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/schoener-3er-wg-in-winterhude-/3609870258-199-9481",
+  "wg_size": 3
+ },
  "2cf0d5aae47772f3": {
   "available_from": "2027-01-01",
   "available_to": null,
@@ -1546,6 +1564,24 @@
   "title": "Zimmer an den Landungsbrücken",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Neustadt.14529041.html",
   "wg_size": 2
+ },
+ "65ffeaf17885f535": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Winterhude",
+  "features": [],
+  "found_at": "2026-12-28T17:45:12+00:00",
+  "id": "65ffeaf17885f535",
+  "kind": "wg",
+  "notified": true,
+  "price": 617.0,
+  "price_per_m2": 47.46,
+  "rooms": null,
+  "size_m2": 13.0,
+  "source": "WG-Gesucht",
+  "title": "Schöne 3er WG in Winterhude 🥰🏡",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Winterhude.14538690.html",
+  "wg_size": 3
  },
  "67168c176e25b18d": {
   "available_from": null,
