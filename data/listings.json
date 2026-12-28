@@ -1871,6 +1871,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Neugraben-Fischbek.14535704.html",
   "wg_size": 6
  },
+ "8aa0b1e418b1152f": {
+  "available_from": "2027-04-01",
+  "available_to": null,
+  "district": "Hamburg Heimfeld",
+  "features": [],
+  "found_at": "2026-12-28T08:44:25+00:00",
+  "id": "8aa0b1e418b1152f",
+  "kind": "wg",
+  "notified": true,
+  "price": 649.0,
+  "price_per_m2": 81.12,
+  "rooms": null,
+  "size_m2": 8.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 8 qm WG-Zimmer zum 01.04. in netter 6er WG -Hamburg Heimfeld - Nähe der TUHH",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-8-qm-wg-zimmer-zum-01-04-in-netter-6er-wg-hamburg-heimfeld-naehe-der-tuhh/3609247211-199-16405",
+  "wg_size": 6
+ },
  "8ac2431a1ca95642": {
   "available_from": "2027-02-01",
   "available_to": null,
