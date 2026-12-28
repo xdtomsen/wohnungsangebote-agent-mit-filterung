@@ -2357,6 +2357,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Sued.9371756.html",
   "wg_size": 2
  },
+ "ab4c9b4cd132d5fc": {
+  "available_from": "2027-03-01",
+  "available_to": null,
+  "district": "Eimsbüttel",
+  "features": [],
+  "found_at": "2026-12-28T09:56:49+00:00",
+  "id": "ab4c9b4cd132d5fc",
+  "kind": "wg",
+  "notified": true,
+  "price": 520.0,
+  "price_per_m2": 52.0,
+  "rooms": null,
+  "size_m2": 10.0,
+  "source": "WG-Gesucht",
+  "title": "WG-Zimmer (3er WG) in Hamburg Eimsbüttel-Hoheluft/ Nähe Osterstraße",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eimsbuettel.10734725.html",
+  "wg_size": 3
+ },
  "ab89496087fadda4": {
   "available_from": "2027-02-01",
   "available_to": null,
