@@ -3851,6 +3851,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/schoenes-wg-zimmer-in-2er-wg-all-inclusive/3597643520-199-27971",
   "wg_size": 2
  },
+ "f672c522077f36d0": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-29T15:46:57+00:00",
+  "id": "f672c522077f36d0",
+  "kind": "wg",
+  "notified": true,
+  "price": 629.0,
+  "price_per_m2": 39.31,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "Kleinanzeigen",
+  "title": "Unmöbliertes WG Zimmer - 16qm groß - in Hamburg Harburg- Rathaus - direkt an der S-Bahn Haltestelle - zum 01.02.",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16qm-gross-in-hamburg-harburg-rathaus-direkt-an-der-s-bahn-haltestelle-zum-01-02-/3610632781-199-9445",
+  "wg_size": null
+ },
  "f7e2683429bba58a": {
   "available_from": "2027-01-01",
   "available_to": null,
