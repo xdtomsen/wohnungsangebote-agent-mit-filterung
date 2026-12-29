@@ -215,6 +215,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16qm-gross-in-hamburg-harburg-rathaus-direkt-an-der-s-bahn-haltestelle-zum-01-02-/3609566287-199-9445",
   "wg_size": null
  },
+ "164e1c476842dd64": {
+  "available_from": "2027-01-15",
+  "available_to": null,
+  "district": "St. Pauli",
+  "features": [],
+  "found_at": "2026-12-29T12:16:11+00:00",
+  "id": "164e1c476842dd64",
+  "kind": "wg",
+  "notified": true,
+  "price": 530.0,
+  "price_per_m2": 37.86,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "3er Flinta* WG auf St.Pauli 🤎",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-St-Pauli.14541753.html",
+  "wg_size": 3
+ },
  "168bc21abaaa06b2": {
   "available_from": null,
   "available_to": null,
@@ -538,6 +556,24 @@
   "title": "Ein möbliertes Zimmer in der Nähe vom Flughafen",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Alsterdorf.3781418.html",
   "wg_size": 3
+ },
+ "2acb60015d60812a": {
+  "available_from": "2027-03-01",
+  "available_to": null,
+  "district": "Eidelstedt",
+  "features": [],
+  "found_at": "2026-12-29T12:16:11+00:00",
+  "id": "2acb60015d60812a",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 33.33,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "1 Zimmer in 2er-WG am Weststadtrand im Grünen",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eidelstedt.12240610.html",
+  "wg_size": 2
  },
  "2c75562b6bbae833": {
   "available_from": null,
