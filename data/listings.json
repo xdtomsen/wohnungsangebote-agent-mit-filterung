@@ -197,6 +197,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16qm-gross-in-hamburg-harburg-rathaus-direkt-an-der-s-bahn-haltestelle-zum-01-02-/3609566287-199-9445",
   "wg_size": null
  },
+ "168bc21abaaa06b2": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Eidelstedt",
+  "features": [],
+  "found_at": "2026-12-29T10:23:36+00:00",
+  "id": "168bc21abaaa06b2",
+  "kind": "wg",
+  "notified": true,
+  "price": 590.0,
+  "price_per_m2": 42.14,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "Kleinanzeigen",
+  "title": "Mitbewohnerin gesucht: Helles WG-Zimmer in Reihenhaus mit Garten",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/mitbewohnerin-gesucht-helles-wg-zimmer-in-reihenhaus-mit-garten/3583757374-199-9437",
+  "wg_size": null
+ },
  "181e3250379caa50": {
   "available_from": null,
   "available_to": null,
@@ -466,6 +484,24 @@
   "title": "Schönes Möbliertes WG Zimmer - ab sofort",
   "url": "https://www.kleinanzeigen.de/s-anzeige/schoenes-moebliertes-wg-zimmer-ab-sofort/3515739938-199-9442",
   "wg_size": null
+ },
+ "275ad3e13f2f225d": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Barmbek-Nord",
+  "features": [],
+  "found_at": "2026-12-29T10:23:26+00:00",
+  "id": "275ad3e13f2f225d",
+  "kind": "wg",
+  "notified": true,
+  "price": 580.0,
+  "price_per_m2": 38.67,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "Helles, schönes Zimmer (15qm) mit Balkon in 2 Zimmer Wohnung",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.14541654.html",
+  "wg_size": 2
  },
  "290e6513668eca8a": {
   "available_from": "2027-01-15",
