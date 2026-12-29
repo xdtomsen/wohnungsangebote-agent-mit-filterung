@@ -3923,6 +3923,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eimsbuettel.14283984.html",
   "wg_size": 10
  },
+ "f0d69502b62ceace": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Eidelstedt",
+  "features": [],
+  "found_at": "2026-12-29T21:38:34+00:00",
+  "id": "f0d69502b62ceace",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 42.86,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "Möbliertes Zimmer in Haus mit Garten",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eidelstedt.12948855.html",
+  "wg_size": 2
+ },
  "f3bbff92d2f85002": {
   "available_from": "2027-01-01",
   "available_to": null,
