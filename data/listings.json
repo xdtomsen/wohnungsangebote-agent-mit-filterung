@@ -611,6 +611,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/1-grosses-wg-zimmer-in-3er-wg-mit-balkon-stellingen-/3606541390-199-9438",
   "wg_size": 3
  },
+ "2fcf98bb26c393f0": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Blankenese",
+  "features": [],
+  "found_at": "2026-12-29T16:46:46+00:00",
+  "id": "2fcf98bb26c393f0",
+  "kind": "wg",
+  "notified": true,
+  "price": 480.0,
+  "price_per_m2": 34.29,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes Zimmer für Pendler",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-zimmer-fuer-pendler/3610706463-199-9509",
+  "wg_size": null
+ },
  "308c9ca210c6e008": {
   "available_from": "2027-06-01",
   "available_to": null,
