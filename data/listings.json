@@ -2609,6 +2609,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rahlstedt.4157898.html",
   "wg_size": 2
  },
+ "a29ed4ac8f2f3a42": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Wellingsbüttel",
+  "features": [],
+  "found_at": "2026-12-29T13:37:30+00:00",
+  "id": "a29ed4ac8f2f3a42",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 20.0,
+  "rooms": null,
+  "size_m2": 25.0,
+  "source": "Kleinanzeigen",
+  "title": "Platz im Doppelzimmer, Möbliertes WG-Zimmer bei S1 Hoheneichen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/platz-im-doppelzimmer-moebliertes-wg-zimmer-bei-s1-hoheneichen/3610470110-199-9469",
+  "wg_size": null
+ },
  "a2d0e872557b4f0a": {
   "available_from": "2027-02-01",
   "available_to": null,
@@ -3652,6 +3670,24 @@
   "title": "Möbliertes 9 qm großes WG-Zimmer mit eigenem Balkon zum 01.02. in Hamburg Heimfeld - Nahe der TUHH",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Heimfeld.7778253.html",
   "wg_size": 8
+ },
+ "e528412533109aa1": {
+  "available_from": "2027-01-15",
+  "available_to": null,
+  "district": "Eimsbüttel",
+  "features": [],
+  "found_at": "2026-12-29T13:37:22+00:00",
+  "id": "e528412533109aa1",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 35.71,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "WG-Neugründung in ruhigem unmöblierten Zimmer in Eimsbüttel",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eimsbuettel.14541809.html",
+  "wg_size": 2
  },
  "e5b63a617f794bbd": {
   "available_from": null,
