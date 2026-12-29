@@ -1061,6 +1061,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Bergedorf.14267224.html",
   "wg_size": 2
  },
+ "41fd61be2f7eb3d6": {
+  "available_from": "2026-12-29",
+  "available_to": null,
+  "district": "Hamm-Nord",
+  "features": [],
+  "found_at": "2026-12-29T22:34:02+00:00",
+  "id": "41fd61be2f7eb3d6",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 25.0,
+  "rooms": null,
+  "size_m2": 20.0,
+  "source": "WG-Gesucht",
+  "title": "Schönes 20qm Zimmer! Südbalkon! Zentrale Lage / Nizza 20qm Zimmer in der Nähe von Central City mit Zugang zum Balkon!",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hamm-Nord.12789339.html",
+  "wg_size": 2
+ },
  "43754d08aeedd76b": {
   "available_from": "2027-01-15",
   "available_to": null,
