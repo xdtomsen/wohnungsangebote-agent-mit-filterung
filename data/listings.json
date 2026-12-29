@@ -3455,6 +3455,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/zimmer-in-3er-wg-all-inclusive-moebliert-plug-play/3607028340-199-9441",
   "wg_size": 3
  },
+ "e22f349f1648f36d": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Eimsbüttel",
+  "features": [],
+  "found_at": "2026-12-29T01:41:47+00:00",
+  "id": "e22f349f1648f36d",
+  "kind": "wg",
+  "notified": true,
+  "price": 443.0,
+  "price_per_m2": 24.61,
+  "rooms": null,
+  "size_m2": 18.0,
+  "source": "WG-Gesucht",
+  "title": "Schönes, ca. 18 m2 großes Zimmer in 2er-WG mit Balkon",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eimsbuettel.3795445.html",
+  "wg_size": 2
+ },
  "e23740c3fe4efa27": {
   "available_from": null,
   "available_to": null,
