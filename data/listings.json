@@ -1871,6 +1871,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eppendorf.14535294.html",
   "wg_size": 4
  },
+ "701297bdc97172c1": {
+  "available_from": "2027-03-01",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-29T20:42:30+00:00",
+  "id": "701297bdc97172c1",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 43.33,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "WG- Zimmer in Reihenhaus mit Süd-Balkon, Harburg, TUHH",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.14375720.html",
+  "wg_size": 2
+ },
  "703d563701f8c562": {
   "available_from": "2026-11-16",
   "available_to": null,
