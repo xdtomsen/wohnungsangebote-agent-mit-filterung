@@ -143,6 +143,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-mit-eigenem-balkon-zum-01-02-in-hamburg-heimfeld-nahe-der-tuhh/3609529261-199-16405",
   "wg_size": null
  },
+ "0c8e45659c44fd9d": {
+  "available_from": "2027-03-01",
+  "available_to": null,
+  "district": "Hamburg Heimfeld",
+  "features": [],
+  "found_at": "2026-12-29T11:21:56+00:00",
+  "id": "0c8e45659c44fd9d",
+  "kind": "wg",
+  "notified": true,
+  "price": 649.0,
+  "price_per_m2": 64.9,
+  "rooms": null,
+  "size_m2": 10.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 10 qm großes WG-Zimmer zum 01.03. - Nähe TUHH",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-10-qm-grosses-wg-zimmer-zum-01-03-naehe-tuhh/3610316051-199-16405",
+  "wg_size": null
+ },
  "11e62c7aa255d33f": {
   "available_from": "2027-04-01",
   "available_to": null,
@@ -2554,6 +2572,24 @@
   "title": "**Zimmer frei in HH-Rahlstedt! Auch Tages-/Wochenmiete!**",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rahlstedt.4157898.html",
   "wg_size": 2
+ },
+ "a2d0e872557b4f0a": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-29T11:21:49+00:00",
+  "id": "a2d0e872557b4f0a",
+  "kind": "wg",
+  "notified": true,
+  "price": 456.0,
+  "price_per_m2": 30.4,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "Voll möbliertes Zimmer in einer WG ab dem 1. Februar 2027 langfristig zu vermieten",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.10215818.html",
+  "wg_size": 5
  },
  "a2e8d3d8ac0cbb85": {
   "available_from": "2027-01-15",
