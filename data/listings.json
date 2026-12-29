@@ -629,6 +629,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/1-grosses-wg-zimmer-in-3er-wg-mit-balkon-stellingen-/3606541390-199-9438",
   "wg_size": 3
  },
+ "2eebc0a6ba87f3a1": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Barmbek-Süd",
+  "features": [],
+  "found_at": "2026-12-29T18:48:45+00:00",
+  "id": "2eebc0a6ba87f3a1",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 32.5,
+  "rooms": null,
+  "size_m2": 20.0,
+  "source": "WG-Gesucht",
+  "title": "moderne WG-Zimmer mit Balkon – Erstbezug nach Renovierung",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Sued.14519493.html",
+  "wg_size": 3
+ },
  "2fcf98bb26c393f0": {
   "available_from": null,
   "available_to": null,
@@ -2249,6 +2267,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16qm-gross-in-hamburg-harburg-rathaus-direkt-an-der-s-bahn-haltestelle-zum-01-02-/3606946838-199-9445",
   "wg_size": null
  },
+ "85119c996eac6b3f": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Hamburg Horn",
+  "features": [],
+  "found_at": "2026-12-29T18:48:52+00:00",
+  "id": "85119c996eac6b3f",
+  "kind": "wg",
+  "notified": true,
+  "price": 639.0,
+  "price_per_m2": 71.0,
+  "rooms": null,
+  "size_m2": 9.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 9 qm großes WG-Zimmer zum 01.02 in Hamburg Horn",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-zum-01-02-in-hamburg-horn/3610805596-199-27970",
+  "wg_size": 3
+ },
  "8683faaddb19e648": {
   "available_from": "2026-12-26",
   "available_to": null,
@@ -3345,6 +3381,24 @@
   "source": "WG-Gesucht",
   "title": "WG Zimmer möbliert  in 3er-WG ab 1.2. NUR FÜR EINE FRAU",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Farmsen-Berne.13698706.html",
+  "wg_size": 3
+ },
+ "ceb67493bfcc932f": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "St. Pauli",
+  "features": [],
+  "found_at": "2026-12-29T18:48:45+00:00",
+  "id": "ceb67493bfcc932f",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 35.71,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "Möbliertes Zimmer ZWISCHENMIETE DEZ/JAN",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-St-Pauli.8517559.html",
   "wg_size": 3
  },
  "cefacc05360cad62": {
