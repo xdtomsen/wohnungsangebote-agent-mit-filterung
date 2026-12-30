@@ -665,6 +665,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Sued.14519493.html",
   "wg_size": 3
  },
+ "2f87b8acc9827143": {
+  "available_from": "2027-04-01",
+  "available_to": null,
+  "district": "Hamm-Nord",
+  "features": [],
+  "found_at": "2026-12-30T11:40:30+00:00",
+  "id": "2f87b8acc9827143",
+  "kind": "wg",
+  "notified": true,
+  "price": 580.0,
+  "price_per_m2": 36.25,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "WG-Gesucht",
+  "title": "16qm Zimmer in netter 4er-WG, zentral.",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hamm-Nord.5811768.html",
+  "wg_size": 4
+ },
  "2fcf98bb26c393f0": {
   "available_from": null,
   "available_to": null,
@@ -2699,6 +2717,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/zummer-untermiete/3609019601-199-18570",
   "wg_size": null
  },
+ "99b2f5a1f3c67827": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Allermöhe",
+  "features": [],
+  "found_at": "2026-12-30T11:40:30+00:00",
+  "id": "99b2f5a1f3c67827",
+  "kind": "wg",
+  "notified": true,
+  "price": 420.0,
+  "price_per_m2": 26.25,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "WG-Gesucht",
+  "title": "Zimmer frei in 5er WG im Grünen :) Gerne FLINTA und politisch stabile Menschen ;)",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Allermoehe.13778993.html",
+  "wg_size": 5
+ },
  "9a5565e91d5bfc21": {
   "available_from": "2027-10-01",
   "available_to": null,
@@ -2805,6 +2841,24 @@
   "source": "Kleinanzeigen",
   "title": "WG Zimmer Zwischenmiete",
   "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-zwischenmiete/3607511517-199-9491",
+  "wg_size": null
+ },
+ "a18f941ba3b84a77": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Horn",
+  "features": [],
+  "found_at": "2026-12-30T11:40:37+00:00",
+  "id": "a18f941ba3b84a77",
+  "kind": "wg",
+  "notified": true,
+  "price": 590.0,
+  "price_per_m2": 24.58,
+  "rooms": null,
+  "size_m2": 24.0,
+  "source": "Kleinanzeigen",
+  "title": "1 A = AB SOFORT FREI = SCHÖNE, RUHIGE UND MÖBLIERTE ZIMMER = ROOMS - in Hamburg Nord / Ost",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/1-a-ab-sofort-frei-schoene-ruhige-und-moeblierte-zimmer-rooms-in-hamburg-nord-ost/3311622422-199-9459",
   "wg_size": null
  },
  "a1dd171ead7b42d2": {
@@ -3220,6 +3274,24 @@
   "title": "Zimmer in 4er-Frauen-WG in Harburg – Deutschsprachige Mitbewohnerin gesucht |  2 Min. zur TUHH |  Langfristig ab Februar 2027",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.14531376.html",
   "wg_size": 4
+ },
+ "b7c2a6a2d0713cea": {
+  "available_from": "2027-01-15",
+  "available_to": null,
+  "district": "Barmbek-Nord",
+  "features": [],
+  "found_at": "2026-12-30T11:40:30+00:00",
+  "id": "b7c2a6a2d0713cea",
+  "kind": "wg",
+  "notified": true,
+  "price": 520.0,
+  "price_per_m2": 40.0,
+  "rooms": null,
+  "size_m2": 13.0,
+  "source": "WG-Gesucht",
+  "title": "Mitbewohner*in für 2 Personen WG in Barmbek gesucht!",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.14541625.html",
+  "wg_size": 2
  },
  "b928389d7c222db9": {
   "available_from": null,
