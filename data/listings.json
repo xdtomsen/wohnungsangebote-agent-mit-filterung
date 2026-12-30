@@ -449,6 +449,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/1-zimmer-zu-vermieten-in-meiner-wohnung/3606602307-199-9424",
   "wg_size": null
  },
+ "1fcb2f353febc294": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Sternschanze",
+  "features": [],
+  "found_at": "2026-12-30T08:53:57+00:00",
+  "id": "1fcb2f353febc294",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 33.33,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "Kleinanzeigen",
+  "title": "Zwischenmiete",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/zwischenmiete/3611083265-199-9431",
+  "wg_size": null
+ },
  "218cda8794b30f85": {
   "available_from": "2027-01-01",
   "available_to": null,
