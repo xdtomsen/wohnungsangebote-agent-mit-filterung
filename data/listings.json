@@ -1043,6 +1043,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Horn.7966000.html",
   "wg_size": 4
  },
+ "3a4b9a08e3547d9b": {
+  "available_from": "2027-03-01",
+  "available_to": null,
+  "district": "Hamburg Heimfeld",
+  "features": [],
+  "found_at": "2026-12-30T18:47:03+00:00",
+  "id": "3a4b9a08e3547d9b",
+  "kind": "wg",
+  "notified": true,
+  "price": 649.0,
+  "price_per_m2": 64.9,
+  "rooms": null,
+  "size_m2": 10.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 10 qm großes WG-Zimmer zum 01.03. - Nähe TUHH",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-10-qm-grosses-wg-zimmer-zum-01-03-naehe-tuhh/3611664292-199-16405",
+  "wg_size": null
+ },
  "3a9439d2fcbb8cc6": {
   "available_from": "2027-02-01",
   "available_to": null,
@@ -1240,6 +1258,24 @@
   "title": "WG-Erneuerung  (ab ca. 30-55 Jahre alt) zwei Zimmer (13 und 16qm)",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Ottensen.7507797.html",
   "wg_size": 3
+ },
+ "44636df6be20026b": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Wilhelmsburg",
+  "features": [],
+  "found_at": "2026-12-30T18:47:03+00:00",
+  "id": "44636df6be20026b",
+  "kind": "wg",
+  "notified": true,
+  "price": 440.0,
+  "price_per_m2": 36.67,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes WG Zimmer zur Zwischenmiete in Wohnprojekt Wilhelmsbur",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-wg-zimmer-zur-zwischenmiete-in-wohnprojekt-wilhelmsbur/3611690542-199-9441",
+  "wg_size": null
  },
  "44c0777df7e179a1": {
   "available_from": "2027-03-01",
