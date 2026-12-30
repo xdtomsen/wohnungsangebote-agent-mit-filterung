@@ -3455,6 +3455,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-sehr-zentral/3608453748-199-16396",
   "wg_size": null
  },
+ "c3759bd2b6938da8": {
+  "available_from": "2027-01-15",
+  "available_to": null,
+  "district": "Hohenfelde",
+  "features": [],
+  "found_at": "2026-12-30T12:51:24+00:00",
+  "id": "c3759bd2b6938da8",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 41.67,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "Erwachsenen WG Hohenfelde",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hohenfelde.14545527.html",
+  "wg_size": 6
+ },
  "c38c18696ad73938": {
   "available_from": "2027-04-01",
   "available_to": null,
