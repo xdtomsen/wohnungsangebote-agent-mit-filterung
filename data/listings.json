@@ -701,6 +701,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-einzelzimmer-wg-zimmer-in-hamburg-eidelstedt/3581522454-199-9437",
   "wg_size": null
  },
+ "32ebf670d863e6a6": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Hamburg Heimfeld",
+  "features": [],
+  "found_at": "2026-12-30T07:00:03+00:00",
+  "id": "32ebf670d863e6a6",
+  "kind": "wg",
+  "notified": true,
+  "price": 599.0,
+  "price_per_m2": 66.56,
+  "rooms": null,
+  "size_m2": 9.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 9 qm großes WG-Zimmer mit eigenem Balkon zum 01.02. in Hamburg Heimfeld - Nahe der TUHH",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-mit-eigenem-balkon-zum-01-02-in-hamburg-heimfeld-nahe-der-tuhh/3611043089-199-16405",
+  "wg_size": null
+ },
  "33a6d07ae3678541": {
   "available_from": "2026-12-23",
   "available_to": null,
