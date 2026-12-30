@@ -3095,6 +3095,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.14017141.html",
   "wg_size": 2
  },
+ "a90c8a586aa19a4f": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Hamburg Eimsbüttel (Stadtteil)",
+  "features": [],
+  "found_at": "2026-12-30T15:47:37+00:00",
+  "id": "a90c8a586aa19a4f",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 31.25,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "Kleinanzeigen",
+  "title": "Zimmer zu Vermieten Hamburg Eimsbuettel",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/zimmer-zu-vermieten-hamburg-eimsbuettel/3611536797-199-9429",
+  "wg_size": null
+ },
  "ab40d5f6005d5f1e": {
   "available_from": "2027-01-01",
   "available_to": null,
@@ -3995,6 +4013,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Lohbruegge.14528297.html",
   "wg_size": 2
  },
+ "e2b83301d88878d5": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-30T15:47:37+00:00",
+  "id": "e2b83301d88878d5",
+  "kind": "wg",
+  "notified": true,
+  "price": 629.0,
+  "price_per_m2": 39.31,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "Kleinanzeigen",
+  "title": "Unmöbliertes WG Zimmer - 16qm groß - in Hamburg Harburg- Rathaus - direkt an der S-Bahn Haltestelle - zum 01.02.",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16qm-gross-in-hamburg-harburg-rathaus-direkt-an-der-s-bahn-haltestelle-zum-01-02-/3611510605-199-9445",
+  "wg_size": null
+ },
  "e45d2b38a178e413": {
   "available_from": "2027-02-01",
   "available_to": null,
@@ -4065,6 +4101,24 @@
   "source": "Kleinanzeigen",
   "title": "Möbliertes WG-Zimmer zur Zwischenmiete | Hamburg-Barmbek | 650 €",
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-wg-zimmer-zur-zwischenmiete-hamburg-barmbek-650-/3594945051-199-9485",
+  "wg_size": null
+ },
+ "e65414ad615a52c8": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Hamm",
+  "features": [],
+  "found_at": "2026-12-30T15:47:37+00:00",
+  "id": "e65414ad615a52c8",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 9.09,
+  "rooms": null,
+  "size_m2": 55.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes WG-Zimmer zur Zwischenmiete – 500 € – Hamburg Mitte",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-wg-zimmer-zur-zwischenmiete-500-hamburg-mitte/3611507282-199-9425",
   "wg_size": null
  },
  "e885d06852fbd5c0": {
