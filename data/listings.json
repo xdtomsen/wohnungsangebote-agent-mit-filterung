@@ -1,4 +1,22 @@
 {
+ "0056aeec3b10fd87": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Hamburg",
+  "features": [],
+  "found_at": "2026-12-30T17:42:29+00:00",
+  "id": "0056aeec3b10fd87",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 59.09,
+  "rooms": null,
+  "size_m2": 11.0,
+  "source": "WG-Gesucht",
+  "title": "Zimmer in Winterhude",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hamburg.14545970.html",
+  "wg_size": 2
+ },
  "005dc5271168e80d": {
   "available_from": "2027-01-01",
   "available_to": null,
@@ -1817,6 +1835,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-in-neugraben/3607375341-199-15765",
   "wg_size": null
  },
+ "5fd778a4fcf21da7": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Hamburg Horn",
+  "features": [],
+  "found_at": "2026-12-30T17:42:39+00:00",
+  "id": "5fd778a4fcf21da7",
+  "kind": "wg",
+  "notified": true,
+  "price": 639.0,
+  "price_per_m2": 71.0,
+  "rooms": null,
+  "size_m2": 9.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 9 qm großes WG-Zimmer zum 01.02 in Hamburg Horn",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-zum-01-02-in-hamburg-horn/3611606210-199-27970",
+  "wg_size": 3
+ },
  "60224781f0684550": {
   "available_from": null,
   "available_to": null,
@@ -1996,6 +2032,24 @@
   "title": "Eppendorf-WG-Zimmer, Hauptmiete",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eppendorf.14535294.html",
   "wg_size": 4
+ },
+ "6ed1419b71627846": {
+  "available_from": "2027-01-15",
+  "available_to": null,
+  "district": "Eimsbüttel",
+  "features": [],
+  "found_at": "2026-12-30T17:42:29+00:00",
+  "id": "6ed1419b71627846",
+  "kind": "wg",
+  "notified": true,
+  "price": 518.0,
+  "price_per_m2": 25.9,
+  "rooms": null,
+  "size_m2": 20.0,
+  "source": "WG-Gesucht",
+  "title": "WG-Zimmer in einer 2er WG.",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eimsbuettel.14498424.html",
+  "wg_size": 2
  },
  "701297bdc97172c1": {
   "available_from": "2027-03-01",
@@ -2301,6 +2355,24 @@
   "source": "Kleinanzeigen",
   "title": "Helles und ruhiges WG-Zimmer in einer 3er jungen Frauen-WG",
   "url": "https://www.kleinanzeigen.de/s-anzeige/helles-und-ruhiges-wg-zimmer-in-einer-3er-jungen-frauen-wg/3574276871-199-26500",
+  "wg_size": null
+ },
+ "8146a13b44522c54": {
+  "available_from": null,
+  "available_to": null,
+  "district": "HafenCity",
+  "features": [],
+  "found_at": "2026-12-30T17:42:39+00:00",
+  "id": "8146a13b44522c54",
+  "kind": "wg",
+  "notified": true,
+  "price": 340.0,
+  "price_per_m2": 12.59,
+  "rooms": null,
+  "size_m2": 27.0,
+  "source": "Kleinanzeigen",
+  "title": "WG im Hausprojekt AMIGO* in Hamburg",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wg-im-hausprojekt-amigo-in-hamburg/3611607346-199-24588",
   "wg_size": null
  },
  "81c3a5688d16904f": {
@@ -3940,6 +4012,24 @@
   "title": "Wohnung in Hamburg!",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-HafenCity.14538536.html",
   "wg_size": 2
+ },
+ "df4adc3d572f2fa3": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Jenfeld",
+  "features": [],
+  "found_at": "2026-12-30T17:42:29+00:00",
+  "id": "df4adc3d572f2fa3",
+  "kind": "wg",
+  "notified": true,
+  "price": 520.0,
+  "price_per_m2": 43.33,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "GEMÜTLICHES ZIMMER IM EINFAMILIENHAUS!",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Jenfeld.5958038.html",
+  "wg_size": 6
  },
  "e0fd687be1baebcb": {
   "available_from": null,
