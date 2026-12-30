@@ -557,6 +557,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.14532170.html",
   "wg_size": 2
  },
+ "24847d7648fe0ff1": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Altona-Nord",
+  "features": [],
+  "found_at": "2026-12-30T20:42:07+00:00",
+  "id": "24847d7648fe0ff1",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 7.69,
+  "rooms": null,
+  "size_m2": 65.0,
+  "source": "Kleinanzeigen",
+  "title": "Wg Zimmer möbiliert, möbliertes wg Zimmer",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-moebiliert-moebliertes-wg-zimmer/3611698429-199-26478",
+  "wg_size": null
+ },
  "255c2e9b4ff9e827": {
   "available_from": null,
   "available_to": null,
@@ -3886,6 +3904,24 @@
   "title": "17 qm teilmöbliertes Zimmer im DG in herzlicher Atmosphäre für Berufstätige ab 01.02.27  BITTE DIE ANZEIGE VORHER GENAU DURCHLESEN ! ! ! !",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Billstedt.5623135.html",
   "wg_size": 2
+ },
+ "d59fe03ca639e224": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Hamm",
+  "features": [],
+  "found_at": "2026-12-30T20:42:07+00:00",
+  "id": "d59fe03ca639e224",
+  "kind": "wg",
+  "notified": true,
+  "price": 550.0,
+  "price_per_m2": 10.0,
+  "rooms": null,
+  "size_m2": 55.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes WG-Zimmer zur Zwischenmiete – 550 € – Hamburg Mitte",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-wg-zimmer-zur-zwischenmiete-550-hamburg-mitte/3611507282-199-9425",
+  "wg_size": null
  },
  "d69cb11657ab8d37": {
   "available_from": "2027-01-01",
