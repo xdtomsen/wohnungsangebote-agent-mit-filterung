@@ -4427,6 +4427,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Heimfeld.13804460.html",
   "wg_size": 7
  },
+ "f8803bbad615a565": {
+  "available_from": "2027-02-01",
+  "available_to": "2028-12-30",
+  "district": "Ottensen",
+  "features": [],
+  "found_at": "2026-12-30T19:49:11+00:00",
+  "id": "f8803bbad615a565",
+  "kind": "wg",
+  "notified": true,
+  "price": 550.0,
+  "price_per_m2": 45.83,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "cosy Zimmer in Ottensen NUR FÜR FRAUEN.",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Ottensen.14337090.html",
+  "wg_size": 2
+ },
  "f88b9d7aa61091a5": {
   "available_from": "2027-01-15",
   "available_to": "2028-06-30",
