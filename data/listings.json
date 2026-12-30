@@ -701,6 +701,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Gut-Moor.14351950.html",
   "wg_size": 4
  },
+ "309d102f8d1421fc": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Horn",
+  "features": [],
+  "found_at": "2026-12-30T09:49:14+00:00",
+  "id": "309d102f8d1421fc",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 54.17,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "12 qm Zimmer in netter 3er WG  - in 10 Minuten in der Innenstadt",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Horn.9040598.html",
+  "wg_size": 3
+ },
  "32761353aea1dee3": {
   "available_from": null,
   "available_to": null,
