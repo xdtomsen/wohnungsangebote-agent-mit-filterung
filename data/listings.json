@@ -665,6 +665,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/1-grosses-wg-zimmer-in-3er-wg-mit-balkon-stellingen-/3606541390-199-9438",
   "wg_size": 3
  },
+ "2d5f36884fd85463": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Heimfeld",
+  "features": [],
+  "found_at": "2026-12-30T16:44:18+00:00",
+  "id": "2d5f36884fd85463",
+  "kind": "wg",
+  "notified": true,
+  "price": 477.0,
+  "price_per_m2": 28.06,
+  "rooms": null,
+  "size_m2": 17.0,
+  "source": "WG-Gesucht",
+  "title": "Zimmer frei in 2er WG",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Heimfeld.14545374.html",
+  "wg_size": 2
+ },
  "2eebc0a6ba87f3a1": {
   "available_from": "2027-01-01",
   "available_to": null,
