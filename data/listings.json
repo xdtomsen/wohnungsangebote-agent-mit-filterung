@@ -4409,6 +4409,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/zimmer-in-3er-wg-all-inclusive-moebliert-plug-play/3607028340-199-9441",
   "wg_size": 3
  },
+ "e14a043f80709ea7": {
+  "available_from": "2027-03-01",
+  "available_to": null,
+  "district": "Hamburg Heimfeld",
+  "features": [],
+  "found_at": "2026-12-31T18:11:40+00:00",
+  "id": "e14a043f80709ea7",
+  "kind": "wg",
+  "notified": true,
+  "price": 649.0,
+  "price_per_m2": 64.9,
+  "rooms": null,
+  "size_m2": 10.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 10 qm großes WG-Zimmer zum 01.03. - Nähe TUHH",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-10-qm-grosses-wg-zimmer-zum-01-03-naehe-tuhh/3612339628-199-16405",
+  "wg_size": null
+ },
  "e22f349f1648f36d": {
   "available_from": "2027-02-01",
   "available_to": null,
