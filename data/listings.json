@@ -4247,6 +4247,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-HafenCity.14538536.html",
   "wg_size": 2
  },
+ "debb80aedae82b95": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Rahlstedt",
+  "features": [],
+  "found_at": "2026-12-31T13:40:03+00:00",
+  "id": "debb80aedae82b95",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 8.57,
+  "rooms": null,
+  "size_m2": 70.0,
+  "source": "Kleinanzeigen",
+  "title": "WG-Zimmer in Tonndorf SOFORT verfügbar.",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-in-tonndorf-sofort-verfuegbar-/3562135622-199-9457",
+  "wg_size": null
+ },
  "df4adc3d572f2fa3": {
   "available_from": "2027-02-01",
   "available_to": null,
