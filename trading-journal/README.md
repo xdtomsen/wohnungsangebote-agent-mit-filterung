@@ -18,6 +18,12 @@ Desktop-App für dein privates Trading-Journal. Läuft komplett offline auf dein
 - Ein Trade ohne Ergebnis gilt als **offen** und zählt nicht in die Statistik.
 - **R** = Ergebnis ÷ Risiko. Das Ergebnis trägst du selbst ein, inklusive Gebühren.
 
+## Prop-Rechner
+
+Simuliert eine Evaluation (Gewinnziel, Drawdown, Tageslimit, Consistency-Regel) für jede Positionsgröße und zeigt,
+mit wie vielen MNQ die Chance am höchsten ist. Die Regeln deiner Firma und deine Trefferquote trägst du selbst ein
+oder übernimmst deine Werte aus dem Journal. Das Ergebnis ist nur so gut wie diese Werte.
+
 ## Daten
 
 `~/Library/Application Support/Trading Journal/journal/` enthält `journal.json` und den Ordner `screenshots`.

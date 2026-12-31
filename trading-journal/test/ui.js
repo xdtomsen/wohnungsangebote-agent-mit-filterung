@@ -56,11 +56,23 @@ const fs = require('node:fs'), os = require('node:os'), path = require('node:pat
   await w.click('text=Galerie'); await w.waitForTimeout(300);
   assert.ok(await w.evaluate(() => [...document.images].every((i) => i.naturalWidth === 1200)));
   await snap('galerie');
+  await w.click('#sidebar >> text=Prop-Rechner'); await w.waitForSelector('.stats');
+  assert.equal(await w.locator('input.bad').count(), 0);
+  assert.match(await w.innerText('.stats'), /aushältst\n+6\n/);
+  await snap('prop');
+  await w.locator('.chart').scrollIntoViewIfNeeded(); await w.hover('.chart'); await snap('prop2');
+  await w.click('text=Werte aus meinem Journal');
+  assert.equal(await w.inputValue('[name=winRate]'), '60');
+  await w.fill('[name=stop]', 'x'); await w.waitForSelector('text=bitte eine Zahl');
+  await w.fill('[name=stop]', '25'); await w.waitForSelector('.stats');
+  await w.waitForTimeout(300);
   await app.close();
 
   ({ app, w } = await launch()); // Neustart: alles noch da, dann einen löschen
   await w.click('#sidebar >> text=Trades');
   assert.equal(await w.locator('tbody tr').count(), 6);
+  await w.click('#sidebar >> text=Prop-Rechner'); assert.equal(await w.inputValue('[name=stop]'), '25');
+  await w.click('#sidebar >> text=Trades');
   await w.click('tbody tr >> nth=0'); await w.click('text=Löschen');
   await w.waitForSelector('tbody');
   assert.equal(await w.locator('tbody tr').count(), 5);

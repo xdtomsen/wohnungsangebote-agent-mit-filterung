@@ -100,6 +100,11 @@ class Store {
     this.commit({ ...this.data, settings: { ...this.data.settings, currency } });
   }
 
+  setProp(values) {
+    const prop = Object.fromEntries(Object.entries(values).filter(([, v]) => v === null || ['number', 'string'].includes(typeof v)));
+    this.commit({ ...this.data, settings: { ...this.data.settings, prop } });
+  }
+
   backup(parent) {
     const stamp = new Date().toISOString().slice(0, 19).replace(/[T:]/g, '-');
     const dest = path.join(parent, `Trading-Journal-Backup-${stamp}`);

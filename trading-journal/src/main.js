@@ -47,6 +47,7 @@ function registerIpc() {
   ipcMain.handle('saveTrade', (_e, trade) => store.saveTrade(trade));
   ipcMain.handle('deleteTrade', (_e, id) => store.deleteTrade(id));
   ipcMain.handle('setCurrency', (_e, c) => store.setCurrency(c));
+  ipcMain.handle('setProp', (_e, v) => store.setProp(v));
   ipcMain.handle('openFolder', () => shell.openPath(store.dir));
   ipcMain.handle('backup', async () => {
     const r = await dialog.showOpenDialog(win, { title: 'Wohin soll das Backup?', properties: ['openDirectory', 'createDirectory'] });

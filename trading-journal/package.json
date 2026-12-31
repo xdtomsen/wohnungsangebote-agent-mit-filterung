@@ -1,7 +1,7 @@
 {
   "name": "trading-journal",
   "productName": "Trading Journal",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Privates Trading-Journal mit Screenshots, läuft komplett lokal",
   "private": true,
   "main": "src/main.js",

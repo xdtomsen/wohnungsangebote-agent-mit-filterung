@@ -1,4 +1,4 @@
-/* global logic, journal */
+/* global logic, prop, journal */
 const { parseNumber, rMultiple, plannedRR, chronological, stats, byDay, isoDate, filterTrades } = logic;
 const $ = (s) => document.querySelector(s);
 
@@ -91,7 +91,7 @@ function openTrade(trade, preset) {
 function render() {
   $('#tooltip').hidden = true;
   renderSidebar();
-  $('#main').replaceChildren(...{ overview, trades: tradesPage, calendar, data: dataPage, trade: tradePage }[page]());
+  $('#main').replaceChildren(...{ overview, trades: tradesPage, calendar, prop: propPage, data: dataPage, trade: tradePage }[page]());
 }
 function renderSidebar() {
   const item = (icon, label, on, click) => h('button', { class: on && 'on', 'aria-current': on ? 'page' : null, onclick: click },
@@ -103,6 +103,7 @@ function renderSidebar() {
     item('📊', 'Übersicht', page === 'overview', () => go('overview')),
     item('📒', 'Trades', page === 'trades', () => go('trades')),
     item('🗓️', 'Kalender', page === 'calendar', () => go('calendar')),
+    item('🧮', 'Prop-Rechner', page === 'prop', () => go('prop')),
     item('💾', 'Daten & Backup', page === 'data', () => go('data')),
     ...(recent.length ? [h('h2', {}, 'Zuletzt')] : []),
     ...recent.map((t) => item(iconOf(t), `${t.symbol} · ${fmtDate(t.date)}`, edit?.id === t.id, () => openTrade(t))));
@@ -171,44 +172,51 @@ function niceTicks(min, max) {
   return ticks;
 }
 function equityChart(curve) {
-  const W = 960, H = 260, L = 78, R = 14, T = 12, B = 28;
   const pts = [{ total: 0 }, ...curve];
-  const totals = pts.map((p) => p.total);
-  const ticks = niceTicks(Math.min(...totals), Math.max(...totals));
+  return lineChart({
+    xs: pts.map((_, i) => i), ys: pts.map((p) => p.total), first: 1,
+    left: fmtDate(curve[0].trade.date), right: curve.length > 1 && fmtDate(curve.at(-1).trade.date),
+    label: `Kapitalkurve über ${curve.length} Trades, Endstand ${money(curve.at(-1).total)}.`,
+    tip: (i) => [money(pts[i].total), `${fmtDate(pts[i].trade.date)} · ${pts[i].trade.symbol} ${money(pts[i].trade.pnl)}`],
+  });
+}
+// Linie mit Fadenkreuz; tip(i) liefert [Wert, Beschreibung], first = erster ansteuerbarer Punkt
+function lineChart({ xs, ys, first = 0, left, right, label, tip: tipFor, unit = '' }) {
+  const W = 960, H = 260, L = 78, R = 14, T = 12, B = 28, last = xs.length - 1;
+  const ticks = niceTicks(Math.min(0, ...ys), Math.max(0, ...ys));
   const lo = ticks[0], hi = ticks[ticks.length - 1];
-  const x = (i) => L + (i / (pts.length - 1)) * (W - L - R);
+  const x = (i) => (last ? L + ((xs[i] - xs[0]) / (xs[last] - xs[0])) * (W - L - R) : (L + W - R) / 2);
   const y = (v) => T + ((hi - v) / (hi - lo)) * (H - T - B);
-  const line = pts.map((p, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(p.total).toFixed(1)}`).join('');
+  const line = ys.map((v, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join('');
   const digits = ticks[1] - ticks[0] < 1 ? 2 : 0;
   const cross = s('line', { class: 'cross', y1: T, y2: H - B, visibility: 'hidden' });
   const dot = s('circle', { class: 'dot', r: 5, visibility: 'hidden' });
-  const svg = s('svg', { class: 'chart', viewBox: `0 0 ${W} ${H}`, role: 'img', tabindex: '0',
-    'aria-label': `Kapitalkurve über ${curve.length} Trades, Endstand ${money(totals.at(-1))}. Mit den Pfeiltasten durchgehen.` },
-  ticks.map((v) => [s('line', { class: v === 0 ? 'grid zero' : 'grid', x1: L, x2: W - R, y1: y(v), y2: y(v) }),
-    s('text', { x: L - 10, y: y(v) + 4, 'text-anchor': 'end' }, fmt(v, digits))]),
-  s('text', { x: L, y: H - 6 }, fmtDate(curve[0].trade.date)),
-  curve.length > 1 && s('text', { x: W - R, y: H - 6, 'text-anchor': 'end' }, fmtDate(curve.at(-1).trade.date)),
-  s('defs', {}, s('linearGradient', { id: 'fade', x1: 0, y1: 0, x2: 0, y2: 1 }, s('stop', { offset: 0, 'stop-opacity': 0.28 }), s('stop', { offset: 1, 'stop-opacity': 0.03 }))),
-  s('path', { class: 'area', d: `${line}L${x(pts.length - 1)},${y(0)}L${x(0)},${y(0)}Z` }),
-  s('path', { class: 'linep', pathLength: 1, d: line }), cross, dot);
-  let at = pts.length - 1;
+  const svg = s('svg', { class: 'chart', viewBox: `0 0 ${W} ${H}`, role: 'img', tabindex: '0', 'aria-label': `${label} Mit den Pfeiltasten durchgehen.` },
+    ticks.map((v) => [s('line', { class: v === 0 ? 'grid zero' : 'grid', x1: L, x2: W - R, y1: y(v), y2: y(v) }),
+      s('text', { x: L - 10, y: y(v) + 4, 'text-anchor': 'end' }, fmt(v, digits) + unit)]),
+    s('text', { x: L, y: H - 6 }, left),
+    right && s('text', { x: W - R, y: H - 6, 'text-anchor': 'end' }, right),
+    s('defs', {}, s('linearGradient', { id: 'fade', x1: 0, y1: 0, x2: 0, y2: 1 }, s('stop', { offset: 0, 'stop-opacity': 0.28 }), s('stop', { offset: 1, 'stop-opacity': 0.03 }))),
+    s('path', { class: 'area', d: `${line}L${x(last)},${y(0)}L${x(0)},${y(0)}Z` }),
+    s('path', { class: 'linep', pathLength: 1, d: line }), cross, dot);
+  let at = last;
   const show = (i) => {
-    at = Math.max(1, Math.min(pts.length - 1, i));
-    const p = pts[at], box = svg.getBoundingClientRect(), k = box.width / W;
+    at = Math.max(first, Math.min(last, i));
+    const box = svg.getBoundingClientRect(), k = box.width / W;
     cross.setAttribute('x1', x(at)); cross.setAttribute('x2', x(at));
-    dot.setAttribute('cx', x(at)); dot.setAttribute('cy', y(p.total));
+    dot.setAttribute('cx', x(at)); dot.setAttribute('cy', y(ys[at]));
     cross.setAttribute('visibility', 'visible'); dot.setAttribute('visibility', 'visible');
-    const tip = $('#tooltip');
-    tip.replaceChildren(h('b', {}, money(p.total)), h('span', { class: 'muted' }, `${fmtDate(p.trade.date)} · ${p.trade.symbol} ${money(p.trade.pnl)}`));
+    const tip = $('#tooltip'), [value, text] = tipFor(at);
+    tip.replaceChildren(h('b', {}, value), h('span', { class: 'muted' }, text));
     tip.hidden = false;
     const px = box.left + x(at) * k;
     tip.style.left = `${px + 14 + tip.offsetWidth > innerWidth ? px - tip.offsetWidth - 14 : px + 14}px`;
-    tip.style.top = `${Math.max(8, box.top + y(p.total) * k - tip.offsetHeight - 8)}px`;
+    tip.style.top = `${Math.max(8, box.top + y(ys[at]) * k - tip.offsetHeight - 8)}px`;
   };
   const hide = () => { $('#tooltip').hidden = true; cross.setAttribute('visibility', 'hidden'); dot.setAttribute('visibility', 'hidden'); };
   svg.addEventListener('pointermove', (e) => {
-    const box = svg.getBoundingClientRect();
-    show(Math.round((((e.clientX - box.left) / box.width) * W - L) / (W - L - R) * (pts.length - 1)));
+    const box = svg.getBoundingClientRect(), px = ((e.clientX - box.left) / box.width) * W;
+    show(xs.reduce((b, _, i) => (Math.abs(x(i) - px) < Math.abs(x(b) - px) ? i : b), 0));
   });
   svg.addEventListener('pointerleave', hide);
   svg.addEventListener('blur', hide);
@@ -392,6 +400,84 @@ async function removeTrade() {
     toast('Trade gelöscht');
   });
 }
+
+// ---------- Prop-Rechner ----------
+// [Feld, Beschriftung, Minimum, Maximum, darf leer sein, ganze Zahl]
+const PROP_RULES = [['target', 'Gewinnziel ($)', 1, 1e6], ['drawdown', 'Max. Drawdown ($)', 1, 1e6], ['dailyLoss', 'Tagesverlustlimit ($)', 1, 1e6, true],
+  ['consistency', 'Consistency: bester Tag max. (%)', 1, 100, true], ['minDays', 'Mindest-Handelstage', 0, 250, true, true], ['maxMicros', 'Max. Kontrakte (in MNQ)', 1, 1000, false, true], ['price', 'Kosten pro Versuch ($)', 0, 1e5]];
+const PROP_EDGE = [['winRate', 'Trefferquote (%)', 0, 100], ['avgWin', 'Ø Gewinn (in R)', 0.01, 100], ['avgLoss', 'Ø Verlust (in R)', 0.01, 100], ['stop', 'Stop (NQ-Punkte)', 0.25, 5000],
+  ['fee', 'Gebühr je MNQ, hin & zurück ($)', 0, 100], ['perDay', 'Trades pro Tag', 1, 50, false, true], ['maxDays', 'Max. Handelstage', 1, 250, false, true]];
+function propPage() {
+  const values = { ...prop.DEFAULTS, ...data.settings.prop };
+  const out = h('div', { 'aria-live': 'polite' });
+  const own = prop.fromTrades(data.trades);
+  const inputs = {};
+  const show = (v) => (v == null ? '' : String(v).replace('.', ','));
+  let timer;
+  const later = () => { clearTimeout(timer); timer = setTimeout(update, 350); };
+  function update() {
+    if (page !== 'prop') return;
+    for (const [k, label, min, max, optional, whole] of [...PROP_RULES, ...PROP_EDGE]) {
+      const n = parseNumber(inputs[k].value);
+      const bad = n == null ? !optional : !(n >= min && n <= max) || (whole && !Number.isInteger(n));
+      inputs[k].classList.toggle('bad', Boolean(bad));
+      if (bad) return out.replaceChildren(h('div', { class: 'empty' }, `${label}: bitte eine ${whole ? 'ganze ' : ''}Zahl von ${fmt(min, min % 1 ? 2 : 0)} bis ${fmt(max, 0)} eintragen.`));
+      values[k] = n;
+    }
+    out.replaceChildren(...propResult(values));
+    attempt(async () => { await journal.setProp(values); data.settings.prop = { ...values }; });
+  }
+  const field = ([k, label, , , optional]) => h('label', { class: 'prop wide' }, h('span', { class: 'k' }, label),
+    inputs[k] = h('input', { name: k, inputmode: 'decimal', value: show(values[k]), placeholder: optional ? 'keins' : '', oninput: later }));
+  const choice = (k, label, opts) => h('label', { class: 'prop wide' }, h('span', { class: 'k' }, label),
+    h('select', { name: k, value: values[k], onchange: (e) => { values[k] = e.target.value; update(); } }, opts.map(([v, l]) => h('option', { value: v }, l))));
+  const take = own.values
+    ? h('button', { class: 'plain', onclick: () => { for (const [k, v] of Object.entries(own.values)) inputs[k].value = show(v); update(); } }, `Werte aus meinem Journal (${own.count} Trades)`)
+    : h('span', { class: 'muted' }, 'Sobald Gewinne und Verluste mit Risiko im Journal stehen, kannst du deine echten Werte übernehmen.');
+  setTimeout(update); // erst die Seite zeigen, dann rechnen
+  return [h('div', { class: 'band' }), h('div', { class: 'page' }, pageIcon('🧮'), h('h1', {}, 'Prop-Rechner'),
+    h('p', { class: 'muted' }, 'Spielt deine Evaluation für jede Positionsgröße 5.000-mal durch. Vorausgefüllt sind Beispielwerte für ein 50k-Konto: Trag die Regeln deiner Firma ein.'),
+    h('h3', {}, 'Regeln der Firma'),
+    h('div', { class: 'props' }, PROP_RULES.slice(0, 2).map(field),
+      choice('ddType', 'Drawdown-Art', [['eod', 'Trailing, Tagesende'], ['intraday', 'Trailing, sofort'], ['static', 'Fest']]),
+      choice('lock', 'Trailing stoppt am Startkapital', [['yes', 'Ja'], ['no', 'Nein']]), PROP_RULES.slice(2).map(field)),
+    h('h3', {}, 'Dein Trading'), take,
+    h('div', { class: 'props' }, PROP_EDGE.map(field)), out)];
+}
+function propResult(c) {
+  const { rows, best } = prop.sweep(c);
+  if (!rows.length) return [h('div', { class: 'empty' }, 'Schon 1 MNQ riskiert mit diesem Stop den ganzen Drawdown. Nimm einen engeren Stop.')];
+  if (!best) return [h('div', { class: 'empty' }, 'Mit diesen Werten wurde die Evaluation in keinem Durchlauf bestanden. Prüfe Trefferquote, Handelstage und Regeln.')];
+  const pct = (x) => `${fmt(x * 100, 0)} %`, usd = (x) => `${fmt(x, 0)} $`;
+  const edge = prop.expectancy(c);
+  const stat = (k, v, sub) => h('div', { class: 'stat' }, h('div', { class: 'k' }, k), h('div', { class: 'v' }, v), h('div', { class: 's' }, sub));
+  const size = (n) => `${n} MNQ`;
+  const checks = [-10, -5, 0, 5].map((d) => [d, c.winRate + d]).filter(([, w]) => w >= 0 && w <= 100);
+  return [
+    edge <= 0 && h('div', { class: 'note' }, h('strong', {}, '⚠️ Kein Vorteil: '), `Mit diesen Werten verlierst du im Schnitt ${fmt(-edge)} R pro Trade. Bestehen wäre dann Glück, und das Konto danach hält nicht. Verbessere zuerst das Setup.`),
+    h('div', { class: 'stats' },
+      stat('Beste Größe', size(best.micros), `${usd(best.risk)} Verlust pro Stop, ${fmt((best.risk / c.drawdown) * 100, 0)} % vom Drawdown`),
+      stat('Chance zu bestehen', pct(best.pass), `${pct(best.bust)} gerissen, ${pct(best.timeout)} nicht rechtzeitig`),
+      stat('Dauer', `${best.days} ${best.days === 1 ? 'Tag' : 'Tage'}`, 'Handelstage, mittlerer Wert beim Bestehen'),
+      stat('Kosten bis bestanden', usd(c.price / best.pass), `im Schnitt ${fmt(1 / best.pass, 1)} Versuche`),
+      stat('Vorteil pro Trade', `${edge > 0 ? '+' : ''}${fmt(edge)} R`, 'nach Gebühren'),
+      stat('Verluste, die du aushältst', String(Math.ceil(c.drawdown / best.risk - 1e-9) - 1), 'volle Stops hintereinander ab Start')),
+    h('h3', {}, 'Chance zu bestehen je Risiko pro Trade'),
+    lineChart({ xs: rows.map((r) => r.risk), ys: rows.map((r) => r.pass * 100), unit: ' %', left: usd(rows[0].risk), right: rows.length > 1 && usd(rows.at(-1).risk),
+      label: `Chance zu bestehen, am besten ${pct(best.pass)} mit ${size(best.micros)}.`, tip: (i) => [pct(rows[i].pass), `${size(rows[i].micros)} · ${usd(rows[i].risk)} Risiko`] }),
+    h('h3', {}, `Was, wenn deine Trefferquote anders ist? (mit ${size(best.micros)})`),
+    grid(['Trefferquote', 'Bestanden', 'Gerissen', 'Nicht rechtzeitig'], checks.map(([d, w]) => {
+      const r = d ? prop.simulate({ ...c, winRate: w }, best.micros) : best;
+      return [`${fmt(w, w % 1 ? 1 : 0)} %${d ? '' : ' (deine)'}`, pct(r.pass), pct(r.bust), pct(r.timeout)];
+    })),
+    h('h3', {}, 'Alle Größen'),
+    grid(['Größe', 'Risiko', 'Bestanden', 'Gerissen', 'Nicht rechtzeitig', 'Tage'], rows.map((r) => [`${size(r.micros)}${r === best ? ' ⭐' : ''}`, usd(r.risk), pct(r.pass), pct(r.bust), pct(r.timeout), r.days == null ? '–' : String(r.days)])),
+    h('p', { class: 'muted' }, 'Annahmen: Jeder Trade ist unabhängig, jeder Gewinn und Verlust gleich groß. Kurz vor einer Verlustgrenze wird die Größe verkleinert. Zwischenzeitliche Buchgewinne sind nicht enthalten, deshalb ist die echte Chance bei „Trailing, sofort“ niedriger.'),
+  ].filter(Boolean);
+}
+const grid = (head, rows) => h('div', { class: 'scroll' }, h('table', {},
+  h('thead', {}, h('tr', {}, head.map((x, i) => h('th', { class: i && 'num' }, x)))),
+  h('tbody', {}, rows.map((r) => h('tr', {}, r.map((x, i) => h('td', { class: i && 'num' }, x)))))));
 
 // ---------- Daten ----------
 function dataPage() {
