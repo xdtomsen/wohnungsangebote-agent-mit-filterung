@@ -1997,6 +1997,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Finkenwerder.8359666.html",
   "wg_size": 2
  },
+ "63a0c9e282ffe794": {
+  "available_from": "2027-04-01",
+  "available_to": null,
+  "district": "Gut Moor",
+  "features": [],
+  "found_at": "2026-12-31T10:20:59+00:00",
+  "id": "63a0c9e282ffe794",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 40.0,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "4 er WG mit möblierten Zimmern /Neubau Nähe TUHH und Elbcampus",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Gut-Moor.10326027.html",
+  "wg_size": 4
+ },
  "64fc55852ea9e1a2": {
   "available_from": "2027-01-01",
   "available_to": "2027-12-31",
@@ -3383,6 +3401,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-mit-eigenem-balkon-zum-01-02-in-hamburg-heimfeld-nahe-der-tuhh/3608757273-199-16405",
   "wg_size": null
  },
+ "abc1b7241145c1a9": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Jenfeld",
+  "features": [],
+  "found_at": "2026-12-31T10:21:06+00:00",
+  "id": "abc1b7241145c1a9",
+  "kind": "wg",
+  "notified": true,
+  "price": 590.0,
+  "price_per_m2": 53.64,
+  "rooms": null,
+  "size_m2": 11.0,
+  "source": "Kleinanzeigen",
+  "title": "WG-Zimmer in 4er-WG",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-in-4er-wg/3611942357-199-9464",
+  "wg_size": 4
+ },
  "add906e494e7077f": {
   "available_from": "2026-12-24",
   "available_to": null,
@@ -4390,6 +4426,24 @@
   "title": "Möbliertes WG-Zimmer zur Zwischenmiete – 500 € – Hamburg Mitte",
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-wg-zimmer-zur-zwischenmiete-500-hamburg-mitte/3611507282-199-9425",
   "wg_size": null
+ },
+ "e698c6051a153795": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Barmbek-Süd",
+  "features": [],
+  "found_at": "2026-12-31T10:20:59+00:00",
+  "id": "e698c6051a153795",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 38.46,
+  "rooms": null,
+  "size_m2": 13.0,
+  "source": "WG-Gesucht",
+  "title": "süßes Zimmer mit begehbarem Kleiderschrank",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Sued.12389069.html",
+  "wg_size": 3
  },
  "e885d06852fbd5c0": {
   "available_from": "2027-03-01",
