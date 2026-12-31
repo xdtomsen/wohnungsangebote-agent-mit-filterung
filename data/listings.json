@@ -35,6 +35,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.12205973.html",
   "wg_size": 7
  },
+ "0218b45a2880580f": {
+  "available_from": "2027-04-01",
+  "available_to": null,
+  "district": "Tonndorf",
+  "features": [],
+  "found_at": "2026-12-31T17:18:46+00:00",
+  "id": "0218b45a2880580f",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 43.33,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "4er-WG in ruhiger Lage",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Tonndorf.9327602.html",
+  "wg_size": 4
+ },
  "0246464f1758afac": {
   "available_from": "2027-02-01",
   "available_to": null,
@@ -3669,6 +3687,24 @@
   "source": "Kleinanzeigen",
   "title": "WG Zimmer (befristet / Frauen WG)",
   "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-befristet-frauen-wg-/3606831667-199-9461",
+  "wg_size": null
+ },
+ "ba6e3a142ff6413e": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Niendorf",
+  "features": [],
+  "found_at": "2026-12-31T17:18:52+00:00",
+  "id": "ba6e3a142ff6413e",
+  "kind": "wg",
+  "notified": true,
+  "price": 560.0,
+  "price_per_m2": 46.67,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "Kleinanzeigen",
+  "title": "Muslim Frauen WG , Hamburg Niendorf",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/muslim-frauen-wg-hamburg-niendorf/3504527110-199-9491",
   "wg_size": null
  },
  "bae391b510769d25": {
