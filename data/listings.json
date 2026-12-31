@@ -1169,6 +1169,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/schoenes-renoviertes-modern-moebliertes-wg-zimmer-zu-vermieten/3606063846-199-23468",
   "wg_size": null
  },
+ "3cf93a5856d07a96": {
+  "available_from": "2027-04-01",
+  "available_to": null,
+  "district": "Hamburg Heimfeld",
+  "features": [],
+  "found_at": "2026-12-31T11:17:03+00:00",
+  "id": "3cf93a5856d07a96",
+  "kind": "wg",
+  "notified": true,
+  "price": 649.0,
+  "price_per_m2": 81.12,
+  "rooms": null,
+  "size_m2": 8.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 8 qm WG-Zimmer zum 01.04. in netter 6er WG -Hamburg Heimfeld - Nähe der TUHH",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-8-qm-wg-zimmer-zum-01-04-in-netter-6er-wg-hamburg-heimfeld-naehe-der-tuhh/3612012958-199-16405",
+  "wg_size": 6
+ },
  "3ddd137f25bdb860": {
   "available_from": "2026-12-26",
   "available_to": null,
