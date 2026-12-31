@@ -1277,6 +1277,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-zum-01-02-in-hamburg-horn/3609384766-199-27970",
   "wg_size": 3
  },
+ "40271e0b1e0c2f55": {
+  "available_from": "2027-01-05",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-31T12:13:12+00:00",
+  "id": "40271e0b1e0c2f55",
+  "kind": "wg",
+  "notified": true,
+  "price": 590.0,
+  "price_per_m2": 39.33,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "Frauen WG Zimmer 15 qm Möbiliert *Women Only*",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.14547298.html",
+  "wg_size": 3
+ },
  "407469d9acf7809f": {
   "available_from": "2027-02-01",
   "available_to": null,
@@ -3994,6 +4012,24 @@
   "title": "Unmöbliertes WG-Zimmer - 16,5 qm groß - ab sofort in Hamburg-Harburg",
   "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16-5-qm-gross-ab-sofort-in-hamburg-harburg/3606933185-199-9445",
   "wg_size": null
+ },
+ "d427f6e8acd9731b": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Marienthal",
+  "features": [],
+  "found_at": "2026-12-31T12:13:12+00:00",
+  "id": "d427f6e8acd9731b",
+  "kind": "wg",
+  "notified": true,
+  "price": 550.0,
+  "price_per_m2": 22.92,
+  "rooms": null,
+  "size_m2": 24.0,
+  "source": "WG-Gesucht",
+  "title": "Großes Eckzimmer",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Marienthal.14548905.html",
+  "wg_size": 4
  },
  "d4ac330fcadef1b0": {
   "available_from": "2027-03-01",
