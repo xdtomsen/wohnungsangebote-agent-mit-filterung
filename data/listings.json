@@ -4247,6 +4247,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16qm-gross-in-hamburg-harburg-rathaus-direkt-an-der-s-bahn-haltestelle-zum-01-02-/3611510605-199-9445",
   "wg_size": null
  },
+ "e43ba14192749f29": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg St. Georg",
+  "features": [],
+  "found_at": "2026-12-31T08:09:42+00:00",
+  "id": "e43ba14192749f29",
+  "kind": "wg",
+  "notified": true,
+  "price": 455.0,
+  "price_per_m2": 28.44,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "Kleinanzeigen",
+  "title": "WG-Zimmer für Azubi im Azubiwerk Münzviertel",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-fuer-azubi-im-azubiwerk-muenzviertel/3611885495-199-16453",
+  "wg_size": null
+ },
  "e45d2b38a178e413": {
   "available_from": "2027-02-01",
   "available_to": null,
