@@ -1,0 +1,17 @@
+{
+  "name": "trading-journal",
+  "productName": "Trading Journal",
+  "version": "1.0.0",
+  "description": "Privates Trading-Journal mit Screenshots, läuft komplett lokal",
+  "private": true,
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/*.test.js",
+    "package:mac": "electron-packager . \"Trading Journal\" --platform=darwin --arch=arm64,x64 --icon=build/icon.icns --app-bundle-id=local.trading-journal --out=dist --overwrite --ignore=^/dist --ignore=^/test --ignore=^/build"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.3"
+  }
+}
