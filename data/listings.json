@@ -3869,6 +3869,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rotherbaum.10491585.html",
   "wg_size": 6
  },
+ "c48f9c55f3107ed7": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2026-12-31T16:19:50+00:00",
+  "id": "c48f9c55f3107ed7",
+  "kind": "wg",
+  "notified": true,
+  "price": 629.0,
+  "price_per_m2": 39.31,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "Kleinanzeigen",
+  "title": "Unmöbliertes WG Zimmer - 16qm groß - in Hamburg Harburg- Rathaus - direkt an der S-Bahn Haltestelle - zum 01.02.",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16qm-gross-in-hamburg-harburg-rathaus-direkt-an-der-s-bahn-haltestelle-zum-01-02-/3612259429-199-9445",
+  "wg_size": null
+ },
  "c72727cc73c29747": {
   "available_from": "2027-04-01",
   "available_to": null,
