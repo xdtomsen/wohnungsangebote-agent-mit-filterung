@@ -89,6 +89,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/untermiete-ausgestattete-1-zimmer-wohnung-nur-mit-wbs-apr-aug/3608129900-199-9438",
   "wg_size": null
  },
+ "063d3a6501b674b4": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Groß Borstel",
+  "features": [],
+  "found_at": "2026-12-31T15:20:15+00:00",
+  "id": "063d3a6501b674b4",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 33.33,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "Kleinanzeigen",
+  "title": "WG Zimmer Hamburg",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-hamburg/3612233706-199-27999",
+  "wg_size": null
+ },
  "085261f8b04ca83e": {
   "available_from": "2026-12-31",
   "available_to": null,
@@ -754,6 +772,24 @@
   "title": "Zimmer frei in 2er WG",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Heimfeld.14545374.html",
   "wg_size": 2
+ },
+ "2de5610a45beb9e1": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Hamburg Horn",
+  "features": [],
+  "found_at": "2026-12-31T15:20:15+00:00",
+  "id": "2de5610a45beb9e1",
+  "kind": "wg",
+  "notified": true,
+  "price": 639.0,
+  "price_per_m2": 71.0,
+  "rooms": null,
+  "size_m2": 9.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 9 qm großes WG-Zimmer zum 01.02 in Hamburg Horn",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-zum-01-02-in-hamburg-horn/3612231840-199-27970",
+  "wg_size": 3
  },
  "2eebc0a6ba87f3a1": {
   "available_from": "2027-01-01",
