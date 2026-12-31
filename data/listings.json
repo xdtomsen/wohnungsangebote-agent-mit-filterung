@@ -3545,6 +3545,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Halstenbek.12115079.html",
   "wg_size": 3
  },
+ "b1ea9b865fb4fd38": {
+  "available_from": "2027-12-01",
+  "available_to": null,
+  "district": "Horn",
+  "features": [],
+  "found_at": "2026-12-31T20:10:52+00:00",
+  "id": "b1ea9b865fb4fd38",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 50.0,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "WG Zimmer 650",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Horn.14549329.html",
+  "wg_size": 2
+ },
  "b4a8ad2545f324fa": {
   "available_from": "2027-01-01",
   "available_to": null,
