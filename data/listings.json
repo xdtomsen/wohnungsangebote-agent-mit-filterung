@@ -179,6 +179,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-10-qm-grosses-wg-zimmer-zum-01-03-naehe-tuhh/3610316051-199-16405",
   "wg_size": null
  },
+ "0dd119f9882b75f1": {
+  "available_from": "2027-03-01",
+  "available_to": "2028-03-01",
+  "district": "Eimsbüttel",
+  "features": [],
+  "found_at": "2026-12-31T09:19:52+00:00",
+  "id": "0dd119f9882b75f1",
+  "kind": "wg",
+  "notified": true,
+  "price": 560.0,
+  "price_per_m2": 46.67,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "Helles Zimmer in Eimsbüttel ab Januar 2027",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eimsbuettel.9829427.html",
+  "wg_size": 2
+ },
  "11e62c7aa255d33f": {
   "available_from": "2027-04-01",
   "available_to": null,
@@ -1185,6 +1203,24 @@
   "source": "WG-Gesucht",
   "title": "WG Zimmer  22159 Hamburg",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-22159.14487370.html",
+  "wg_size": 3
+ },
+ "3e51a4bfd2a2adeb": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "St. Georg",
+  "features": [],
+  "found_at": "2026-12-31T09:19:52+00:00",
+  "id": "3e51a4bfd2a2adeb",
+  "kind": "wg",
+  "notified": true,
+  "price": 555.0,
+  "price_per_m2": 39.64,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "555,- inkl. WG Zi. 13 qm ab 1. Februar  unbefristet  zentral möbliert",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-St-Georg.13836108.html",
   "wg_size": 3
  },
  "3efc27f7e8ca67d4": {
