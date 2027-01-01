@@ -3923,6 +3923,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16qm-gross-in-hamburg-harburg-rathaus-direkt-an-der-s-bahn-haltestelle-zum-01-02-/3608643915-199-9445",
   "wg_size": null
  },
+ "bb2204b5be4b194c": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Ohlsdorf",
+  "features": [],
+  "found_at": "2027-01-01T13:33:36+00:00",
+  "id": "bb2204b5be4b194c",
+  "kind": "wg",
+  "notified": true,
+  "price": 590.0,
+  "price_per_m2": 19.67,
+  "rooms": null,
+  "size_m2": 30.0,
+  "source": "Kleinanzeigen",
+  "title": "Ich vermiete WG Zimmer Ohlsdorf 590€ Warm",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/ich-vermiete-wg-zimmer-ohlsdorf-590-warm/3612594829-199-9477",
+  "wg_size": null
+ },
  "bca600144fa9d482": {
   "available_from": "2026-12-24",
   "available_to": null,
