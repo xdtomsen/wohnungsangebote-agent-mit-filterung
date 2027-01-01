@@ -3275,6 +3275,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-8-qm-wg-zimmer-zum-01-04-in-netter-6er-wg-hamburg-heimfeld-naehe-der-tuhh/3607602725-199-16405",
   "wg_size": 6
  },
+ "9f57b23f9b5b5921": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Tonndorf",
+  "features": [],
+  "found_at": "2027-01-01T12:12:47+00:00",
+  "id": "9f57b23f9b5b5921",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 35.71,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "1 Zimmer, 14 qm, hell, ruhige Lage in 4er WG auf zwei Etagen",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Tonndorf.14551962.html",
+  "wg_size": 4
+ },
  "a01963e973acca9f": {
   "available_from": null,
   "available_to": null,
@@ -4389,6 +4407,24 @@
   "source": "WG-Gesucht",
   "title": "Hamburg Marienthal - WG Zimmer 17qm 650€ unbefristet",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Marienthal.14528633.html",
+  "wg_size": 3
+ },
+ "d7775a01aa50f096": {
+  "available_from": "2027-01-15",
+  "available_to": null,
+  "district": "Fuhlsbüttel",
+  "features": [],
+  "found_at": "2027-01-01T12:12:47+00:00",
+  "id": "d7775a01aa50f096",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 40.62,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "WG-Gesucht",
+  "title": "schönes WG-Zimmer in 3er WG",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Fuhlsbuettel.14551963.html",
   "wg_size": 3
  },
  "d7a07628424ddd76": {
