@@ -3509,6 +3509,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-zwischenmiete/3607511517-199-9491",
   "wg_size": null
  },
+ "a0d7ad24446769a1": {
+  "available_from": "2027-03-01",
+  "available_to": null,
+  "district": "Hamburg Heimfeld",
+  "features": [],
+  "found_at": "2027-01-01T20:36:35+00:00",
+  "id": "a0d7ad24446769a1",
+  "kind": "wg",
+  "notified": true,
+  "price": 649.0,
+  "price_per_m2": 64.9,
+  "rooms": null,
+  "size_m2": 10.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 10 qm großes WG-Zimmer zum 01.03. - Nähe TUHH",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-10-qm-grosses-wg-zimmer-zum-01-03-naehe-tuhh/3613063573-199-16405",
+  "wg_size": null
+ },
  "a14aba38dba6143e": {
   "available_from": "2027-02-01",
   "available_to": null,
@@ -5272,6 +5290,24 @@
   "title": "Schönes WG Zimmer in 2er WG – ALL INCLUSIVE",
   "url": "https://www.kleinanzeigen.de/s-anzeige/schoenes-wg-zimmer-in-2er-wg-all-inclusive/3597643520-199-27971",
   "wg_size": 2
+ },
+ "f5f986224f921cd1": {
+  "available_from": "2027-01-03",
+  "available_to": null,
+  "district": "Rotherbaum",
+  "features": [],
+  "found_at": "2027-01-01T20:36:28+00:00",
+  "id": "f5f986224f921cd1",
+  "kind": "wg",
+  "notified": true,
+  "price": 517.0,
+  "price_per_m2": 36.93,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "Kleines Zimmer in Top-Lage neben der Uni.",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rotherbaum.5814332.html",
+  "wg_size": 5
  },
  "f672c522077f36d0": {
   "available_from": "2027-02-01",
