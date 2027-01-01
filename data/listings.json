@@ -1511,6 +1511,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hamm-Nord.14470241.html",
   "wg_size": 4
  },
+ "461a61e7b4672b7b": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Hamburg Heimfeld",
+  "features": [],
+  "found_at": "2027-01-01T09:21:54+00:00",
+  "id": "461a61e7b4672b7b",
+  "kind": "wg",
+  "notified": true,
+  "price": 599.0,
+  "price_per_m2": 66.56,
+  "rooms": null,
+  "size_m2": 9.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 9 qm großes WG-Zimmer mit eigenem Balkon zum 01.02. in Hamburg Heimfeld - Nahe der TUHH",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-mit-eigenem-balkon-zum-01-02-in-hamburg-heimfeld-nahe-der-tuhh/3612433923-199-16405",
+  "wg_size": null
+ },
  "4787e4dfd184723d": {
   "available_from": "2026-12-21",
   "available_to": null,
@@ -2104,6 +2122,24 @@
   "title": "Möbliertes 17qm WG-Zimmer in der nähe Wandsbek Markt",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Wandsbek.3689582.html",
   "wg_size": 3
+ },
+ "627180f66662780e": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Neugraben",
+  "features": [],
+  "found_at": "2027-01-01T09:21:54+00:00",
+  "id": "627180f66662780e",
+  "kind": "wg",
+  "notified": true,
+  "price": 400.0,
+  "price_per_m2": 13.33,
+  "rooms": null,
+  "size_m2": 30.0,
+  "source": "Kleinanzeigen",
+  "title": "Zu vermieten ein Zimmer in WG für Elektriker  Hamburg Neugraben",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/zu-vermieten-ein-zimmer-in-wg-fuer-elektriker-hamburg-neugraben/3612448787-199-15765",
+  "wg_size": null
  },
  "63a0c9e282ffe794": {
   "available_from": "2027-04-01",
@@ -4354,6 +4390,24 @@
   "title": "Nachmieterin gesucht für WG Zimmer",
   "url": "https://www.kleinanzeigen.de/s-anzeige/nachmieterin-gesucht-fuer-wg-zimmer/3606745559-199-9445",
   "wg_size": null
+ },
+ "dcfd9fa9350bb080": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "St. Georg",
+  "features": [],
+  "found_at": "2027-01-01T09:21:47+00:00",
+  "id": "dcfd9fa9350bb080",
+  "kind": "wg",
+  "notified": true,
+  "price": 480.0,
+  "price_per_m2": 40.0,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "Gemütliches Zimmer für geselligen Sportler/in",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-St-Georg.9886154.html",
+  "wg_size": 3
  },
  "dd53ec928590fa36": {
   "available_from": "2027-01-01",
