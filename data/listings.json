@@ -2609,6 +2609,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.14508799.html",
   "wg_size": 3
  },
+ "742461e7a9800337": {
+  "available_from": "2027-01-15",
+  "available_to": null,
+  "district": "Hamburg Niendorf",
+  "features": [],
+  "found_at": "2027-01-01T16:19:01+00:00",
+  "id": "742461e7a9800337",
+  "kind": "wg",
+  "notified": true,
+  "price": 625.0,
+  "price_per_m2": 31.25,
+  "rooms": null,
+  "size_m2": 20.0,
+  "source": "Kleinanzeigen",
+  "title": "20 m² möbliertes WG Zimmer*ab 15.01.-31.07.2*Niendorf-Eimsbüttel*",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/20-m-moebliertes-wg-zimmer-ab-15-01-31-07-2-niendorf-eimsbuettel-/3612678457-199-9493",
+  "wg_size": null
+ },
  "75a44a987a7bdbf7": {
   "available_from": "2027-04-01",
   "available_to": null,
@@ -2914,6 +2932,24 @@
   "title": "Möbliertes 9 qm großes WG-Zimmer zum 01.02 in Hamburg Horn",
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-zum-01-02-in-hamburg-horn/3610805596-199-27970",
   "wg_size": 3
+ },
+ "85fc4b20ab757dc4": {
+  "available_from": "2027-01-15",
+  "available_to": null,
+  "district": "Eilbek",
+  "features": [],
+  "found_at": "2027-01-01T16:18:52+00:00",
+  "id": "85fc4b20ab757dc4",
+  "kind": "wg",
+  "notified": true,
+  "price": 390.0,
+  "price_per_m2": 27.86,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "Ruhiges Möbliertes Helles Zimmer in Eilbek",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eilbek.10149281.html",
+  "wg_size": 2
  },
  "8683faaddb19e648": {
   "available_from": "2026-12-26",
