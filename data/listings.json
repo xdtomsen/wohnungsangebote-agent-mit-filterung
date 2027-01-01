@@ -1889,6 +1889,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Horn.11198404.html",
   "wg_size": 5
  },
+ "5810642e386b8cdb": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2027-01-01T10:22:49+00:00",
+  "id": "5810642e386b8cdb",
+  "kind": "wg",
+  "notified": true,
+  "price": 629.0,
+  "price_per_m2": 39.31,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "Kleinanzeigen",
+  "title": "Unmöbliertes WG Zimmer - 16qm groß - in Hamburg Harburg- Rathaus - direkt an der S-Bahn Haltestelle - zum 01.02.",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16qm-gross-in-hamburg-harburg-rathaus-direkt-an-der-s-bahn-haltestelle-zum-01-02-/3612463009-199-9445",
+  "wg_size": null
+ },
  "59fe81e67e797641": {
   "available_from": "2027-02-01",
   "available_to": null,
@@ -2050,6 +2068,24 @@
   "title": "WG Zimmer In Neugraben",
   "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-in-neugraben/3607375341-199-15765",
   "wg_size": null
+ },
+ "5fcc8232bbfc4a6c": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Stellingen",
+  "features": [],
+  "found_at": "2027-01-01T10:22:40+00:00",
+  "id": "5fcc8232bbfc4a6c",
+  "kind": "wg",
+  "notified": true,
+  "price": 400.0,
+  "price_per_m2": 28.57,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "Wer Lust hat sich eine 3 Zi.Wohnung mit einen Rentner zu teilen darf sich gerne bei mir melden,  kann 1 Zi. anbieten zur Zeit möbliert,  lang (wenns passt) oder kurz zur Zwischenmiete                               der kurz",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Stellingen.14551883.html",
+  "wg_size": 2
  },
  "5fd778a4fcf21da7": {
   "available_from": "2027-02-01",
@@ -3363,6 +3399,24 @@
   "source": "WG-Gesucht",
   "title": "Mitbewohnerin für 3er-WG an der Kreuzkirche gesucht",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Ottensen.14531643.html",
+  "wg_size": 3
+ },
+ "a3c7267fd1833201": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2027-01-01T10:22:40+00:00",
+  "id": "a3c7267fd1833201",
+  "kind": "wg",
+  "notified": true,
+  "price": 550.0,
+  "price_per_m2": 22.0,
+  "rooms": null,
+  "size_m2": 25.0,
+  "source": "WG-Gesucht",
+  "title": "🏡 Zimmer in 3er Frauen-WG in Hamburg zu vermieten 👩🏻‍🤝‍👩🏼",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.14512281.html",
   "wg_size": 3
  },
  "a3d65de3f08adba7": {
