@@ -3869,6 +3869,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Horn.14549329.html",
   "wg_size": 2
  },
+ "b495352dd964b9ad": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Wandsbek",
+  "features": [],
+  "found_at": "2027-01-01T17:14:56+00:00",
+  "id": "b495352dd964b9ad",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 25.0,
+  "rooms": null,
+  "size_m2": 20.0,
+  "source": "Kleinanzeigen",
+  "title": "WG oder Wohnung gesucht zum nächstmöglichen Zeitpunkt",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wg-oder-wohnung-gesucht-zum-naechstmoeglichen-zeitpunkt/3612890605-199-26506",
+  "wg_size": null
+ },
  "b4a8ad2545f324fa": {
   "available_from": "2027-01-01",
   "available_to": null,
@@ -4282,6 +4300,24 @@
   "title": "Möbliertes 8 qm WG-Zimmer zum 01.04. in netter 6er WG -Hamburg Heimfeld - Nähe der TUHH",
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-8-qm-wg-zimmer-zum-01-04-in-netter-6er-wg-hamburg-heimfeld-naehe-der-tuhh/3606732411-199-16405",
   "wg_size": 6
+ },
+ "ca2e740cf10dbf1f": {
+  "available_from": "2027-01-05",
+  "available_to": "2029-01-01",
+  "district": "Winterhude",
+  "features": [],
+  "found_at": "2027-01-01T17:14:47+00:00",
+  "id": "ca2e740cf10dbf1f",
+  "kind": "wg",
+  "notified": true,
+  "price": 505.0,
+  "price_per_m2": 29.71,
+  "rooms": null,
+  "size_m2": 17.0,
+  "source": "WG-Gesucht",
+  "title": "WG-Zimmer mit Hochebene in Winterhude direkt am Stadtpark 17m2",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Winterhude.13821374.html",
+  "wg_size": 9
  },
  "ccaa6b7d2f5435e0": {
   "available_from": null,
