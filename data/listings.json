@@ -971,6 +971,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Horn.9040598.html",
   "wg_size": 3
  },
+ "30bbe9693e0cc000": {
+  "available_from": "2027-01-18",
+  "available_to": null,
+  "district": "Rothenburgsort",
+  "features": [],
+  "found_at": "2027-01-01T22:38:40+00:00",
+  "id": "30bbe9693e0cc000",
+  "kind": "wg",
+  "notified": true,
+  "price": 565.0,
+  "price_per_m2": 43.46,
+  "rooms": null,
+  "size_m2": 13.0,
+  "source": "WG-Gesucht",
+  "title": "2er WG in Rothenburgsort",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rothenburgsort.14552761.html",
+  "wg_size": 2
+ },
  "32761353aea1dee3": {
   "available_from": null,
   "available_to": null,
