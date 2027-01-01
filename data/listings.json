@@ -2753,6 +2753,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rissen.8254022.html",
   "wg_size": 4
  },
+ "7966a43c9b64106e": {
+  "available_from": "2027-03-01",
+  "available_to": null,
+  "district": "Lurup",
+  "features": [],
+  "found_at": "2027-01-01T18:46:22+00:00",
+  "id": "7966a43c9b64106e",
+  "kind": "wg",
+  "notified": true,
+  "price": 560.0,
+  "price_per_m2": 43.08,
+  "rooms": null,
+  "size_m2": 13.0,
+  "source": "WG-Gesucht",
+  "title": "- 5 min zur S-Bahn Halstenbek- Möbliert -",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Lurup.12726660.html",
+  "wg_size": 3
+ },
  "801dfb337ff4a87e": {
   "available_from": "2027-02-01",
   "available_to": null,
