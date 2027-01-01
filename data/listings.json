@@ -2789,6 +2789,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Lurup.12726660.html",
   "wg_size": 3
  },
+ "7f2f001c4f1e6ade": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Barmbek-Nord",
+  "features": [],
+  "found_at": "2027-01-01T21:13:54+00:00",
+  "id": "7f2f001c4f1e6ade",
+  "kind": "wg",
+  "notified": true,
+  "price": 630.0,
+  "price_per_m2": 37.06,
+  "rooms": null,
+  "size_m2": 17.0,
+  "source": "WG-Gesucht",
+  "title": "WG Zimmer in 3er WG unbefristet  :)",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.13588740.html",
+  "wg_size": 3
+ },
  "801dfb337ff4a87e": {
   "available_from": "2027-02-01",
   "available_to": null,
