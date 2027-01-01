@@ -161,6 +161,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Nord.4618253.html",
   "wg_size": 3
  },
+ "0bcf1e373fd105b8": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Langenhorn",
+  "features": [],
+  "found_at": "2027-01-01T14:25:07+00:00",
+  "id": "0bcf1e373fd105b8",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 50.0,
+  "rooms": null,
+  "size_m2": 10.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes WG Zimmer",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-wg-zimmer/3612707460-199-9488",
+  "wg_size": null
+ },
  "0bf5057067ac4348": {
   "available_from": "2027-03-01",
   "available_to": null,
@@ -357,6 +375,24 @@
   "source": "Kleinanzeigen",
   "title": "ZWISCHENMIETE Januar",
   "url": "https://www.kleinanzeigen.de/s-anzeige/zwischenmiete-januar/3609813107-199-9486",
+  "wg_size": null
+ },
+ "183a84ce361eeae4": {
+  "available_from": "2027-01-15",
+  "available_to": null,
+  "district": "Hamburg Groß Borstel",
+  "features": [],
+  "found_at": "2027-01-01T14:25:07+00:00",
+  "id": "183a84ce361eeae4",
+  "kind": "wg",
+  "notified": true,
+  "price": 625.0,
+  "price_per_m2": 31.25,
+  "rooms": null,
+  "size_m2": 20.0,
+  "source": "Kleinanzeigen",
+  "title": "20 m² möbliertes WG Zimmer*ab 15.01.-31.07.2*Niendorf-Eimsbüttel*",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/20-m-moebliertes-wg-zimmer-ab-15-01-31-07-2-niendorf-eimsbuettel-/3612678457-199-16478",
   "wg_size": null
  },
  "18cd205c4d2f0302": {
@@ -4985,6 +5021,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.13051639.html",
   "wg_size": 4
  },
+ "f57b91b0e94a12a4": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Dulsberg",
+  "features": [],
+  "found_at": "2027-01-01T14:25:00+00:00",
+  "id": "f57b91b0e94a12a4",
+  "kind": "wg",
+  "notified": true,
+  "price": 620.0,
+  "price_per_m2": 36.47,
+  "rooms": null,
+  "size_m2": 17.0,
+  "source": "WG-Gesucht",
+  "title": "WG-Zimmer in U1 Straßburger Straße",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Dulsberg.5621093.html",
+  "wg_size": 2
+ },
  "f5b26871853a6337": {
   "available_from": null,
   "available_to": null,
@@ -5164,5 +5218,23 @@
   "title": "Ihr ruhiger Rückzugsort mit urbaner Anbindung erwartet Sie!",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Marienthal.14486781.html",
   "wg_size": 6
+ },
+ "ff52b8b6cd816691": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Jenfeld",
+  "features": [],
+  "found_at": "2027-01-01T14:25:07+00:00",
+  "id": "ff52b8b6cd816691",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 50.0,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes Zimmer in ruhiger WG in Hamburg-Marienthal",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-zimmer-in-ruhiger-wg-in-hamburg-marienthal/3612724423-199-9465",
+  "wg_size": null
  }
 }
