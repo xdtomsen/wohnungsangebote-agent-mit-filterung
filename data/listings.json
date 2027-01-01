@@ -2051,6 +2051,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Horn.7352928.html",
   "wg_size": 3
  },
+ "5a7c80ffa5623231": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Jenfeld",
+  "features": [],
+  "found_at": "2027-01-01T19:42:29+00:00",
+  "id": "5a7c80ffa5623231",
+  "kind": "wg",
+  "notified": true,
+  "price": 500.0,
+  "price_per_m2": 8.33,
+  "rooms": null,
+  "size_m2": 60.0,
+  "source": "Kleinanzeigen",
+  "title": "Mitbewohnerin / Mitbewohner gesucht Wg",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/mitbewohnerin-mitbewohner-gesucht-wg/3613017377-199-9465",
+  "wg_size": null
+ },
  "5aab40a1f2717cf9": {
   "available_from": "2027-02-01",
   "available_to": null,
