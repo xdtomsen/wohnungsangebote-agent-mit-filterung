@@ -2087,6 +2087,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Finkenwerder.8359666.html",
   "wg_size": 2
  },
+ "6261be8d88beb66e": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Wandsbek",
+  "features": [],
+  "found_at": "2027-01-01T02:01:53+00:00",
+  "id": "6261be8d88beb66e",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 35.29,
+  "rooms": null,
+  "size_m2": 17.0,
+  "source": "WG-Gesucht",
+  "title": "Möbliertes 17qm WG-Zimmer in der nähe Wandsbek Markt",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Wandsbek.3689582.html",
+  "wg_size": 3
+ },
  "63a0c9e282ffe794": {
   "available_from": "2027-04-01",
   "available_to": null,
