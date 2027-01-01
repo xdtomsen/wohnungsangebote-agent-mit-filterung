@@ -2195,6 +2195,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/gemuetliches-wg-zimmer-in-hamburg-iserbrook-650-ab-sofort/3583264372-199-26500",
   "wg_size": null
  },
+ "6852f71004370587": {
+  "available_from": "2027-03-01",
+  "available_to": null,
+  "district": "Hamm-Nord",
+  "features": [],
+  "found_at": "2027-01-01T07:06:19+00:00",
+  "id": "6852f71004370587",
+  "kind": "wg",
+  "notified": true,
+  "price": 485.0,
+  "price_per_m2": 34.64,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "Ersti? Nicht aus Hamburg? WG-Zimmer sucht Dich!",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hamm-Nord.14461653.html",
+  "wg_size": 3
+ },
  "68ff38f61bbf9294": {
   "available_from": "2027-02-01",
   "available_to": null,
@@ -3202,6 +3220,24 @@
   "title": "Möbliertes 9 qm großes WG-Zimmer mit eigenem Balkon zum 01.02. in Hamburg Heimfeld - Nahe der TUHH",
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-mit-eigenem-balkon-zum-01-02-in-hamburg-heimfeld-nahe-der-tuhh/3611875695-199-16405",
   "wg_size": null
+ },
+ "a17f353884e2be65": {
+  "available_from": "2027-03-01",
+  "available_to": null,
+  "district": "Hamm-Mitte",
+  "features": [],
+  "found_at": "2027-01-01T07:06:19+00:00",
+  "id": "a17f353884e2be65",
+  "kind": "wg",
+  "notified": true,
+  "price": 595.0,
+  "price_per_m2": 24.79,
+  "rooms": null,
+  "size_m2": 24.0,
+  "source": "WG-Gesucht",
+  "title": "Ersti? Nicht aus Hamburg? WG-Zimmer sucht Dich!",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hamm-Mitte.14458684.html",
+  "wg_size": 3
  },
  "a18f941ba3b84a77": {
   "available_from": null,
