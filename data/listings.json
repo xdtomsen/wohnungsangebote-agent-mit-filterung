@@ -251,6 +251,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eimsbuettel.9829427.html",
   "wg_size": 2
  },
+ "0f2bccef53ec9c31": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2027-01-01T18:04:45+00:00",
+  "id": "0f2bccef53ec9c31",
+  "kind": "wg",
+  "notified": true,
+  "price": 570.0,
+  "price_per_m2": 51.82,
+  "rooms": null,
+  "size_m2": 11.0,
+  "source": "WG-Gesucht",
+  "title": "Zimmer in 2er Frauen-WG nähe TU Hamburg",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.12060445.html",
+  "wg_size": 2
+ },
  "11e62c7aa255d33f": {
   "available_from": "2027-04-01",
   "available_to": null,
@@ -1473,6 +1491,24 @@
   "source": "WG-Gesucht",
   "title": "Schönes 20qm Zimmer! Südbalkon! Zentrale Lage / Nizza 20qm Zimmer in der Nähe von Central City mit Zugang zum Balkon!",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hamm-Nord.12789339.html",
+  "wg_size": 2
+ },
+ "4318f7742265f27e": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Farmsen-Berne",
+  "features": [],
+  "found_at": "2027-01-01T18:04:45+00:00",
+  "id": "4318f7742265f27e",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 24.0,
+  "rooms": null,
+  "size_m2": 25.0,
+  "source": "WG-Gesucht",
+  "title": "Zimmer frei, 25m2, möbliert, Neubauwohnung in Farmsen",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Farmsen-Berne.14293887.html",
   "wg_size": 2
  },
  "43754d08aeedd76b": {
