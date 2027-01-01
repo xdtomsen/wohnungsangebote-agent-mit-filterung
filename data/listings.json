@@ -1079,6 +1079,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rahlstedt.6019101.html",
   "wg_size": 3
  },
+ "374f3d7d3d53d698": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Bahrenfeld",
+  "features": [],
+  "found_at": "2027-01-01T15:22:42+00:00",
+  "id": "374f3d7d3d53d698",
+  "kind": "wg",
+  "notified": true,
+  "price": 550.0,
+  "price_per_m2": 18.76,
+  "rooms": null,
+  "size_m2": 29.32,
+  "source": "Kleinanzeigen",
+  "title": "Untermiete 1-Zimmer-Wohnung Langenfelde",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/untermiete-1-zimmer-wohnung-langenfelde/3612762935-199-26481",
+  "wg_size": null
+ },
  "37872de0413a5a82": {
   "available_from": "2027-01-01",
   "available_to": "2030-01-01",
@@ -1384,6 +1402,24 @@
   "title": "Möbliertes 9 qm großes WG-Zimmer zum 01.02 in Hamburg Horn",
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-zum-01-02-in-hamburg-horn/3609384766-199-27970",
   "wg_size": 3
+ },
+ "3fe258c3c3673133": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Hamburg",
+  "features": [],
+  "found_at": "2027-01-01T15:22:33+00:00",
+  "id": "3fe258c3c3673133",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 50.0,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "Möbliertes Zimmer in ruhiger WG in Hamburg-Marienthal",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hamburg.14552219.html",
+  "wg_size": 6
  },
  "40271e0b1e0c2f55": {
   "available_from": "2027-01-05",
@@ -3167,6 +3203,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-8-qm-wg-zimmer-zum-01-04-in-netter-6er-wg-hamburg-heimfeld-naehe-der-tuhh/3610591076-199-16405",
   "wg_size": 6
  },
+ "9703c76529b80119": {
+  "available_from": "2027-01-01",
+  "available_to": null,
+  "district": "Rotherbaum",
+  "features": [],
+  "found_at": "2027-01-01T15:22:33+00:00",
+  "id": "9703c76529b80119",
+  "kind": "wg",
+  "notified": true,
+  "price": 400.0,
+  "price_per_m2": 40.0,
+  "rooms": null,
+  "size_m2": 10.0,
+  "source": "WG-Gesucht",
+  "title": "WG-Zimmer in bester Lage",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Rotherbaum.14552229.html",
+  "wg_size": 3
+ },
  "9924613820d9c831": {
   "available_from": "2027-03-01",
   "available_to": null,
@@ -4948,6 +5002,24 @@
   "title": "Möbliertes 8 qm WG-Zimmer zum 01.04. in netter 6er WG -Hamburg Heimfeld - Nähe der TUHH",
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-8-qm-wg-zimmer-zum-01-04-in-netter-6er-wg-hamburg-heimfeld-naehe-der-tuhh/3611350731-199-16405",
   "wg_size": 6
+ },
+ "eda09a15344db8c8": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Hamburg Horn",
+  "features": [],
+  "found_at": "2027-01-01T15:22:42+00:00",
+  "id": "eda09a15344db8c8",
+  "kind": "wg",
+  "notified": true,
+  "price": 639.0,
+  "price_per_m2": 71.0,
+  "rooms": null,
+  "size_m2": 9.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 9 qm großes WG-Zimmer zum 01.02 in Hamburg Horn",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-zum-01-02-in-hamburg-horn/3612763332-199-27970",
+  "wg_size": 3
  },
  "efc030b4d0fd850d": {
   "available_from": "2027-01-15",
