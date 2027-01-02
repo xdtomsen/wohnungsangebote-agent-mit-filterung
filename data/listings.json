@@ -3977,6 +3977,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16-5-qm-gross-ab-sofort-in-hamburg-harburg/3606386570-199-9445",
   "wg_size": null
  },
+ "a876bb18374146b8": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "St. Georg",
+  "features": [],
+  "found_at": "2027-01-02T12:42:43+00:00",
+  "id": "a876bb18374146b8",
+  "kind": "wg",
+  "notified": true,
+  "price": 494.0,
+  "price_per_m2": 38.0,
+  "rooms": null,
+  "size_m2": 13.0,
+  "source": "WG-Gesucht",
+  "title": "Schönes WG-Zimmer in St. Georg",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-St-Georg.14555699.html",
+  "wg_size": 4
+ },
  "a8d6a4446f4ec5e4": {
   "available_from": "2026-12-24",
   "available_to": null,
@@ -4516,6 +4534,24 @@
   "title": "Mitbewohner(in) gesucht Zimmer mit Balkon!",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Langenhorn.14555619.html",
   "wg_size": 3
+ },
+ "c2575a5547a11a3f": {
+  "available_from": "2027-01-02",
+  "available_to": null,
+  "district": "Lokstedt",
+  "features": [],
+  "found_at": "2027-01-02T12:42:43+00:00",
+  "id": "c2575a5547a11a3f",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 50.0,
+  "rooms": null,
+  "size_m2": 13.0,
+  "source": "WG-Gesucht",
+  "title": "Mitbewohnerin gesucht",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Lokstedt.14118437.html",
+  "wg_size": 2
  },
  "c35da50fe4572a7e": {
   "available_from": null,
