@@ -3113,6 +3113,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Altona-Nord.10336400.html",
   "wg_size": 3
  },
+ "8687f2deb9f08838": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Marmstorf",
+  "features": [],
+  "found_at": "2027-01-02T08:41:37+00:00",
+  "id": "8687f2deb9f08838",
+  "kind": "wg",
+  "notified": true,
+  "price": 480.0,
+  "price_per_m2": 30.0,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "WG-Gesucht",
+  "title": "Helles Zimmer in Marmstorf nahe Tu Harburg zu vermieten",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Marmstorf.7665097.html",
+  "wg_size": 2
+ },
  "87f0b17571d48e5f": {
   "available_from": "2027-02-16",
   "available_to": null,
@@ -4084,6 +4102,24 @@
   "title": "WG Zimmer am Stadtpark bis zum 22.02.2027",
   "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-am-stadtpark-bis-zum-22-02-2027/3605951288-199-26487",
   "wg_size": null
+ },
+ "b5ced4c4604efaff": {
+  "available_from": "2027-01-04",
+  "available_to": null,
+  "district": "Blankenese",
+  "features": [],
+  "found_at": "2027-01-02T08:41:37+00:00",
+  "id": "b5ced4c4604efaff",
+  "kind": "wg",
+  "notified": true,
+  "price": 550.0,
+  "price_per_m2": 68.75,
+  "rooms": null,
+  "size_m2": 8.0,
+  "source": "WG-Gesucht",
+  "title": "Gemütliches Zimmer für unkomplizierten Start in HH",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Blankenese.14007021.html",
+  "wg_size": 3
  },
  "b5ec3f46e3527930": {
   "available_from": null,
