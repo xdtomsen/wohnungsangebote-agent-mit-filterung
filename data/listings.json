@@ -2519,6 +2519,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16qm-gross-in-hamburg-harburg-rathaus-direkt-an-der-s-bahn-haltestelle-zum-01-02-/3607288586-199-9445",
   "wg_size": null
  },
+ "6b1daa418dd3404b": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Harburg",
+  "features": [],
+  "found_at": "2027-01-02T10:11:53+00:00",
+  "id": "6b1daa418dd3404b",
+  "kind": "wg",
+  "notified": true,
+  "price": 629.0,
+  "price_per_m2": 39.31,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "Kleinanzeigen",
+  "title": "Unmöbliertes WG Zimmer - 16qm groß - in Hamburg Harburg- Rathaus - direkt an der S-Bahn Haltestelle - zum 01.02.",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16qm-gross-in-hamburg-harburg-rathaus-direkt-an-der-s-bahn-haltestelle-zum-01-02-/3613293557-199-9445",
+  "wg_size": null
+ },
  "6c739573e6fd1ffb": {
   "available_from": null,
   "available_to": null,
