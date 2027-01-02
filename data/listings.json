@@ -4769,6 +4769,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-8-qm-wg-zimmer-zum-01-04-in-netter-6er-wg-hamburg-heimfeld-naehe-der-tuhh/3606732411-199-16405",
   "wg_size": 6
  },
+ "c823c45e64489d36": {
+  "available_from": "2027-02-15",
+  "available_to": null,
+  "district": "Hamburg",
+  "features": [],
+  "found_at": "2027-01-02T16:07:52+00:00",
+  "id": "c823c45e64489d36",
+  "kind": "wg",
+  "notified": true,
+  "price": 450.0,
+  "price_per_m2": 30.0,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "Ruhiges Zimmer an ruhige Mitbewohnerin in vegetarischer WG",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hamburg.9340057.html",
+  "wg_size": 3
+ },
  "ca2e740cf10dbf1f": {
   "available_from": "2027-01-05",
   "available_to": "2029-01-01",
@@ -5578,6 +5596,24 @@
   "title": "Möbliertes 10 qm großes WG-Zimmer zum 01.03. - Nähe TUHH",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Heimfeld.7985843.html",
   "wg_size": 6
+ },
+ "e96c358071393dbb": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Bergedorf",
+  "features": [],
+  "found_at": "2027-01-02T16:07:52+00:00",
+  "id": "e96c358071393dbb",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 37.5,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "WG-Gesucht",
+  "title": "Neugründung 4er WG *Villenviertel Bergedorf*in 10 min am Bahnhof",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Bergedorf.14555532.html",
+  "wg_size": 4
  },
  "ec240616666a92ab": {
   "available_from": "2027-04-01",
