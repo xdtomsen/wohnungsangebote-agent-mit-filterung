@@ -4571,6 +4571,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-wg-zimmer-in-hamburg-harburg-ab-01-02-27/3608669796-199-9445",
   "wg_size": null
  },
+ "cf9dd0b750ada308": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Neugraben",
+  "features": [],
+  "found_at": "2027-01-02T01:54:31+00:00",
+  "id": "cf9dd0b750ada308",
+  "kind": "wg",
+  "notified": true,
+  "price": 400.0,
+  "price_per_m2": 13.33,
+  "rooms": null,
+  "size_m2": 30.0,
+  "source": "Kleinanzeigen",
+  "title": "Zu vermieten ein Zimmer in WG für Handwerker Hamburg Neugraben",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/zu-vermieten-ein-zimmer-in-wg-fuer-handwerker-hamburg-neugraben/3612448787-199-15765",
+  "wg_size": null
+ },
  "d100a554a40dcd3f": {
   "available_from": "2027-01-01",
   "available_to": null,
