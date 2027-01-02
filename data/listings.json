@@ -737,6 +737,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/schoenes-moebliertes-wg-zimmer-ab-sofort/3515739938-199-9442",
   "wg_size": null
  },
+ "2672284f545132ec": {
+  "available_from": "2027-01-02",
+  "available_to": null,
+  "district": "Schnelsen",
+  "features": [],
+  "found_at": "2027-01-02T13:43:56+00:00",
+  "id": "2672284f545132ec",
+  "kind": "wg",
+  "notified": true,
+  "price": 480.0,
+  "price_per_m2": 30.0,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "WG-Gesucht",
+  "title": "möbliertes WG Zimmer in Schnelsen in 3er WG",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Schnelsen.13285280.html",
+  "wg_size": 3
+ },
  "275ad3e13f2f225d": {
   "available_from": "2027-02-01",
   "available_to": null,
@@ -808,6 +826,24 @@
   "title": "1 Zimmer in 2er-WG am Weststadtrand im Grünen",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Eidelstedt.12240610.html",
   "wg_size": 2
+ },
+ "2b66eeb7c518d3ec": {
+  "available_from": "2027-01-02",
+  "available_to": null,
+  "district": "Niendorf",
+  "features": [],
+  "found_at": "2027-01-02T13:43:56+00:00",
+  "id": "2b66eeb7c518d3ec",
+  "kind": "wg",
+  "notified": true,
+  "price": 627.0,
+  "price_per_m2": 41.8,
+  "rooms": null,
+  "size_m2": 15.0,
+  "source": "WG-Gesucht",
+  "title": "Voll möbeliertes Zimmer in freundlicher Frauen Wg Hamburg niendorf",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Niendorf.14555804.html",
+  "wg_size": 4
  },
  "2c75562b6bbae833": {
   "available_from": null,
@@ -2357,6 +2393,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/wg-zimmer-billstedt/3609645055-199-9460",
   "wg_size": null
  },
+ "61483afba3fa29e9": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Bahrenfeld",
+  "features": [],
+  "found_at": "2027-01-02T13:43:56+00:00",
+  "id": "61483afba3fa29e9",
+  "kind": "wg",
+  "notified": true,
+  "price": 613.0,
+  "price_per_m2": 36.06,
+  "rooms": null,
+  "size_m2": 17.0,
+  "source": "WG-Gesucht",
+  "title": "Gemütliches Zimmer in zentraler Altbauwohnung - 2er WG",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Bahrenfeld.14555687.html",
+  "wg_size": 2
+ },
  "6199b3b7630ae73c": {
   "available_from": "2027-03-01",
   "available_to": null,
@@ -2499,6 +2553,24 @@
   "source": "Kleinanzeigen",
   "title": "Gemütliches WG-Zimmer in Hamburg-Iserbrook – 650 € ab Sofort",
   "url": "https://www.kleinanzeigen.de/s-anzeige/gemuetliches-wg-zimmer-in-hamburg-iserbrook-650-ab-sofort/3583264372-199-26500",
+  "wg_size": null
+ },
+ "67f0383c6f6ad016": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Eppendorf",
+  "features": [],
+  "found_at": "2027-01-02T13:44:03+00:00",
+  "id": "67f0383c6f6ad016",
+  "kind": "",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 11.61,
+  "rooms": null,
+  "size_m2": 56.0,
+  "source": "Kleinanzeigen",
+  "title": "",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/maedels-2-wg-zimmer-fuer-3-6-monaten-mieten-in-der-naehe-uke/3613642486-199-9475",
   "wg_size": null
  },
  "6852f71004370587": {
@@ -2717,6 +2789,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Lohbruegge.13778993.html",
   "wg_size": 5
  },
+ "719f5a8f143b45df": {
+  "available_from": "2027-04-01",
+  "available_to": null,
+  "district": "Hamburg Heimfeld",
+  "features": [],
+  "found_at": "2027-01-02T13:44:03+00:00",
+  "id": "719f5a8f143b45df",
+  "kind": "wg",
+  "notified": true,
+  "price": 649.0,
+  "price_per_m2": 81.12,
+  "rooms": null,
+  "size_m2": 8.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 8 qm WG-Zimmer zum 01.04. in netter 6er WG -Hamburg Heimfeld - Nähe der TUHH",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-8-qm-wg-zimmer-zum-01-04-in-netter-6er-wg-hamburg-heimfeld-naehe-der-tuhh/3613578471-199-16405",
+  "wg_size": 6
+ },
  "71d6df4fd27b4e8a": {
   "available_from": "2027-01-01",
   "available_to": null,
@@ -2770,6 +2860,24 @@
   "title": "Großes Zimmer auf St. Pauli in wunderschöner Altbauwohnung",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-St-Pauli.3209101.html",
   "wg_size": 3
+ },
+ "7352a19e9e472b39": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Bahrenfeld",
+  "features": [],
+  "found_at": "2027-01-02T13:44:03+00:00",
+  "id": "7352a19e9e472b39",
+  "kind": "wg",
+  "notified": true,
+  "price": 613.0,
+  "price_per_m2": 11.35,
+  "rooms": null,
+  "size_m2": 54.0,
+  "source": "Kleinanzeigen",
+  "title": "Gemütliches Altbauzimmer in 2er WG",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/gemuetliches-altbauzimmer-in-2er-wg/3613645919-199-9503",
+  "wg_size": 2
  },
  "736244c637c8d059": {
   "available_from": "2026-12-24",
@@ -5758,6 +5866,24 @@
   "title": "Kleines Zimmer nahe Osterstraße , mit Garten, später ganze Whg.",
   "url": "https://www.kleinanzeigen.de/s-anzeige/kleines-zimmer-nahe-osterstrasse-mit-garten-spaeter-ganze-whg-/3607790971-199-9428",
   "wg_size": null
+ },
+ "fbf4b80b975c9481": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Hamburg Horn",
+  "features": [],
+  "found_at": "2027-01-02T13:44:03+00:00",
+  "id": "fbf4b80b975c9481",
+  "kind": "wg",
+  "notified": true,
+  "price": 639.0,
+  "price_per_m2": 71.0,
+  "rooms": null,
+  "size_m2": 9.0,
+  "source": "Kleinanzeigen",
+  "title": "Möbliertes 9 qm großes WG-Zimmer zum 01.02 in Hamburg Horn",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-9-qm-grosses-wg-zimmer-zum-01-02-in-hamburg-horn/3613570293-199-27970",
+  "wg_size": 3
  },
  "fd78a661dc6817fa": {
   "available_from": "2026-12-31",
