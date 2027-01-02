@@ -881,6 +881,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Sued.14519493.html",
   "wg_size": 3
  },
+ "2f2017a010715733": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Barmbek-Süd",
+  "features": [],
+  "found_at": "2027-01-02T06:50:23+00:00",
+  "id": "2f2017a010715733",
+  "kind": "wg",
+  "notified": true,
+  "price": 605.0,
+  "price_per_m2": 50.42,
+  "rooms": null,
+  "size_m2": 12.0,
+  "source": "WG-Gesucht",
+  "title": "Mega-Helles 12 m2 Zimmer in gemischter 3er-WG – renoviert, edel, zentral, ruhig",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Barmbek-Sued.14554263.html",
+  "wg_size": 3
+ },
  "2f87b8acc9827143": {
   "available_from": "2027-04-01",
   "available_to": null,
@@ -2806,6 +2824,24 @@
   "title": "- 5 min zur S-Bahn Halstenbek- Möbliert -",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Lurup.12726660.html",
   "wg_size": 3
+ },
+ "79743b2fe69bc8d4": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Barmbek",
+  "features": [],
+  "found_at": "2027-01-02T06:50:32+00:00",
+  "id": "79743b2fe69bc8d4",
+  "kind": "wg",
+  "notified": true,
+  "price": 560.0,
+  "price_per_m2": 6.75,
+  "rooms": null,
+  "size_m2": 83.0,
+  "source": "Kleinanzeigen",
+  "title": "WOHNUNG ZU VERMIETEN PRIVAT FÜR 3 MONATE AUF WG",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/wohnung-zu-vermieten-privat-fuer-3-monate-auf-wg/3612648897-199-9449",
+  "wg_size": null
  },
  "7f2f001c4f1e6ade": {
   "available_from": "2027-02-01",
