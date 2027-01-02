@@ -2483,6 +2483,24 @@
   "url": "https://www.kleinanzeigen.de/s-anzeige/unmoebliertes-wg-zimmer-16qm-gross-in-hamburg-harburg-rathaus-direkt-an-der-s-bahn-haltestelle-zum-01-02-/3605748257-199-9445",
   "wg_size": null
  },
+ "698bae89c8e06943": {
+  "available_from": null,
+  "available_to": null,
+  "district": "Hamburg Bahrenfeld",
+  "features": [],
+  "found_at": "2027-01-02T09:36:38+00:00",
+  "id": "698bae89c8e06943",
+  "kind": "wg",
+  "notified": true,
+  "price": 590.0,
+  "price_per_m2": 10.93,
+  "rooms": null,
+  "size_m2": 54.0,
+  "source": "Kleinanzeigen",
+  "title": "Zimmer zur Untermiete Hamburg Bahrenfeld",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/zimmer-zur-untermiete-hamburg-bahrenfeld/3613265913-199-9503",
+  "wg_size": null
+ },
  "6ab45ca0674b488d": {
   "available_from": "2027-02-01",
   "available_to": null,
