@@ -4949,6 +4949,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Bramfeld.7785810.html",
   "wg_size": 4
  },
+ "d278735e814d9b88": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Volksdorf",
+  "features": [],
+  "found_at": "2027-01-02T15:36:36+00:00",
+  "id": "d278735e814d9b88",
+  "kind": "wg",
+  "notified": true,
+  "price": 475.0,
+  "price_per_m2": 33.93,
+  "rooms": null,
+  "size_m2": 14.0,
+  "source": "WG-Gesucht",
+  "title": "Gemütliches Zimmer in ruhiger, herzlicher Frauen-WG, vegetarisch",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Volksdorf.6099657.html",
+  "wg_size": 4
+ },
  "d3b73d603ca71584": {
   "available_from": null,
   "available_to": null,
