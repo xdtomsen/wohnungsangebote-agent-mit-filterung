@@ -503,6 +503,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Kirchdorf.11325376.html",
   "wg_size": 2
  },
+ "1d53cebe87cb86d3": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Stellingen",
+  "features": [],
+  "found_at": "2027-01-02T12:00:26+00:00",
+  "id": "1d53cebe87cb86d3",
+  "kind": "wg",
+  "notified": true,
+  "price": 530.0,
+  "price_per_m2": 40.77,
+  "rooms": null,
+  "size_m2": 13.0,
+  "source": "WG-Gesucht",
+  "title": "Zimmer in 2er WG",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Stellingen.14555536.html",
+  "wg_size": 2
+ },
  "1da7d93ffbbf3326": {
   "available_from": "2027-01-01",
   "available_to": null,
@@ -4966,6 +4984,24 @@
   "title": "Großes 23m2-Zimmer in 4er-WG",
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Harburg.4134806.html",
   "wg_size": 4
+ },
+ "d835c3af59baa4a6": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Billstedt",
+  "features": [],
+  "found_at": "2027-01-02T12:00:26+00:00",
+  "id": "d835c3af59baa4a6",
+  "kind": "wg",
+  "notified": true,
+  "price": 600.0,
+  "price_per_m2": 37.5,
+  "rooms": null,
+  "size_m2": 16.0,
+  "source": "WG-Gesucht",
+  "title": "Zimmer in gemütlichem Einfamilienhaus mit Garten",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Billstedt.10734654.html",
+  "wg_size": 5
  },
  "d8aa930c15720ef1": {
   "available_from": "2026-12-31",
