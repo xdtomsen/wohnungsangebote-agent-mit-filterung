@@ -4481,6 +4481,24 @@
   "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Hamburg.14446920.html",
   "wg_size": 4
  },
+ "bff9f70763cbc2b4": {
+  "available_from": "2027-02-01",
+  "available_to": null,
+  "district": "Langenhorn",
+  "features": [],
+  "found_at": "2027-01-02T11:31:44+00:00",
+  "id": "bff9f70763cbc2b4",
+  "kind": "wg",
+  "notified": true,
+  "price": 650.0,
+  "price_per_m2": 19.12,
+  "rooms": null,
+  "size_m2": 34.0,
+  "source": "WG-Gesucht",
+  "title": "Mitbewohner(in) gesucht Zimmer mit Balkon!",
+  "url": "https://www.wg-gesucht.de/wg-zimmer-in-Hamburg-Langenhorn.14555619.html",
+  "wg_size": 3
+ },
  "c35da50fe4572a7e": {
   "available_from": null,
   "available_to": null,
